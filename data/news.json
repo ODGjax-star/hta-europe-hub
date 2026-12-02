@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Extrakt aus Cannabisblüten (Chronische Schmerzen im unteren Rückenbereich mit radikulärer (neuropathischer) Komponente)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1398/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Daraxonrasib (Adenokarzinom des Pankreas; nach mind. 1 Vortherapie)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1431/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Trastuzumab deruxtecan (Neues Anwendungsgebiet: Mammakarzinom, HER2+, Erstlinie, Kombination mit Pertuzumab)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1412/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Melphalanflufenamid (Neues Anwendungsgebiet: Multiples Myelom, nach 2 Vortherapien, Kombination mit Dexamethason)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1430/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Teclistamab (Neues Anwendungsgebiet: Multiples Myelom, rezidiviert oder refraktär, nach mind. einer Vortherapie, Kombination mit Daratumumab)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1411/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Teclistamab (Neues Anwendungsgebiet/Neubewertung nach Fristablauf: Multiples Myelom, rezidiviert oder refraktär, nach mind. einer Vortherapie, Monotherapie)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1429/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Trastuzumab deruxtecan (Neues Anwendungsgebiet: Mammakarzinom, HER2+, adjuvante Therapie)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1428/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Trastuzumab deruxtecan (Neues Anwendungsgebiet: Solide Tumore, HER2+ (IHC3+), vorbehandelt)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1391/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Filgotinib (Neues Anwendungsgebiet: Ankylosierende Spondylitis)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1427/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Filgotinib (Neues Anwendungsgebiet: axiale Spondyloarthritis, nicht-röntgenologisch)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1426/"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-01",
+      "title": "Farmaci biosimilari in Italia: report AIFA aggiornati a marzo 2026",
+      "url": "https://www.aifa.gov.it/-/farmaci-biosimilari-italia-report-aifa-aggiornati-marzo-2026"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-01",
+      "title": "Ordine del giorno riunione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
+      "url": "https://www.aifa.gov.it/-/ordine-del-giorno-riunione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-14"
+    },
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
@@ -448,20 +532,6 @@
       "date": "2026-10-30",
       "title": "Aggiornamenti dal PRAC: riunione del 26-29 ottobre 2026",
       "url": "https://www.aifa.gov.it/-/aggiornamenti-dal-prac-riunione-del-28-30-ottobre-2026"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-10-30",
-      "title": "Modalità di compilazione degli individual case safety reports (ICSRs) secondo lo standard ICH E2B (R3)",
-      "url": "https://www.aifa.gov.it/-/modalita-compilazione-individual-case-safety-reports-icsrs-secondo-standard-ich-e2b-r3"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-10-30",
-      "title": "Nota Informativa Importante di qualità su CAELYX/DOXIL",
-      "url": "https://www.aifa.gov.it/-/nota-informativa-importante-qualita-caelyx-doxil"
     },
     {
       "country": "FR",
