@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
     {
       "country": "DE",
@@ -648,6 +648,13 @@
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
+      "date": "2026-02-20",
+      "title": "VOQUILY (mélatonine)",
+      "url": "https://has-sante.fr/jcms/p_3868221/fr/voquily-melatonine"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
       "date": "2025-12-18",
       "title": "RICIMED (fragments F(ab')2 d’immunoglobuline équine anti-ricine)",
       "url": "https://www.has-sante.fr/jcms/p_3806165/fr/ricimed-fragments-f-ab-2-d-immunoglobuline-equine-anti-ricine"
@@ -693,13 +700,6 @@
       "date": "2025-06-27",
       "title": "WELIREG (belzutifan)",
       "url": "https://www.has-sante.fr/jcms/p_3633425/fr/welireg-belzutifan"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2025-05-13",
-      "title": "PREVENAR 20 (vaccin pneumococcique polyosidique conjugué (20-valent, adsorbé) ou VPC20)",
-      "url": "https://www.has-sante.fr/jcms/p_3605531/fr/prevenar-20-vaccin-pneumococcique-polyosidique-conjugue-20-valent-adsorbe-ou-vpc20"
     }
   ]
 }
