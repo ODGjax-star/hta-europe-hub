@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-03",
+      "title": "Selpercatinib (Neues Anwendungsgebiet: Schilddrüsenkarzinom, RET-Fusions+, refraktär für radioaktives Iod, ≥ 2 Jahre bis < 12 Jahre)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1364/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-03",
+      "title": "Selpercatinib (Neues Anwendungsgebiet: Solide Tumore, RET-Fusion+, ≥ 2 bis < 18 Jahre)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1363/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-03",
+      "title": "Dorocubicel/nicht-expandierte allogene CD34-Zellen aus der Nabelschnur (Hämatologische Malignitäten, allogene hämatopoetische Stammzelltransplantation angezeigt, keine Spende verfügbar)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1377/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-03",
+      "title": "Mexiletin (Neues Anwendungsgebiet: Myotonie, 6 bis ≤ 17 Jahre, ≥ 20 kg)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1365/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-03",
+      "title": "Vamorolon (Neues Anwendungsgebiet: Duchenne-Muskeldystrophie, ≥ 2 bis < 4 Jahre)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1366/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-03",
+      "title": "Selpercatinib (Neues Anwendungsgebiet: RET-mutiertes medulläres Schilddrüsenkarzinom (MTC), ≥ 2 Jahre bis < 12 Jahre)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1362/"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-03",
+      "title": "Aggiornamento delle funzionalità di esportazione dei dati per la gestione dei rimborsi nell'ambito dei Registri di monitoraggio",
+      "url": "https://www.aifa.gov.it/-/aggiornamento-funzionalita-esportazione-dati-gestione-rimborsi-ambito-registri-monitoraggio"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-03",
+      "title": "Cessata commercializzazione di NovoMix 50",
+      "url": "https://www.aifa.gov.it/-/cessata-commercializzazione-di-novomix-50"
+    },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
@@ -84,6 +140,13 @@
       "date": "2026-12-01",
       "title": "Ordine del giorno riunione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
       "url": "https://www.aifa.gov.it/-/ordine-del-giorno-riunione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-14"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-01",
+      "title": "Avvio del procedimento di retrocessione - 1° semestre 2026",
+      "url": "https://www.aifa.gov.it/-/avvio-procedimento-retrocessione-1-semestre-2026"
     },
     {
       "country": "FR",
@@ -511,27 +574,6 @@
       "date": "2026-11-02",
       "title": "Chiusura Registro di monitoraggio HOLOCLAR",
       "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-holoclar"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-02",
-      "title": "Chiusura Managed Entry Agreements (MEA) Registro HOLOCLAR",
-      "url": "https://www.aifa.gov.it/-/chiusura-managed-entry-agreements-mea-registro-holoclar"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-10-30",
-      "title": "Aggiornamento dell’elenco dei farmaci innovativi al 30 settembre 2026",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-elenco-farmaci-innovativi-al-30-settembre-2026"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-10-30",
-      "title": "Aggiornamenti dal PRAC: riunione del 26-29 ottobre 2026",
-      "url": "https://www.aifa.gov.it/-/aggiornamenti-dal-prac-riunione-del-28-30-ottobre-2026"
     },
     {
       "country": "FR",
