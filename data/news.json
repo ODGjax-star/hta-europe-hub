@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-07",
+      "title": "Farmaci biosimilari in Italia: report AIFA aggiornati a giugno 2026",
+      "url": "https://www.aifa.gov.it/-/farmaci-biosimilari-in-italia-report-aifa-aggiornati-a-giugno-2026"
+    },
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
@@ -574,13 +581,6 @@
       "date": "2026-11-03",
       "title": "Aggiornamento dell’elenco dei farmaci innovativi al 31 ottobre 2026",
       "url": "https://www.aifa.gov.it/-/aggiornamento-elenco-farmaci-innovativi-al-31-ottobre-2026"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-02",
-      "title": "Attivazione web e pubblicazione schede di monitoraggio Registro di monitoraggio NUCALA",
-      "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-di-monitoraggio-nucala"
     },
     {
       "country": "FR",
