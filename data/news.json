@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-09",
+      "title": "YEYTUO (lénacapavir)",
+      "url": "https://www.has-sante.fr/jcms/p_4630627/fr/yeytuo-lenacapavir"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-09",
+      "title": "KLISYRI (tirbanibuline)",
+      "url": "https://www.has-sante.fr/jcms/p_4630596/fr/klisyri-tirbanibuline"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-09",
+      "title": "Aggiornamento prezzi dei farmaci classificati in fascia C con ricetta",
+      "url": "https://www.aifa.gov.it/-/aggiornamento-prezzi-farmaci-classificati-fascia-c-con-ricetta"
+    },
     {
       "country": "IT",
       "source": "AIFA – news",
@@ -583,13 +604,6 @@
       "url": "https://www.aifa.gov.it/-/nota-informativa-importante-qualita-respreeza"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-03",
-      "title": "Aggiornamento dell’elenco dei farmaci innovativi al 31 ottobre 2026",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-elenco-farmaci-innovativi-al-31-ottobre-2026"
-    },
-    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-10-23",
@@ -728,20 +742,6 @@
       "date": "2025-12-18",
       "title": "RICIMED (fragments F(ab')2 d’immunoglobuline équine anti-ricine)",
       "url": "https://www.has-sante.fr/jcms/p_3806165/fr/ricimed-fragments-f-ab-2-d-immunoglobuline-equine-anti-ricine"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2025-12-18",
-      "title": "RICIMED (fragments F(ab')2 d’immunoglobuline équine anti-ricine)",
-      "url": "https://has-sante.fr/jcms/p_3806165/fr/ricimed-fragments-f-ab-2-d-immunoglobuline-equine-anti-ricine"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2025-12-10",
-      "title": "EZMEKLY (mirdamétinib)",
-      "url": "https://www.has-sante.fr/jcms/p_3785413/fr/ezmekly-mirdametinib"
     }
   ]
 }
