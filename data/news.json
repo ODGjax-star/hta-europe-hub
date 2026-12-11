@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-10",
+      "title": "ATTROGY (diflunisal)",
+      "url": "https://www.has-sante.fr/jcms/p_4632405/fr/attrogy-diflunisal"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-10",
+      "title": "Attivazione web e pubblicazione schede di monitoraggio - Registro TIVDAK",
+      "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-tivdak"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-10",
+      "title": "Attivazione web e pubblicazione schede di monitoraggio - Registro VYJUVEK",
+      "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-vyjuvek"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-10",
+      "title": "Procedura di applicazione Managed Entry Agreement - VYJUVEK",
+      "url": "https://www.aifa.gov.it/-/procedura-di-applicazione-managed-entry-agreement-vyjuvek"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-10",
+      "title": "Pubblicato il Rapporto sull'attività ispettiva GVP 2025",
+      "url": "https://www.aifa.gov.it/-/pubblicato-rapporto-attivita-ispettiva-gvp-2025"
+    },
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
@@ -534,13 +569,6 @@
       "url": "https://www.aifa.gov.it/-/aggiornamento-registri-di-monitoraggio-rybrevant"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-06",
-      "title": "Attivazione web e pubblicazione schede di monitoraggio – Registro VORANIGO",
-      "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-voranigo"
-    },
-    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-11-05",
@@ -581,27 +609,6 @@
       "date": "2026-11-05",
       "title": "COFACT (complexe prothrombique humain)",
       "url": "https://has-sante.fr/jcms/p_4592745/fr/cofact-complexe-prothrombique-humain"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-04",
-      "title": "Aggiornamento scheda Multifarmaco di monitoraggio semplificato intravitreali anti VEGF RANLUSPEC",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf-ranluspec"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-04",
-      "title": "Aggiornamento Registro di monitoraggio XOSPATA LMA",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-registro-di-monitoraggio-xospata-lma"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-04",
-      "title": "Nota Informativa Importante di qualità su Respreeza",
-      "url": "https://www.aifa.gov.it/-/nota-informativa-importante-qualita-respreeza"
     },
     {
       "country": "FR",
@@ -735,13 +742,6 @@
       "date": "2026-02-11",
       "title": "REZDIFFRA (resmétirom)",
       "url": "https://www.has-sante.fr/jcms/p_3859992/fr/rezdiffra-resmetirom"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2025-12-18",
-      "title": "RICIMED (fragments F(ab')2 d’immunoglobuline équine anti-ricine)",
-      "url": "https://www.has-sante.fr/jcms/p_3806165/fr/ricimed-fragments-f-ab-2-d-immunoglobuline-equine-anti-ricine"
     }
   ]
 }
