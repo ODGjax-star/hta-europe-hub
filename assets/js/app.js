@@ -363,23 +363,24 @@
     const ours = (inn) => { const d = state.drugs.find((x) => norm(x.inn) === norm(inn)); return d ? ' <a class="pill" href="#/drug/' + d.id + '">Drug page</a>' : ""; };
     const team = (r) => esc(r.assessor) + '<br><span class="muted small">Co-assessor: ' + esc(r.co_assessor) + "</span>";
     const tbl = (head, rows) => "<table><thead><tr>" + head.map((h) => "<th>" + h + "</th>").join("") + "</tr></thead><tbody>" + rows.join("") + "</tbody></table>";
+    const company = (r) => "</td><td>" + (r.company ? ext(r.company_url, r.company) : '<span class="muted">Not found</span>');
     const yes = (v) => (v === "Y" ? ' <span class="pill grey">Orphan</span>' : "");
     const done = j.completed.slice().sort((a, b) => b.published.localeCompare(a.published)).map((r) =>
-      "<tr><td><b>" + esc(r.name) + "</b> (" + esc(r.inn) + ")" + yes(r.orphan) + ours(r.inn) + "</td><td>" + esc(r.indication) + "</td><td>" + fmtDate(r.ma_date) + "</td><td>" + fmtDate(r.published) + "</td><td>" + team(r) + '</td><td><ul class="docs"><li>' + ext(r.report_url, "JCA report") + "</li></ul></td></tr>");
+      "<tr><td><b>" + esc(r.name) + "</b> (" + esc(r.inn) + ")" + yes(r.orphan) + ours(r.inn) + company(r) + "</td><td>" + esc(r.indication) + "</td><td>" + fmtDate(r.ma_date) + "</td><td>" + fmtDate(r.published) + "</td><td>" + team(r) + '</td><td><ul class="docs"><li>' + ext(r.report_url, "JCA report") + "</li></ul></td></tr>");
     const ongoing = j.ongoing.slice().sort((a, b) => b.ema_validation.localeCompare(a.ema_validation)).map((r) =>
-      "<tr><td><b>" + esc(r.inn) + "</b>" + yes(r.orphan) + ours(r.inn) + '<br><span class="muted small">' + esc(r.type) + "</span></td><td>" + esc(r.indication) + "</td><td>" + (/^\d{4}-/.test(r.ema_validation) ? fmtDate(r.ema_validation) : esc(r.ema_validation)) + "</td><td>" + team(r) + "</td></tr>");
+      "<tr><td><b>" + esc(r.inn) + "</b>" + yes(r.orphan) + ours(r.inn) + '<br><span class="muted small">' + esc(r.type) + "</span>" + company(r) + "</td><td>" + esc(r.indication) + "</td><td>" + (/^\d{4}-/.test(r.ema_validation) ? fmtDate(r.ema_validation) : esc(r.ema_validation)) + "</td><td>" + team(r) + "</td></tr>");
     const stopped = j.discontinued.map((r) =>
-      "<tr><td><b>" + esc(r.inn) + "</b></td><td>" + esc(r.indication) + "</td><td>" + fmtDate(r.discontinued) + "</td><td>" + esc(r.reason) + "</td></tr>");
+      "<tr><td><b>" + esc(r.inn) + "</b>" + company(r) + "</td><td>" + esc(r.indication) + "</td><td>" + fmtDate(r.discontinued) + "</td><td>" + esc(r.reason) + "</td></tr>");
     app.innerHTML = '<div class="wrap page"><div class="crumbs"><a href="#/">Home</a> › EU Joint Clinical Assessments</div>' +
       '<h1 class="title">EU Joint Clinical Assessments (JCA)</h1>' +
       "<p>Since 12 January 2025, new cancer medicines and advanced therapies (ATMPs) get one joint clinical assessment for the whole EU, under the HTA Regulation (EU) 2021/2282. " +
       "An HTA body from one country leads it (assessor) with a second one (co-assessor). National bodies then use the report for their own pricing and reimbursement decision.</p>" +
       '<div class="facts"><span class="pill good">' + j.completed.length + ' reports published</span><span class="pill">' + j.ongoing.length + ' ongoing</span><span class="pill warn">' + j.discontinued.length + " stopped</span></div>" +
-      step(1, "Published JCA reports", tbl(["Medicine", "Indication", "EU approval", "Report published", "Assessed by", "Document"], done)) +
-      step(2, "Ongoing JCAs", tbl(["Medicine (INN)", "Indication (summary)", "EMA validation", "Assessed by"], ongoing)) +
-      step(3, "Stopped JCAs", tbl(["Medicine (INN)", "Indication", "Stopped on", "Reason"], stopped)) +
+      step(1, "Published JCA reports", tbl(["Medicine", "Company", "Indication", "EU approval", "Report published", "Assessed by", "Document"], done)) +
+      step(2, "Ongoing JCAs", tbl(["Medicine (INN)", "Company", "Indication (summary)", "EMA validation", "Assessed by"], ongoing)) +
+      step(3, "Stopped JCAs", tbl(["Medicine (INN)", "Company", "Indication", "Stopped on", "Reason"], stopped)) +
       '<p class="small muted">Source: ' + ext(j.source_url, j.source) + " (" + ext(j.tracker_url, "Excel tracker") + ", " + ext(j.reports_url, "published reports") + "). Lists as extracted by the Commission on " +
-      fmtDate(j.extracted.ongoing) + " (ongoing), " + fmtDate(j.extracted.completed) + " (completed) and " + fmtDate(j.extracted.discontinued) + " (stopped).</p></div>";
+      fmtDate(j.extracted.ongoing) + " (ongoing), " + fmtDate(j.extracted.completed) + " (completed) and " + fmtDate(j.extracted.discontinued) + " (stopped). The Commission's list does not name companies: each company links to our source (EMA where possible, otherwise a company announcement or press report). For ongoing assessments it can be the developer rather than the legal applicant.</p></div>";
   }
 
   function docsList(docs) {
