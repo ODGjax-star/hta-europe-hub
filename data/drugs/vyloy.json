@@ -25,8 +25,8 @@
     "DE": {
       "hta_body": "G-BA (assessment by IQWiG)",
       "decision_date": "2026-11-05",
-      "outcome_short": "Indication of minor added benefit (PD-L1 CPS <1) · not proven (CPS ≥1)",
-      "opinion": "New full assessment after the orphan-drug revenue threshold was exceeded. PD-L1 CPS <1: indication (Anhaltspunkt) of a minor added benefit vs CAPOX. PD-L1 CPS ≥1: added benefit not proven. (The first decision of 17 Apr 2025 treated it as an orphan drug, with added benefit deemed proven by the authorisation.)",
+      "outcome_short": "Hint of minor added benefit (PD-L1 CPS <1) · not proven (CPS ≥1)",
+      "opinion": "New full assessment after the orphan-drug revenue threshold was exceeded. PD-L1 CPS <1: hint (Anhaltspunkt) of a minor added benefit vs CAPOX. PD-L1 CPS ≥1: added benefit not proven. (The first decision of 17 Apr 2025 treated it as an orphan drug, with added benefit deemed proven by the authorisation.)",
       "comparator": "CPS ≥1: pembrolizumab or nivolumab (CPS ≥5) + chemotherapy. CPS <1: fluoropyrimidine/platinum-based chemotherapy",
       "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband.",
       "documents": [

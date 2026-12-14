@@ -28,8 +28,8 @@
     "DE": {
       "hta_body": "G-BA",
       "decision_date": "2025-10-16",
-      "outcome_short": "Indication of a non-quantifiable added benefit (orphan)",
-      "opinion": "Indication (Anhaltspunkt) of a non-quantifiable added benefit, because the data do not allow quantification (orphan medicine; ES-SCLC, first line, with carboplatin and etoposide).",
+      "outcome_short": "Hint of a non-quantifiable added benefit (orphan)",
+      "opinion": "Hint (Anhaltspunkt) of a non-quantifiable added benefit, because the data do not allow quantification (orphan medicine; ES-SCLC, first line, with carboplatin and etoposide).",
       "comparator": "Not set: orphan medicine, added benefit deemed proven by the authorisation",
       "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
       "documents": [

@@ -25,7 +25,7 @@
     "DE": {
       "hta_body": "G-BA (assessment by IQWiG)",
       "decision_date": "2025-01-16",
-      "opinion": "Population a) eligible for adjuvant platinum chemotherapy: indication of a considerable added benefit (Anhaltspunkt für einen erheblichen Zusatznutzen). Population b) after or unsuitable for platinum chemotherapy: added benefit not proven.",
+      "opinion": "Population a) eligible for adjuvant platinum chemotherapy: hint of a major added benefit (Anhaltspunkt für einen erheblichen Zusatznutzen). Population b) after or unsuitable for platinum chemotherapy: added benefit not proven.",
       "comparator": "a) Cisplatin + vinorelbine or cisplatin + pemetrexed; b) watchful waiting",
       "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
       "documents": [
@@ -52,7 +52,7 @@
         "note": "The negotiated Erstattungsbetrag is listed in the Lauer-Taxe (paid). Since the Medizinforschungsgesetz, companies can opt to keep it confidential.",
         "value_short": "€73,480.50 / year"
       },
-      "outcome_short": "Considerable added benefit (pop. a) · not proven (pop. b)"
+      "outcome_short": "Major added benefit (pop. a) · not proven (pop. b)"
     },
     "FR": {
       "hta_body": "HAS – Commission de la Transparence",
