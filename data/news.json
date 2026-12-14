@@ -1,6 +1,342 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-10",
+      "title": "ATTROGY (diflunisal)",
+      "url": "https://www.has-sante.fr/jcms/p_4632405/fr/attrogy-diflunisal"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-10",
+      "title": "Attivazione web e pubblicazione schede di monitoraggio - Registro TIVDAK",
+      "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-tivdak"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-10",
+      "title": "Attivazione web e pubblicazione schede di monitoraggio - Registro VYJUVEK",
+      "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-vyjuvek"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-10",
+      "title": "Procedura di applicazione Managed Entry Agreement - VYJUVEK",
+      "url": "https://www.aifa.gov.it/-/procedura-di-applicazione-managed-entry-agreement-vyjuvek"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-10",
+      "title": "Pubblicato il Rapporto sull'attività ispettiva GVP 2025",
+      "url": "https://www.aifa.gov.it/-/pubblicato-rapporto-attivita-ispettiva-gvp-2025"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-10",
+      "title": "ATTROGY (diflunisal)",
+      "url": "https://has-sante.fr/jcms/p_4632405/fr/attrogy-diflunisal"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-09",
+      "title": "YEYTUO (lénacapavir)",
+      "url": "https://www.has-sante.fr/jcms/p_4630627/fr/yeytuo-lenacapavir"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-09",
+      "title": "KLISYRI (tirbanibuline)",
+      "url": "https://www.has-sante.fr/jcms/p_4630596/fr/klisyri-tirbanibuline"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-09",
+      "title": "Aggiornamento prezzi dei farmaci classificati in fascia C con ricetta",
+      "url": "https://www.aifa.gov.it/-/aggiornamento-prezzi-farmaci-classificati-fascia-c-con-ricetta"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-09",
+      "title": "YEYTUO (lénacapavir)",
+      "url": "https://has-sante.fr/jcms/p_4630627/fr/yeytuo-lenacapavir"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-09",
+      "title": "KLISYRI (tirbanibuline)",
+      "url": "https://has-sante.fr/jcms/p_4630596/fr/klisyri-tirbanibuline"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-07",
+      "title": "Farmaci biosimilari in Italia: report AIFA aggiornati a giugno 2026",
+      "url": "https://www.aifa.gov.it/-/farmaci-biosimilari-in-italia-report-aifa-aggiornati-a-giugno-2026"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-04",
+      "title": "MAKMORSA (mexilétine)",
+      "url": "https://www.has-sante.fr/jcms/p_4627738/fr/makmorsa-mexiletine"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-04",
+      "title": "Esiti runione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
+      "url": "https://www.aifa.gov.it/-/esiti-runione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-7"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-04",
+      "title": "MAKMORSA (mexilétine)",
+      "url": "https://has-sante.fr/jcms/p_4627738/fr/makmorsa-mexiletine"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-03",
+      "title": "Selpercatinib (Neues Anwendungsgebiet: Schilddrüsenkarzinom, RET-Fusions+, refraktär für radioaktives Iod, ≥ 2 Jahre bis < 12 Jahre)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1364/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-03",
+      "title": "Selpercatinib (Neues Anwendungsgebiet: Solide Tumore, RET-Fusion+, ≥ 2 bis < 18 Jahre)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1363/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-03",
+      "title": "Dorocubicel/nicht-expandierte allogene CD34-Zellen aus der Nabelschnur (Hämatologische Malignitäten, allogene hämatopoetische Stammzelltransplantation angezeigt, keine Spende verfügbar)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1377/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-03",
+      "title": "Mexiletin (Neues Anwendungsgebiet: Myotonie, 6 bis ≤ 17 Jahre, ≥ 20 kg)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1365/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-03",
+      "title": "Vamorolon (Neues Anwendungsgebiet: Duchenne-Muskeldystrophie, ≥ 2 bis < 4 Jahre)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1366/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-03",
+      "title": "Selpercatinib (Neues Anwendungsgebiet: RET-mutiertes medulläres Schilddrüsenkarzinom (MTC), ≥ 2 Jahre bis < 12 Jahre)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1362/"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-03",
+      "title": "Aggiornamento delle funzionalità di esportazione dei dati per la gestione dei rimborsi nell'ambito dei Registri di monitoraggio",
+      "url": "https://www.aifa.gov.it/-/aggiornamento-funzionalita-esportazione-dati-gestione-rimborsi-ambito-registri-monitoraggio"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-03",
+      "title": "Cessata commercializzazione di NovoMix 50",
+      "url": "https://www.aifa.gov.it/-/cessata-commercializzazione-di-novomix-50"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-03",
+      "title": "Stratégie de vaccination contre la COVID-19",
+      "url": "https://www.has-sante.fr/jcms/p_4627136/fr/strategie-de-vaccination-contre-la-covid-19"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-03",
+      "title": "Stratégie de vaccination contre la COVID-19",
+      "url": "https://has-sante.fr/jcms/p_4627136/fr/strategie-de-vaccination-contre-la-covid-19"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Extrakt aus Cannabisblüten (Chronische Schmerzen im unteren Rückenbereich mit radikulärer (neuropathischer) Komponente)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1398/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Daraxonrasib (Adenokarzinom des Pankreas; nach mind. 1 Vortherapie)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1431/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Trastuzumab deruxtecan (Neues Anwendungsgebiet: Mammakarzinom, HER2+, Erstlinie, Kombination mit Pertuzumab)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1412/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Melphalanflufenamid (Neues Anwendungsgebiet: Multiples Myelom, nach 2 Vortherapien, Kombination mit Dexamethason)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1430/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Teclistamab (Neues Anwendungsgebiet: Multiples Myelom, rezidiviert oder refraktär, nach mind. einer Vortherapie, Kombination mit Daratumumab)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1411/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Teclistamab (Neues Anwendungsgebiet/Neubewertung nach Fristablauf: Multiples Myelom, rezidiviert oder refraktär, nach mind. einer Vortherapie, Monotherapie)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1429/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Trastuzumab deruxtecan (Neues Anwendungsgebiet: Mammakarzinom, HER2+, adjuvante Therapie)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1428/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Trastuzumab deruxtecan (Neues Anwendungsgebiet: Solide Tumore, HER2+ (IHC3+), vorbehandelt)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1391/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Filgotinib (Neues Anwendungsgebiet: Ankylosierende Spondylitis)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1427/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-01",
+      "title": "Filgotinib (Neues Anwendungsgebiet: axiale Spondyloarthritis, nicht-röntgenologisch)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1426/"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-01",
+      "title": "Farmaci biosimilari in Italia: report AIFA aggiornati a marzo 2026",
+      "url": "https://www.aifa.gov.it/-/farmaci-biosimilari-italia-report-aifa-aggiornati-marzo-2026"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-01",
+      "title": "Ordine del giorno riunione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
+      "url": "https://www.aifa.gov.it/-/ordine-del-giorno-riunione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-14"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-01",
+      "title": "Avvio del procedimento di retrocessione - 1° semestre 2026",
+      "url": "https://www.aifa.gov.it/-/avvio-procedimento-retrocessione-1-semestre-2026"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-11-27",
+      "title": "PAXNEURY (guanfacine)",
+      "url": "https://www.has-sante.fr/jcms/p_4621193/fr/paxneury-guanfacine"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-11-27",
+      "title": "Esiti runione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
+      "url": "https://www.aifa.gov.it/-/esiti-runione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-6"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-11-27",
+      "title": "PAXNEURY (guanfacine)",
+      "url": "https://has-sante.fr/jcms/p_4621193/fr/paxneury-guanfacine"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-11-26",
+      "title": "Esiti runione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
+      "url": "https://www.aifa.gov.it/-/esiti-runione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-5"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-11-25",
+      "title": "Ordine del giorno riunione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
+      "url": "https://www.aifa.gov.it/-/ordine-del-giorno-riunione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-13"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-11-24",
+      "title": "Tabelle farmaci di classe A e H al 31/07/2026",
+      "url": "https://www.aifa.gov.it/-/tabelle-farmaci-di-classe-a-e-h-al-31-07-2026"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-11-23",
+      "title": "Comunicazione AIFA su Barbesaclone 25 mg",
+      "url": "https://www.aifa.gov.it/-/comunicazione-aifa-su-barbesaclone-25-mg-7"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-11-23",
+      "title": "Esiti runione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
+      "url": "https://www.aifa.gov.it/-/esiti-runione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-4"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-11-23",
+      "title": "Ordine del giorno riunione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
+      "url": "https://www.aifa.gov.it/-/ordine-del-giorno-riunione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-12"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-11-23",
+      "title": "Aggiornamento Registri CASGEVY_ SCD e TDT",
+      "url": "https://www.aifa.gov.it/-/aggiornamento-registri-casgevy_-scd-e-tdt"
+    },
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
@@ -21,6 +357,13 @@
       "date": "2026-11-20",
       "title": "Ordine del giorno riunione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
       "url": "https://www.aifa.gov.it/-/ordine-del-giorno-riunione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-11"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-11-20",
+      "title": "DATROWAY (datopotamab déruxtécan)",
+      "url": "https://has-sante.fr/jcms/p_4614476/fr/datroway-datopotamab-deruxtecan"
     },
     {
       "country": "DE",
@@ -142,6 +485,13 @@
       "url": "https://www.aifa.gov.it/-/sunset-clause-warning-di-prossima-decadenza-del-17-novembre-2026"
     },
     {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-11-17",
+      "title": "VELARUDIS (Mycobacterium Bovis BCG (bacille de Calmette-Guérin), souche danoise 1331, vivant atténué)",
+      "url": "https://has-sante.fr/jcms/p_4611635/fr/velarudis-mycobacterium-bovis-bcg-bacille-de-calmette-guerin-souche-danoise-1331-vivant-attenue"
+    },
+    {
       "country": "IT",
       "source": "AIFA – news",
       "date": "2026-11-16",
@@ -168,6 +518,20 @@
       "date": "2026-11-12",
       "title": "REDEMPLO (plozasiran)",
       "url": "https://www.has-sante.fr/jcms/p_4606369/fr/redemplo-plozasiran"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-11-12",
+      "title": "Vaccination contre les infections invasives à pneumocoques : place du vaccin CAPVAXIVE - Recommandation",
+      "url": "https://has-sante.fr/jcms/p_4606429/fr/vaccination-contre-les-infections-invasives-a-pneumocoques-place-du-vaccin-capvaxive-recommandation"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-11-12",
+      "title": "REDEMPLO (plozasiran)",
+      "url": "https://has-sante.fr/jcms/p_4606369/fr/redemplo-plozasiran"
     },
     {
       "country": "IT",
@@ -240,13 +604,6 @@
       "url": "https://www.aifa.gov.it/-/aggiornamento-registri-di-monitoraggio-rybrevant"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-06",
-      "title": "Attivazione web e pubblicazione schede di monitoraggio – Registro VORANIGO",
-      "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-voranigo"
-    },
-    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-11-05",
@@ -268,102 +625,25 @@
       "url": "https://www.has-sante.fr/jcms/p_4592745/fr/cofact-complexe-prothrombique-humain"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-04",
-      "title": "Aggiornamento scheda Multifarmaco di monitoraggio semplificato intravitreali anti VEGF RANLUSPEC",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf-ranluspec"
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-11-05",
+      "title": "NUSTENDI (acide bempédoïque/ézétimibe)",
+      "url": "https://has-sante.fr/jcms/p_4592713/fr/nustendi-acide-bempedoique/ezetimibe"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-04",
-      "title": "Aggiornamento Registro di monitoraggio XOSPATA LMA",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-registro-di-monitoraggio-xospata-lma"
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-11-05",
+      "title": "MYQORZO (aficamten)",
+      "url": "https://has-sante.fr/jcms/p_4592681/fr/myqorzo-aficamten"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-04",
-      "title": "Nota Informativa Importante di qualità su Respreeza",
-      "url": "https://www.aifa.gov.it/-/nota-informativa-importante-qualita-respreeza"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-03",
-      "title": "Aggiornamento dell’elenco dei farmaci innovativi al 31 ottobre 2026",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-elenco-farmaci-innovativi-al-31-ottobre-2026"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-02",
-      "title": "Attivazione web e pubblicazione schede di monitoraggio Registro di monitoraggio NUCALA",
-      "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-di-monitoraggio-nucala"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-02",
-      "title": "Chiusura Registro di monitoraggio HOLOCLAR",
-      "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-holoclar"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-02",
-      "title": "Chiusura Managed Entry Agreements (MEA) Registro HOLOCLAR",
-      "url": "https://www.aifa.gov.it/-/chiusura-managed-entry-agreements-mea-registro-holoclar"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-10-30",
-      "title": "Aggiornamento dell’elenco dei farmaci innovativi al 30 settembre 2026",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-elenco-farmaci-innovativi-al-30-settembre-2026"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-10-30",
-      "title": "Aggiornamenti dal PRAC: riunione del 26-29 ottobre 2026",
-      "url": "https://www.aifa.gov.it/-/aggiornamenti-dal-prac-riunione-del-28-30-ottobre-2026"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-10-30",
-      "title": "Modalità di compilazione degli individual case safety reports (ICSRs) secondo lo standard ICH E2B (R3)",
-      "url": "https://www.aifa.gov.it/-/modalita-compilazione-individual-case-safety-reports-icsrs-secondo-standard-ich-e2b-r3"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-10-30",
-      "title": "Nota Informativa Importante di qualità su CAELYX/DOXIL",
-      "url": "https://www.aifa.gov.it/-/nota-informativa-importante-qualita-caelyx-doxil"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-10-29",
-      "title": "Accesso ai Servizi Online AIFA: evoluzione digitale all’insegna della sicurezza e della semplificazione",
-      "url": "https://www.aifa.gov.it/-/accesso-ai-servizi-online-aifa-evoluzione-digitale-all-insegna-della-sicurezza-e-della-semplificazione"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-10-29",
-      "title": "Ripiano della spesa farmaceutica per acquisti diretti per l’anno 2025",
-      "url": "https://www.aifa.gov.it/-/ripiano-spesa-farmaceutica-per-acquisti-diretti-anno-2025"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-10-29",
-      "title": "AIFA avvia una valutazione dei Registri di monitoraggio di lunga durata",
-      "url": "https://www.aifa.gov.it/-/aifa-avvia-una-valutazione-dei-registri-di-monitoraggio-di-lunga-durata"
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-11-05",
+      "title": "COFACT (complexe prothrombique humain)",
+      "url": "https://has-sante.fr/jcms/p_4592745/fr/cofact-complexe-prothrombique-humain"
     },
     {
       "country": "FR",
@@ -375,9 +655,23 @@
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
+      "date": "2026-10-23",
+      "title": "ISOPROTRACE (gallium (68Ga) gozétotide)",
+      "url": "https://has-sante.fr/jcms/p_4586524/fr/isoprotrace-gallium-68ga-gozetotide"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
       "date": "2026-10-22",
       "title": "CANRENOATE DE POTASSIUM ESTEVE (canrénoate de potassium)",
       "url": "https://www.has-sante.fr/jcms/p_4586394/fr/canrenoate-de-potassium-esteve-canrenoate-de-potassium"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-10-22",
+      "title": "CANRENOATE DE POTASSIUM ESTEVE (canrénoate de potassium)",
+      "url": "https://has-sante.fr/jcms/p_4586394/fr/canrenoate-de-potassium-esteve-canrenoate-de-potassium"
     },
     {
       "country": "FR",
@@ -417,6 +711,13 @@
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
+      "date": "2026-09-15",
+      "title": "EXDENSUR (dépémokimab)",
+      "url": "https://has-sante.fr/jcms/p_4442712/fr/exdensur-depemokimab"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
       "date": "2026-09-02",
       "title": "INDACATEROL/GLYCOPYRRONIUM (indacatérol/glycopyrronium)",
       "url": "https://www.has-sante.fr/jcms/p_4382509/fr/indacaterol/glycopyrronium-indacaterol/glycopyrronium"
@@ -424,177 +725,23 @@
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
-      "date": "2026-05-06",
-      "title": "NULIBRY (fosdénoptérine)",
-      "url": "https://www.has-sante.fr/jcms/p_3995725/fr/nulibry-fosdenopterine"
+      "date": "2026-09-02",
+      "title": "INDACATEROL/GLYCOPYRRONIUM (indacatérol/glycopyrronium)",
+      "url": "https://has-sante.fr/jcms/p_4382509/fr/indacaterol/glycopyrronium-indacaterol/glycopyrronium"
     },
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
-      "date": "2025-12-10",
-      "title": "EZMEKLY (mirdamétinib)",
-      "url": "https://www.has-sante.fr/jcms/p_3785413/fr/ezmekly-mirdametinib"
+      "date": "2026-05-28",
+      "title": "KYGEVVI (doxécitine/doxribtimine)",
+      "url": "https://www.has-sante.fr/jcms/p_4023264/fr/kygevvi-doxecitine/doxribtimine"
     },
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
-      "date": "2025-12-05",
-      "title": "Recommandation vaccinale contre la varicelle chez les nourrissons de 12 mois et plus – Note de cadrage",
-      "url": "https://www.has-sante.fr/jcms/p_3777770/fr/recommandation-vaccinale-contre-la-varicelle-chez-les-nourrissons-de-12-mois-et-plus-note-de-cadrage"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2025-05-13",
-      "title": "PREVENAR 20 (vaccin pneumococcique polyosidique conjugué (20-valent, adsorbé) ou VPC20)",
-      "url": "https://www.has-sante.fr/jcms/p_3605531/fr/prevenar-20-vaccin-pneumococcique-polyosidique-conjugue-20-valent-adsorbe-ou-vpc20"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2024-10-31",
-      "title": "VUEWAY (gadopiclénol)",
-      "url": "https://www.has-sante.fr/jcms/p_3554683/fr/vueway-gadopiclenol"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2024-10-31",
-      "title": "ELUCIREM (gadopiclénol)",
-      "url": "https://www.has-sante.fr/jcms/p_3554678/fr/elucirem-gadopiclenol"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2024-09-24",
-      "title": "TEVIMBRA (tislélizumab)",
-      "url": "https://www.has-sante.fr/jcms/p_3544505/fr/tevimbra-tislelizumab"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2024-06-03",
-      "title": "TALVEY (talquetamab)",
-      "url": "https://www.has-sante.fr/jcms/p_3520243/fr/talvey-talquetamab"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2024-02-22",
-      "title": "AZELASTINE CHLORHYDRATE / FLUTICASONE PROPIONATE (chlorhydrate d'azelastine / propionate de fluticasone)",
-      "url": "https://www.has-sante.fr/jcms/p_3497183/fr/azelastine-chlorhydrate-/-fluticasone-propionate-chlorhydrate-d-azelastine-/-propionate-de-fluticasone"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2023-12-14",
-      "title": "SOTYKTU (deucravacitinib)",
-      "url": "https://www.has-sante.fr/jcms/p_3479196/fr/sotyktu-deucravacitinib"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2023-12-07",
-      "title": "AKEEGA (niraparib/acétate d’abiratérone)",
-      "url": "https://www.has-sante.fr/jcms/p_3477953/fr/akeega-niraparib/acetate-d-abiraterone"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2023-11-09",
-      "title": "OPZELURA (ruxolitinib)",
-      "url": "https://www.has-sante.fr/jcms/p_3472190/fr/opzelura-ruxolitinib"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2022-11-16",
-      "title": "EVKEEZA (évinacumab)",
-      "url": "https://www.has-sante.fr/jcms/p_3386112/fr/evkeeza-evinacumab"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2022-06-20",
-      "title": "PADCEV (enfortumab vedotin)",
-      "url": "https://www.has-sante.fr/jcms/p_3345565/fr/padcev-enfortumab-vedotin"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2022-05-02",
-      "title": "RYBREVANT (amivantamab)",
-      "url": "https://www.has-sante.fr/jcms/p_3337170/fr/rybrevant-amivantamab"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2022-04-20",
-      "title": "SCEMBLIX (asciminib)",
-      "url": "https://www.has-sante.fr/jcms/p_3333296/fr/scemblix-asciminib"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2022-03-18",
-      "title": "LEVOSIMENDAN (lévosimendan)",
-      "url": "https://www.has-sante.fr/jcms/p_3324932/fr/levosimendan-levosimendan"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2022-02-16",
-      "title": "ASPAVELI (pegcetacoplan)",
-      "url": "https://www.has-sante.fr/jcms/p_3317823/fr/aspaveli-pegcetacoplan"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2022-02-09",
-      "title": "OZAWADE (pitolisant (chlorhydrate))",
-      "url": "https://www.has-sante.fr/jcms/p_3316076/fr/ozawade-pitolisant-chlorhydrate"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2021-06-23",
-      "title": "ENHERTU (trastuzumab déruxtécan)",
-      "url": "https://www.has-sante.fr/jcms/p_3273604/fr/enhertu-trastuzumab-deruxtecan"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2021-05-07",
-      "title": "CALQUENCE (acalabrutinib)",
-      "url": "https://www.has-sante.fr/jcms/p_3265561/fr/calquence-acalabrutinib"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2020-12-18",
-      "title": "BRAFTOVI (encorafenib)",
-      "url": "https://www.has-sante.fr/jcms/p_3225652/fr/braftovi-encorafenib"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2020-05-06",
-      "title": "RINVOQ (upadacitinib)",
-      "url": "https://www.has-sante.fr/jcms/p_3182936/fr/rinvoq-upadacitinib"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2019-06-12",
-      "title": "PROSTATEP (fluorocholine (18F))",
-      "url": "https://www.has-sante.fr/jcms/pprd_2983729/fr/prostatep-fluorocholine-18f"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2019-06-12",
-      "title": "OMNIPAQUE (iohexol)",
-      "url": "https://www.has-sante.fr/jcms/pprd_2983529/fr/omnipaque-iohexol"
+      "date": "2026-05-28",
+      "title": "KYGEVVI (doxécitine/doxribtimine)",
+      "url": "https://has-sante.fr/jcms/p_4023264/fr/kygevvi-doxecitine/doxribtimine"
     }
   ]
 }
