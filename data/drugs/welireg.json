@@ -91,10 +91,18 @@
       "hta_body": "AIFA",
       "decision_date": "2026-05-28",
       "outcome_short": "Reimbursed · class H (von Hippel-Lindau disease)",
-      "opinion": "Reimbursed for tumours associated with von Hippel-Lindau disease (Determina 675/2026, notice in Gazzetta Ufficiale no. 122 of 28 May 2026; the date shown is the Gazzetta notice). Reimbursement for advanced kidney cancer was not found.",
+      "opinion": "Reimbursed for tumours associated with von Hippel-Lindau disease (Determina 675/2026, notice in Gazzetta Ufficiale no. 122 of 28 May 2026; the date shown is the Gazzetta notice). The determina lists advanced kidney cancer as authorised but not among the reimbursed indications.",
       "comparator": "",
       "reimbursement": "Class H, reimbursed by the national health service for von Hippel-Lindau disease (pack of 90 tablets).",
       "documents": [
+        {
+          "label": "AIFA Determina Pres. 675/2026 (official PDF)",
+          "url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/2024"
+        },
+        {
+          "label": "TrovaNormeFarmaco: Determina Pres. 675/2026",
+          "url": "https://trovanorme.aifa.gov.it/#/ricerca-rapida/dettaglio/TNF/aa7abfa1-db6b-4d27-bc8e-7eb9ca189578"
+        },
         {
           "label": "AIFA innovation assessment (WELIREG)",
           "url": "https://www.aifa.gov.it/documents/20142/3810501/WELIREG_19563.pdf"
@@ -106,13 +114,13 @@
       ],
       "price": {
         "public": true,
-        "value": "€14,500.01 ex-factory per pack of 90 tablets (40 mg)",
-        "value_short": "€14,500.01 / pack",
-        "type": "Ex-factory price (public price €23,930.80); confidential discounts may apply",
-        "date": "2026-07-31",
-        "source": "AIFA class H price list, 31 Jul 2026",
-        "source_url": "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_nome-commerciale_31-07-2026.csv",
-        "note": ""
+        "value": "€16,066.49 ex-factory per pack of 90 tablets (40 mg)",
+        "value_short": "€16,066.49 / pack",
+        "type": "Ex-factory price excl. VAT; public price incl. VAT €26,516.13",
+        "date": "2026-05-21",
+        "source": "AIFA Determina Pres. 675/2026",
+        "source_url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/2024",
+        "note": "Mandatory confidential discount for public facilities (not public)."
       }
     }
   },

@@ -90,8 +90,16 @@
       "outcome_short": "Reimbursed · class H",
       "opinion": "Reimbursed as monotherapy for symptomatic, inoperable plexiform neurofibromas in patients aged 2 years and over with NF1 (Determina Pres. 1421/2026, notice in Gazzetta Ufficiale no. 253 of 30 Oct 2026; the date shown is the Gazzetta notice).",
       "comparator": "",
-      "reimbursement": "Class H, reimbursed by the national health service. AIFA's database still lists the 42-capsule pack of 1 mg in class C(nn).",
+      "reimbursement": "Class H, reimbursed by the national health service from 31 Oct 2026. Contract 24 months.",
       "documents": [
+        {
+          "label": "AIFA Determina Pres. 1421/2026 (official PDF)",
+          "url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/2642"
+        },
+        {
+          "label": "TrovaNormeFarmaco: Determina Pres. 1421/2026",
+          "url": "https://trovanorme.aifa.gov.it/#/ricerca-rapida/dettaglio/TNF/949db766-09cf-4447-b213-a5632d7b93ca"
+        },
         {
           "label": "AIFA innovation assessment (EZMEKLY)",
           "url": "https://www.aifa.gov.it/documents/20142/4229001/EZMEKLY_20345_innovativita_v.1_CSE_post_CSE.pdf"
@@ -102,14 +110,14 @@
         }
       ],
       "price": {
-        "public": null,
-        "status_label": "Official price not found yet",
-        "value": "",
-        "type": "",
-        "date": "",
-        "source": "",
-        "source_url": "",
-        "note": "The price document of Determina Pres. 1421/2026 was not found on the AIFA site (checked 14 Dec 2026)."
+        "public": true,
+        "value": "€5,236.14 ex-factory per pack of 42 capsules or dispersible tablets (1 mg); €10,472.28 per pack of 84 dispersible tablets (1 mg) or 42 capsules (2 mg); €20,944.56 per pack of 84 capsules (2 mg)",
+        "value_short": "from €5,236.14 / pack",
+        "type": "Ex-factory price excl. VAT; public price incl. VAT €8,641.73, €17,283.45 and €34,566.90",
+        "date": "2026-10-20",
+        "source": "AIFA Determina Pres. 1421/2026",
+        "source_url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/2642",
+        "note": "Mandatory confidential discount for public facilities (not public)."
       }
     }
   },
