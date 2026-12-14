@@ -47,12 +47,13 @@ data/
     <id>.json              one file per drug
 scripts/
   fetch_ema_overview.py    copies the EMA EPAR summary into each drug file
+  fetch_fr_prices.py       copies French list prices from the official BDPM files
   fetch_news.py            collects news from the HTA bodies' RSS feeds
 .github/workflows/
   fetch-news.yml           runs fetch_news.py once a day
 ```
 
-Both scripts use only Python's standard library (Python 3.9+), respect each site's robots.txt and pause between requests.
+The scripts use only Python's standard library (Python 3.9+), respect each site's robots.txt and pause between requests.
 
 ## Add a drug
 
@@ -68,6 +69,15 @@ Both scripts use only Python's standard library (Python 3.9+), respect each site
    python scripts/fetch_ema_overview.py <new-id>
    ```
 4. Check the page at `http://localhost:8000/#/drug/<new-id>`.
+
+## Update French prices
+
+```
+python scripts/fetch_fr_prices.py --dry-run   # show what would change
+python scripts/fetch_fr_prices.py             # write it
+```
+
+It reads the official [BDPM files](https://base-donnees-publique.medicaments.gouv.fr/telechargement) and fills in `countries.FR.price` (price per pack, reimbursement rate, date, source). A drug needs a French entry first. Drugs with no price in BDPM are left as they are, and so is any price marked `"public": false` by hand: BDPM prices are per pack, not per indication, so check that a new price belongs to the indication you track.
 
 ## HTA bodies across Europe
 

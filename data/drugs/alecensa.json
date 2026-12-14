@@ -78,8 +78,8 @@
         "public": true,
         "value": "€3,836.60 per pack of 224 capsules (150 mg)",
         "type": "Public price excluding dispensing fee (€3,837.62 including fee); reimbursement rate 100%",
-        "date": "2026-08-03",
-        "source": "Base de données publique des médicaments (page updated 3 Aug 2026)",
+        "date": "2026-12-12",
+        "source": "Base de données publique des médicaments (price file updated 12 Dec 2026)",
         "source_url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60639892/extrait",
         "note": "Confidential CEPS discounts are not public.",
         "value_short": "€3,836.60 / pack"
