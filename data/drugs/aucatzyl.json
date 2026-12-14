@@ -8,8 +8,8 @@
   "condition": "Precursor B-Cell Lymphoblastic Leukemia-Lymphoma",
   "indication_tracked": "Aucatzyl is indicated for the treatment of adult patients 26 years of age and above with relapsed or refractory (r/r) B cell precursor acute lymphoblastic leukaemia (B ALL).",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-11-29",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -27,5 +27,12 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {},
+  "pending": {},
+  "pending_docs": {},
+  "no_decision": {
+    "DE": "No G-BA benefit assessment found (checked 29 Nov 2026).",
+    "FR": "No HAS opinion or BDPM listing found (checked 29 Nov 2026).",
+    "IT": "No AIFA classification or reimbursement determina found (checked 29 Nov 2026)."
+  }
 }

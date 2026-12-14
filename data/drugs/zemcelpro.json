@@ -8,8 +8,8 @@
   "condition": "Hematologic Neoplasms, Hematopoietic Stem Cell Transplantation",
   "indication_tracked": "Treatment of adult patients with haematological malignancies requiring an allogeneic haematopoietic stem cell transplantation following myeloablative conditioning for whom no other type of suitable donor cells is available",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-11-29",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -28,5 +28,24 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {},
+  "pending": {
+    "DE": "G-BA benefit assessment started 15 Jun 2026 (D-1359); assessment published 15 Sep 2026; decision expected early December 2026."
+  },
+  "pending_docs": {
+    "DE": [
+      {
+        "label": "G-BA procedure page (D-1359)",
+        "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1377/"
+      },
+      {
+        "label": "G-BA benefit assessment, 15 Sep 2026",
+        "url": "https://www.g-ba.de/downloads/92-975-9979/2026-09-15_Nutzenbewertung-GBA_Dorocubicel_D-1359.pdf"
+      }
+    ]
+  },
+  "no_decision": {
+    "FR": "No HAS opinion or BDPM listing found (checked 29 Nov 2026).",
+    "IT": "No AIFA classification or reimbursement determina found (checked 29 Nov 2026)."
+  }
 }

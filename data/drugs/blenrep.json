@@ -8,8 +8,8 @@
   "condition": "Multiple Myeloma",
   "indication_tracked": "Blenrep is indicated in adults for the treatment of relapsed or refractory multiple myeloma: in combination with bortezomib and dexamethasone in patients who have received at least one prior therapy; and in combination with pomalidomide and dexamethasone in patients who have received at least one prior therapy including lenalidomide.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-11-29",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [],
@@ -24,5 +24,96 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2026-10-01",
+      "outcome_short": "Mostly not proven · non-quantifiable (BVd, ≥4 prior lines)",
+      "opinion": "Two decisions of 1 Oct 2026. With bortezomib + dexamethasone (D-1243): after 1–3 prior therapies, added benefit not proven despite an overall survival advantage; after at least 4 prior therapies, indication (Anhaltspunkt) of a non-quantifiable added benefit where daratumumab + bortezomib + dexamethasone is a suitable option. With pomalidomide + dexamethasone (D-1244): added benefit not proven in both populations.",
+      "comparator": "Individualised therapy chosen from listed regimens (e.g. carfilzomib-, daratumumab-, isatuximab-, elotuzumab- or pomalidomide-based combinations), depending on prior treatment",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA decision, 1 Oct 2026 (with bortezomib + dexamethasone, D-1243)",
+          "url": "https://www.g-ba.de/downloads/39-261-8041/2026-10-01_AM-RL-XII_Belantamab-Mafodotin_D-1243.pdf"
+        },
+        {
+          "label": "G-BA decision, 1 Oct 2026 (with pomalidomide + dexamethasone, D-1244)",
+          "url": "https://www.g-ba.de/downloads/39-261-8042/2026-10-01_AM-RL-XII_Belantamab-Mafodotin_D-1244.pdf"
+        },
+        {
+          "label": "G-BA procedure page (D-1244)",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1330/"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€208,894.39–242,010.10 per patient, first year (with bortezomib + dexamethasone); €95,743.73–177,193.25 (with pomalidomide + dexamethasone)",
+        "value_short": "€208,894–242,010 / year (BVd)",
+        "type": "Annual therapy cost of the combination in the G-BA decisions (first treatment year)",
+        "date": "2026-10-01",
+        "source": "G-BA decisions of 1 Oct 2026",
+        "source_url": "https://www.g-ba.de/downloads/39-261-8041/2026-10-01_AM-RL-XII_Belantamab-Mafodotin_D-1243.pdf",
+        "note": ""
+      }
+    },
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2026-08-26",
+      "outcome_short": "SMR low (faible) · ASMR V",
+      "opinion": "Opinion for initial listing (inscription) of 26 Aug 2026: SMR low in the indication of the marketing authorisation; no clinical added value (ASMR V) in the current treatment strategy.",
+      "comparator": "",
+      "reimbursement": "Listed in BDPM as not reimbursed and not approved for hospital use (agréé collectivités) at the time of checking.",
+      "documents": [
+        {
+          "label": "HAS opinion page",
+          "url": "https://www.has-sante.fr/jcms/p_4386695"
+        },
+        {
+          "label": "BDPM entry (SMR/ASMR source)",
+          "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64975189/extrait"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Free price (prix libre), not reimbursed, per BDPM. Checked in the French public medicines database (BDPM) on 29 Nov 2026."
+      }
+    },
+    "IT": {
+      "hta_body": "AIFA",
+      "decision_date": "2026-09-03",
+      "outcome_short": "Reimbursed · class H · AIFA registry",
+      "opinion": "Reimbursement of both combinations (with bortezomib + dexamethasone after ≥1 prior therapy; with pomalidomide + dexamethasone after ≥1 prior therapy including lenalidomide), Determina Pres. 1191/2026 of 3 Sep 2026. Use under the national health service possible from 11 Sep 2026 (AIFA registry notice).",
+      "comparator": "",
+      "reimbursement": "Class H (hospital use), reimbursed by the national health service, with an AIFA monitoring registry.",
+      "documents": [
+        {
+          "label": "AIFA Determina Pres. 1191/2026",
+          "url": "https://www.aifa.gov.it/documents/20142/847786/Determina_Pres-1191-2026_BLENREP.pdf"
+        },
+        {
+          "label": "AIFA registry notice, 11 Sep 2026",
+          "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-blenrep-1"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€21,468.37 ex-factory per 100 mg vial (€15,027.85 per 70 mg vial)",
+        "value_short": "€21,468.37 / 100 mg vial",
+        "type": "Ex-factory price (public price €35,431.40 per 100 mg vial); confidential discounts may apply",
+        "date": "2026-09-03",
+        "source": "AIFA Determina Pres. 1191/2026",
+        "source_url": "https://www.aifa.gov.it/documents/20142/847786/Determina_Pres-1191-2026_BLENREP.pdf",
+        "note": ""
+      }
+    }
+  },
+  "no_decision": {},
+  "pending": {},
+  "pending_docs": {}
 }
