@@ -8,8 +8,8 @@
   "condition": "Fallopian Tube Neoplasms, Peritoneal Neoplasms, Carcinoma, Ovarian Epithelial",
   "indication_tracked": "Sepalna is indicated as monotherapy for the maintenance treatment of adult patients with advanced (FIGO Stages III and IV) epithelial high-grade ovarian, fallopian tube or primary peritoneal cancer who are in response (complete or partial) following completion of first-line platinum-based chemotherapy.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [],
@@ -24,5 +24,12 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {},
+  "pending": {},
+  "pending_docs": {},
+  "no_decision": {
+    "DE": "No G-BA benefit assessment found (checked 14 Dec 2026).",
+    "FR": "No HAS opinion or BDPM listing found (checked 14 Dec 2026).",
+    "IT": "No AIFA classification or reimbursement determina found (checked 14 Dec 2026)."
+  }
 }

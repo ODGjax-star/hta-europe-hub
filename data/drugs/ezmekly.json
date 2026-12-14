@@ -8,8 +8,8 @@
   "condition": "Neurofibromatosis 1, Neurofibroma, Plexiform",
   "indication_tracked": "Ezmekly as monotherapy is indicated for the treatment of symptomatic, inoperable plexiform neurofibromas (PN) in paediatric and adult patients with neurofibromatosis type 1 (NF1) aged 2 years and above.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -28,6 +28,34 @@
     "epar_summary_copied": "2026-11-21"
   },
   "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2026-03-19",
+      "outcome_short": "Hint of a non-quantifiable added benefit (orphan)",
+      "opinion": "Hint (Anhaltspunkt) of a non-quantifiable added benefit, because the data do not allow quantification (orphan medicine).",
+      "comparator": "Not set: orphan medicine, added benefit deemed proven by the authorisation",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA procedure page",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1268/"
+        },
+        {
+          "label": "G-BA decision, 19 Mar 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7735/2026-03-19_AM-RL-XII_Mirdametinib_D-1246_BAnz.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€79,031.49–315,399.50 per patient per year",
+        "value_short": "€79,031.49–315,399.50 / year",
+        "type": "Annual therapy cost in the G-BA decision",
+        "date": "2026-03-19",
+        "source": "G-BA decision of 19 Mar 2026",
+        "source_url": "https://www.g-ba.de/downloads/39-261-7735/2026-03-19_AM-RL-XII_Mirdametinib_D-1246_BAnz.pdf",
+        "note": ""
+      }
+    },
     "FR": {
       "hta_body": "HAS – Commission de la Transparence",
       "decision_date": "2025-12-10",
@@ -55,6 +83,37 @@
         "note": "Confidential CEPS discounts are not public.",
         "value_short": "from €5,478.98 / pack"
       }
+    },
+    "IT": {
+      "hta_body": "AIFA",
+      "decision_date": "2026-10-30",
+      "outcome_short": "Reimbursed · class H",
+      "opinion": "Reimbursed as monotherapy for symptomatic, inoperable plexiform neurofibromas in patients aged 2 years and over with NF1 (Determina Pres. 1421/2026, notice in Gazzetta Ufficiale no. 253 of 30 Oct 2026; the date shown is the Gazzetta notice).",
+      "comparator": "",
+      "reimbursement": "Class H, reimbursed by the national health service. AIFA's database still lists the 42-capsule pack of 1 mg in class C(nn).",
+      "documents": [
+        {
+          "label": "AIFA innovation assessment (EZMEKLY)",
+          "url": "https://www.aifa.gov.it/documents/20142/4229001/EZMEKLY_20345_innovativita_v.1_CSE_post_CSE.pdf"
+        },
+        {
+          "label": "AIFA innovative medicines list, 31 Oct 2026 (cites the determina)",
+          "url": "https://www.aifa.gov.it/documents/20142/3329101/Farmaci_innovativi_31.10.2026.ods"
+        }
+      ],
+      "price": {
+        "public": null,
+        "status_label": "Official price not found yet",
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "The price document of Determina Pres. 1421/2026 was not found on the AIFA site (checked 14 Dec 2026)."
+      }
     }
-  }
+  },
+  "pending": {},
+  "pending_docs": {},
+  "no_decision": {}
 }

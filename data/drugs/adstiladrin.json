@@ -8,8 +8,8 @@
   "condition": "Non-Muscle Invasive Bladder Neoplasms",
   "indication_tracked": "Adstiladrin is indicated as monotherapy for the treatment of adult patients with Bacillus Calmette-Guérin (BCG)-unresponsive non-muscle invasive bladder cancer (NMIBC) with carcinoma in situ (CIS) with or without papillary tumours.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -27,5 +27,20 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {},
+  "pending": {
+    "IT": "Class C(nn) since 23 Aug 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 1125/2026."
+  },
+  "pending_docs": {
+    "IT": [
+      {
+        "label": "AIFA Determina Pres. 1125/2026",
+        "url": "https://www.aifa.gov.it/documents/20142/4011501/Determina-Pres-1125-2026_ADSTILADRIN.pdf"
+      }
+    ]
+  },
+  "no_decision": {
+    "DE": "No G-BA benefit assessment found (checked 14 Dec 2026).",
+    "FR": "No HAS opinion or BDPM listing found (checked 14 Dec 2026)."
+  }
 }

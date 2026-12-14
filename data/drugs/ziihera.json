@@ -8,8 +8,8 @@
   "condition": "Biliary Tract Neoplasms",
   "indication_tracked": "Ziihera as monotherapy is indicated for the treatment of adults with unresectable locally advanced or metastatic HER2-positive (IHC3+) biliary tract cancer (BTC) previously treated with at least one prior line of systemic therapy (for biomarker-based patient selection, see section 4.2).",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -27,5 +27,93 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2026-08-06",
+      "outcome_short": "Hint of a non-quantifiable added benefit (orphan)",
+      "opinion": "Hint (Anhaltspunkt) of a non-quantifiable added benefit, because the data do not allow quantification (orphan medicine).",
+      "comparator": "Not set: orphan medicine, added benefit deemed proven by the authorisation",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA procedure page",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1312/"
+        },
+        {
+          "label": "G-BA decision, 6 Aug 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7957/2026-08-06_AM-RL-XII_Zanidatamab_D-1308_BAnz.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€620,589.70 per patient per year",
+        "value_short": "€620,589.70 / year",
+        "type": "Annual therapy cost in the G-BA decision",
+        "date": "2026-08-06",
+        "source": "G-BA decision of 6 Aug 2026",
+        "source_url": "https://www.g-ba.de/downloads/39-261-7957/2026-08-06_AM-RL-XII_Zanidatamab_D-1308_BAnz.pdf",
+        "note": "Includes €124.84 of additional GKV services."
+      }
+    },
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2026-06-03",
+      "outcome_short": "SMR low (not eligible for FOLFOX) / insufficient (others) · ASMR V",
+      "opinion": "Opinion for initial listing (inscription) of 3 Jun 2026: SMR low only in patients not eligible for FOLFOX chemotherapy, with no clinical added value (ASMR V) pending further data; SMR insufficient for reimbursement in the rest of the indication.",
+      "comparator": "",
+      "reimbursement": "Marketed in France, but BDPM shows no reimbursement rate and no approval for hospital use (agréé collectivités) at the time of checking.",
+      "documents": [
+        {
+          "label": "HAS opinion page",
+          "url": "https://www.has-sante.fr/jcms/p_4070741"
+        },
+        {
+          "label": "BDPM entry (SMR/ASMR source)",
+          "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64817495/extrait"
+        }
+      ],
+      "price": {
+        "public": null,
+        "status_label": "No price in BDPM",
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "No price listed in the French public medicines database (BDPM) on 14 Dec 2026."
+      }
+    },
+    "IT": {
+      "hta_body": "AIFA",
+      "decision_date": "2026-11-11",
+      "outcome_short": "Reimbursed · class H · AIFA registry",
+      "opinion": "Reimbursed in the full authorised indication (Determina Pres. 1590/2026 of 11 Nov 2026). Use under the national health service possible from 19 Nov 2026 (AIFA registry notice).",
+      "comparator": "",
+      "reimbursement": "Class H (hospital use), reimbursed by the national health service, with an AIFA monitoring registry.",
+      "documents": [
+        {
+          "label": "AIFA Determina Pres. 1590/2026",
+          "url": "https://www.aifa.gov.it/documents/20142/961234/Determina_Pres-1590-2026_ZIIHERA-zanidatamab.pdf"
+        },
+        {
+          "label": "AIFA registry notice",
+          "url": "https://www.aifa.gov.it/en/-/attivazione-web-registro-di-monitoraggio-ziihera"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€7,543.28 ex-factory per pack of 2 vials (300 mg)",
+        "value_short": "€7,543.28 / 2 vials",
+        "type": "Ex-factory price (public price €12,450.28); confidential discounts may apply",
+        "date": "2026-11-11",
+        "source": "AIFA Determina Pres. 1590/2026",
+        "source_url": "https://www.aifa.gov.it/documents/20142/961234/Determina_Pres-1590-2026_ZIIHERA-zanidatamab.pdf",
+        "note": ""
+      }
+    }
+  },
+  "pending": {},
+  "pending_docs": {},
+  "no_decision": {}
 }

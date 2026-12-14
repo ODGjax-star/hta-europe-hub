@@ -8,8 +8,8 @@
   "condition": "Giant Cell Tumor of Tendon Sheath",
   "indication_tracked": "Romvimza is indicated for treatment of adult patients with symptomatic tenosynovial giant cell tumour (TGCT) associated with clinically relevant physical function deterioration and in whom surgical options have been exhausted or would induce unacceptable morbidity or disability.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -26,5 +26,74 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2026-04-16",
+      "outcome_short": "Indication of a considerable added benefit (orphan)",
+      "opinion": "Indication (Hinweis) of a considerable added benefit (orphan medicine).",
+      "comparator": "Not set: orphan medicine, added benefit deemed proven by the authorisation",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA procedure page",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1274/"
+        },
+        {
+          "label": "G-BA decision, 16 Apr 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7775/2026-04-16_AM-RL-XII_Vimseltinib_D-1253_BAnz.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€335,979.11 per patient per year",
+        "value_short": "€335,979.11 / year",
+        "type": "Annual therapy cost in the G-BA decision (first treatment year)",
+        "date": "2026-04-16",
+        "source": "G-BA decision of 16 Apr 2026",
+        "source_url": "https://www.g-ba.de/downloads/39-261-7775/2026-04-16_AM-RL-XII_Vimseltinib_D-1253_BAnz.pdf",
+        "note": ""
+      }
+    },
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2026-02-04",
+      "outcome_short": "SMR important · ASMR III",
+      "opinion": "Opinion for initial listing (inscription) of 4 Feb 2026: SMR important in the indication of the marketing authorisation; moderate clinical added value (ASMR III).",
+      "comparator": "",
+      "reimbursement": "Marketed in France, but BDPM shows no reimbursement rate and no approval for hospital use (agréé collectivités) at the time of checking.",
+      "documents": [
+        {
+          "label": "HAS opinion page",
+          "url": "https://www.has-sante.fr/jcms/p_3893223"
+        },
+        {
+          "label": "BDPM entry (SMR/ASMR source)",
+          "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68364291/extrait"
+        }
+      ],
+      "price": {
+        "public": null,
+        "status_label": "No price in BDPM",
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "No price listed in the French public medicines database (BDPM) on 14 Dec 2026."
+      }
+    }
+  },
+  "pending": {
+    "IT": "Class C(nn) since 5 Apr 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 418/2026."
+  },
+  "pending_docs": {
+    "IT": [
+      {
+        "label": "AIFA Determina Pres. 418/2026",
+        "url": "https://www.aifa.gov.it/documents/20142/3612905/Determina-Pres-418-2026_ROMVIMZA.pdf"
+      }
+    ]
+  },
+  "no_decision": {}
 }

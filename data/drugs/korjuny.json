@@ -8,8 +8,8 @@
   "condition": "Ascites",
   "indication_tracked": "Korjuny is indicated for the intraperitoneal treatment of malignant ascites in adults with epithelial cellular adhesion molecule (EpCAM)-positive carcinomas, who are not eligible for further systemic anticancer therapy.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [],
@@ -24,5 +24,20 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {},
+  "pending": {
+    "IT": "Not yet classified by AIFA: its class C(nn) list of 24 Nov 2026 says the company must first meet obligations set by the EU decision."
+  },
+  "pending_docs": {
+    "IT": [
+      {
+        "label": "AIFA class C(nn) list, 24 Nov 2026",
+        "url": "https://www.aifa.gov.it/documents/20142/847358/lista_farmaci_valutati_inserimento_classe_Cnn_24.11.2026.ods"
+      }
+    ]
+  },
+  "no_decision": {
+    "DE": "No G-BA benefit assessment found (checked 14 Dec 2026).",
+    "FR": "No HAS opinion or BDPM listing found (checked 14 Dec 2026)."
+  }
 }

@@ -8,8 +8,8 @@
   "condition": "Non-Muscle Invasive Bladder Neoplasms",
   "indication_tracked": "Anktiva in combination with Bacillus Calmette-Guérin (BCG) is indicated for the treatment of adult patients with BCG-unresponsive non-muscle invasive bladder cancer (NMIBC) with carcinoma in situ (CIS) with or without papillary tumours.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -26,5 +26,26 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {},
+  "pending": {
+    "DE": "G-BA benefit assessment started 15 Sep 2026 (D-1376); assessment due 15 Dec 2026; decision expected early March 2027.",
+    "IT": "Class C(nn) since 11 Jun 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 691/2026."
+  },
+  "pending_docs": {
+    "DE": [
+      {
+        "label": "G-BA procedure page (D-1376)",
+        "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1402/"
+      }
+    ],
+    "IT": [
+      {
+        "label": "AIFA Determina Pres. 691/2026",
+        "url": "https://www.aifa.gov.it/documents/20142/3733701/Determina-Pres-691-2026_ANKTIVA.pdf"
+      }
+    ]
+  },
+  "no_decision": {
+    "FR": "No HAS opinion or BDPM listing found (checked 14 Dec 2026)."
+  }
 }

@@ -8,8 +8,8 @@
   "condition": "Glioma",
   "indication_tracked": "Ojemda is indicated as monotherapy for the treatment of patients 6 months of age and older with paediatric low-grade glioma (LGG) harbouring a BRAF fusion or rearrangement, or BRAF V600 mutation, who have progressed after one or more prior systemic therapies (for biomarkers-based patient selection, see section 4.2)",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -27,5 +27,53 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2026-11-05",
+      "outcome_short": "Hint of a non-quantifiable added benefit (orphan)",
+      "opinion": "Hint (Anhaltspunkt) of a non-quantifiable added benefit, because the data do not allow quantification (orphan medicine).",
+      "comparator": "Not set: orphan medicine, added benefit deemed proven by the authorisation",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA procedure page",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1342/"
+        },
+        {
+          "label": "G-BA decision, 5 Nov 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-8089/2026-11-05_AM-RL-XII_Tovorafenib_D-1319.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€239,405.23–477,950.42 per patient per year",
+        "value_short": "€239,405.23–477,950.42 / year",
+        "type": "Annual therapy cost in the G-BA decision",
+        "date": "2026-11-05",
+        "source": "G-BA decision of 5 Nov 2026",
+        "source_url": "https://www.g-ba.de/downloads/39-261-8089/2026-11-05_AM-RL-XII_Tovorafenib_D-1319.pdf",
+        "note": ""
+      }
+    }
+  },
+  "pending": {
+    "FR": "Marketed in France (declared 2 Sep 2026); no HAS opinion in BDPM yet. Checked in the French public medicines database (BDPM) on 14 Dec 2026.",
+    "IT": "Class C(nn) since 9 Aug 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 1021/2026."
+  },
+  "pending_docs": {
+    "FR": [
+      {
+        "label": "BDPM entry",
+        "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63391676/extrait"
+      }
+    ],
+    "IT": [
+      {
+        "label": "AIFA Determina Pres. 1021/2026",
+        "url": "https://www.aifa.gov.it/documents/20142/3899801/Determina-Pres-1021-2026_OJEMDA.pdf"
+      }
+    ]
+  },
+  "no_decision": {}
 }
