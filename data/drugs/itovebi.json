@@ -8,7 +8,7 @@
   "condition": "Breast Neoplasms",
   "indication_tracked": "Itovebi, in combination with palbociclib and fulvestrant, is indicated for the treatment of adult patients with PIK3CA-mutated, oestrogen receptor (ER)-positive, HER2-negative, locally advanced or metastatic breast cancer, following recurrence on or within 12 months of completing adjuvant endocrine treatment (see section 5.1). Patients previously treated with a CDK 4/6 inhibitor in the (neo)adjuvant setting should have had an interval of at least 12 months between termination of CDK 4/6 inhibitor treatment and the detection of recurrence. In pre/perimenopausal women and in men, endocrine therapy should be combined with a luteinising hormone releasing hormone (LHRH) agonist.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-22",
+  "last_checked": "2026-12-14",
   "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
@@ -77,19 +77,23 @@
         "date": "",
         "source": "",
         "source_url": "",
-        "note": "No price in BDPM yet. Checked in the French public medicines database (BDPM) on 22 Nov 2026."
+        "note": "No price in BDPM yet. Checked in the French public medicines database (BDPM) on 14 Dec 2026."
       }
     },
     "IT": {
       "hta_body": "AIFA",
       "decision_date": "2026-09-03",
-      "outcome_short": "Reimbursed (class A–H decision)",
-      "opinion": "AIFA reimbursement decision DET PRES/UPR 1184/2026 (3 Sep 2026, effective 11 Sep 2026), type 'Modifica classe di rimborsabilità (classi A-H)'. Before that, class C(nn) since Oct 2025 (Determina 1364/2025).",
+      "outcome_short": "Reimbursed · class H",
+      "opinion": "Reimbursed in combination with palbociclib and fulvestrant in the full authorised indication (Determina Pres. 1184/2026 of 3 Sep 2026, notice in Gazzetta Ufficiale no. 210 of 10 Sep 2026). Before that, class C(nn) since Oct 2025 (Determina 1364/2025).",
       "comparator": "",
-      "reimbursement": "Reimbursed by the national health service (class A or H). The exact class and conditions are in the determina on TrovaNormeFarmaco.",
+      "reimbursement": "Class H, reimbursed by the national health service from 11 Sep 2026. Contract 24 months.",
       "documents": [
         {
-          "label": "AIFA DET PRES/UPR 1184/2026 (TrovaNormeFarmaco)",
+          "label": "AIFA Determina Pres. 1184/2026 (official PDF)",
+          "url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/2522"
+        },
+        {
+          "label": "TrovaNormeFarmaco: Determina Pres. 1184/2026",
           "url": "https://trovanorme.aifa.gov.it/#/ricerca-rapida/dettaglio/TNF/d6fcf76c-7761-4bb2-8349-c88c7c431589"
         },
         {
@@ -98,13 +102,14 @@
         }
       ],
       "price": {
-        "public": null,
-        "value": "",
-        "type": "",
-        "date": "",
-        "source": "",
-        "source_url": "",
-        "note": "Not yet in AIFA's public class A/H lists (latest list 30 Jun 2026 is older than this decision)."
+        "public": true,
+        "value": "€12,565.00 ex-factory per pack of 28 tablets (9 mg); €6,282.50 per pack of 28 tablets (3 mg)",
+        "value_short": "€12,565.00 / 28 × 9 mg",
+        "type": "Ex-factory price excl. VAT; public price incl. VAT €20,737.28 and €10,368.64",
+        "date": "2026-09-03",
+        "source": "AIFA Determina Pres. 1184/2026",
+        "source_url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/2522",
+        "note": "Mandatory confidential discount for public facilities (not public)."
       }
     }
   },

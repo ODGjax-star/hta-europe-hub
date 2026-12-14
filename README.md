@@ -60,7 +60,7 @@ The scripts use only Python's standard library (Python 3.9+), respect each site'
 1. Copy an existing file in `data/drugs/` (for example `alecensa.json`) to `data/drugs/<new-id>.json` and edit it by hand:
    - `brand`, `inn`, `company`, `therapy_area`, `disease_area`, `condition`, `indication_tracked`
    - `eu`: authorisation dates, `epar_url` (the EMA medicine page), `epar_summary_url`, `jca` / `jca_note`
-   - `countries.DE` / `FR` / `IT`: `hta_body`, `decision_date` (YYYY-MM-DD), `outcome_short`, `opinion`, `comparator`, `reimbursement`, `documents` (label + link to the official document)
+   - `countries.DE` / `FR` / `IT`: `hta_body`, `decision_date` (YYYY-MM-DD; after a reassessment use the latest, and put the first one in `first_decision_date`), `outcome_short`, `opinion`, `comparator`, `reimbursement`, `documents` (label + link to the official document)
    - `price` per country: set `public` to `true` with `value`, `type`, `date`, `source`, `source_url`; `false` when the price is confidential; `null` when not added yet. Never guess a price.
    - No decision yet in a country? Leave it out of `countries` and add a line under `pending`, for example `"pending": {"FR": "No HAS opinion yet."}`
 2. Add the id to `data/drugs/index.json`.

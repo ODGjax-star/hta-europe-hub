@@ -8,7 +8,7 @@
   "condition": "Small Cell Lung Carcinoma, Carcinoma, Non-Small-Cell Lung, Esophageal Squamous Cell Carcinoma",
   "indication_tracked": "Small cell lung cancer (SCLC) Hetronifly in combination with carboplatin and etoposide is indicated for the first‑line treatment of adult patients with extensive‑stage small cell lung cancer (ES‑SCLC). Non-small cell lung carcinoma (NSCLC) Hetronifly in combination with carboplatin and pemetrexed is indicated for the first-line treatment of adult non-squamous NSCLC patients with no EGFR, ALK or ROS1 positive mutations and who have: locally advanced NSCLC who are not candidates for surgery or radiotherapy, or metastatic NSCLC. Oesophageal squamous cell carcinoma (OSCC) Hetronifly in combination with fluoropyrimidine- and platinum-based chemotherapy is indicated for the first-line treatment of adult patients with unresectable, locally advanced, recurrent or metastatic oesophageal squamous cell carcinoma whose tumours express PD-L1 with a CPS ≥ 5.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-22",
+  "last_checked": "2026-12-14",
   "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
@@ -29,7 +29,7 @@
       "hta_body": "G-BA",
       "decision_date": "2025-10-16",
       "outcome_short": "Hint of a non-quantifiable added benefit (orphan)",
-      "opinion": "Hint (Anhaltspunkt) of a non-quantifiable added benefit, because the data do not allow quantification (orphan medicine; ES-SCLC, first line, with carboplatin and etoposide).",
+      "opinion": "Hint (Anhaltspunkt) of a non-quantifiable added benefit, because the data do not allow quantification (orphan medicine; ES-SCLC, first line, with carboplatin and etoposide). The orphan status has since been withdrawn: G-BA is reassessing this indication and assessing three new ones (two in non-small cell lung cancer, one in oesophageal cancer), with decisions expected at the end of January 2027.",
       "comparator": "Not set: orphan medicine, added benefit deemed proven by the authorisation",
       "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
       "documents": [
@@ -40,6 +40,10 @@
         {
           "label": "G-BA decision, 16 Oct 2025",
           "url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf"
+        },
+        {
+          "label": "G-BA reassessment after loss of orphan status (ongoing)",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1390/"
         }
       ],
       "price": {
@@ -77,19 +81,23 @@
         "date": "",
         "source": "",
         "source_url": "",
-        "note": "No public price in BDPM (hospital medicine). Checked in the French public medicines database (BDPM) on 22 Nov 2026."
+        "note": "No public price in BDPM (hospital medicine). Checked in the French public medicines database (BDPM) on 14 Dec 2026."
       }
     },
     "IT": {
       "hta_body": "AIFA",
       "decision_date": "2026-01-16",
       "outcome_short": "Reimbursed · class H · AIFA registry",
-      "opinion": "Reimbursement class decided by AIFA (DET/PRES 20/2026, effective 28 Jan 2026). Before that, class C(nn) since May 2025 (Determina 689/2025).",
+      "opinion": "Reimbursed with carboplatin and etoposide in first-line extensive-stage small cell lung cancer (Determina Pres. 20/2026 of 16 Jan 2026, in force since 28 Jan 2026). Before that, class C(nn) since May 2025 (Determina 689/2025).",
       "comparator": "",
       "reimbursement": "Class H (hospital use), reimbursed by the national health service, with an AIFA monitoring registry.",
       "documents": [
         {
-          "label": "AIFA DET/PRES 20/2026 (TrovaNormeFarmaco)",
+          "label": "AIFA Determina Pres. 20/2026 (official PDF)",
+          "url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/1385"
+        },
+        {
+          "label": "TrovaNormeFarmaco: Determina Pres. 20/2026",
           "url": "https://trovanorme.aifa.gov.it/#/ricerca-rapida/dettaglio/TNF/11d8f4a0-ef27-40a9-a6d7-32e7ced66306"
         },
         {
@@ -103,13 +111,13 @@
       ],
       "price": {
         "public": true,
-        "value": "€1,694.62 ex-factory per 10 ml vial (10 mg/ml)",
-        "value_short": "€1,694.62 / vial",
-        "type": "Ex-factory price (public price €2,796.79); confidential discounts may apply",
-        "date": "2026-06-30",
-        "source": "AIFA list of class H medicines, 30 Jun 2026",
-        "source_url": "https://www.aifa.gov.it/liste-farmaci-a-h",
-        "note": ""
+        "value": "€1,877.69 ex-factory per 10 ml vial (10 mg/ml)",
+        "value_short": "€1,877.69 / vial",
+        "type": "Ex-factory price excl. VAT; public price incl. VAT €3,098.94",
+        "date": "2026-01-16",
+        "source": "AIFA Determina Pres. 20/2026",
+        "source_url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/1385",
+        "note": "Mandatory confidential discount for public facilities (not public)."
       }
     }
   },

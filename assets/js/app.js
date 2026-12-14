@@ -420,13 +420,13 @@
     const euDate = eu.indication_authorisation || eu.initial_authorisation;
     const days = (iso) => euDate && iso ? Math.round((new Date(iso) - new Date(euDate)) / 86400000) : null;
     const events = [{ date: eu.chmp_opinion_indication, who: "🇪🇺 EMA – CHMP opinion", what: "Positive opinion" }, { date: euDate, who: "🇪🇺 European Commission", what: "EU approval of this indication", eu: true }]
-      .concat(codes.map((c) => ({ date: d.countries[c].decision_date, who: flagName(c) + " – " + esc(d.countries[c].hta_body), what: d.countries[c].outcome_short || "" })))
+      .concat(codes.map((c) => ({ date: d.countries[c].decision_date, first: d.countries[c].first_decision_date, who: flagName(c) + " – " + esc(d.countries[c].hta_body), what: d.countries[c].outcome_short || "" })))
       .concat(others.map((o) => ({ date: o.date, who: cName(o.country, o.label) + " – " + esc(o.body), what: o.outcome })))
       .filter((e) => e.date).sort((a, b) => a.date.localeCompare(b.date));
     const timeline = '<ol class="timeline">' + events.map((e) => {
-      const n = days(e.date);
+      const n = days(e.first || e.date);
       return '<li class="' + (e.eu ? "eu" : "") + '"><span class="t-date">' + fmtDate(e.date) + '</span><span class="t-who">' + e.who + '</span><span class="t-what">' + esc(e.what) +
-        (n !== null && !e.eu ? ' <span class="pill grey">' + (n >= 0 ? n + " days after EU approval" : Math.abs(n) + " days before EU approval") + "</span>" : "") + "</span></li>";
+        (n !== null && !e.eu ? ' <span class="pill grey">' + (e.first ? "First decision " + fmtDate(e.first) + ": " : "") + (n >= 0 ? n + " days after EU approval" : Math.abs(n) + " days before EU approval") + "</span>" : "") + "</span></li>";
     }).join("") + "</ol>" + COUNTRY_ORDER.filter((c) => !d.countries[c]).map((c) => '<p class="small muted">' + flagName(c) + (d.countries_checked === false ? ": not checked yet." : ": no decision yet.") + "</p>").join("");
     const emptyRow = (n) => codes.length ? "" : '<tr><td colspan="' + n + '" class="muted">' + (d.countries_checked === false ? "National decisions not added yet." : "No national decision yet.") + '</td></tr>';
 

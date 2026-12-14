@@ -7,7 +7,7 @@
   "disease_area": "Breast cancer",
   "condition": "HR-positive, HER2-negative early breast cancer at high risk of recurrence",
   "indication_tracked": "Adjuvant treatment in combination with an aromatase inhibitor",
-  "last_checked": "2026-11-20",
+  "last_checked": "2026-12-14",
   "eu": {
     "ema_product_number": "",
     "initial_authorisation": "2017-08-22",
@@ -52,14 +52,23 @@
     },
     "FR": {
       "hta_body": "HAS – Commission de la Transparence",
-      "decision_date": "2025-07-16",
+      "decision_date": "2026-09-16",
+      "first_decision_date": "2025-07-16",
       "outcome_short": "SMR insufficient · not recommended",
-      "opinion": "Unfavourable opinion for reimbursement. SMR insufficient; ASMR not applicable.",
+      "opinion": "Unfavourable opinion for reimbursement, given twice: on 16 Jul 2025 and again on 16 Sep 2026. SMR insufficient; ASMR not applicable. HAS cites the modest effect on invasive disease-free survival, no robust overall survival data and added toxicity.",
       "comparator": "Standard endocrine therapy",
       "reimbursement": "Not recommended for reimbursement in the adjuvant indication (still reimbursed in metastatic breast cancer).",
       "documents": [
         {
-          "label": "HAS opinion page",
+          "label": "HAS opinion page (16 Sep 2026)",
+          "url": "https://www.has-sante.fr/jcms/p_4460997"
+        },
+        {
+          "label": "Full opinion CT-21717 (16 Sep 2026)",
+          "url": "https://www.has-sante.fr/upload/docs/evamed/CT-21717_KISQALI_PIC_INS_AvisDef_CT21717.pdf"
+        },
+        {
+          "label": "HAS opinion page (16 Jul 2025)",
           "url": "https://has-sante.fr/jcms/p_3637179/fr/kisqali-ribociclib-cancer-du-sein-precoce"
         },
         {
@@ -72,8 +81,8 @@
         "value": "",
         "type": "",
         "date": "",
-        "source": "HAS opinion CT-21188",
-        "source_url": "https://www.has-sante.fr/upload/docs/evamed/CT-21188_KISQALI_PIC_EI_AvisDef_CT21188.pdf",
+        "source": "HAS opinion CT-21717",
+        "source_url": "https://www.has-sante.fr/upload/docs/evamed/CT-21717_KISQALI_PIC_INS_AvisDef_CT21717.pdf",
         "note": "Not reimbursed in this indication, so no price applies to it.",
         "status_label": "Not reimbursed"
       }

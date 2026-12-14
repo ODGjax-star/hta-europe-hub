@@ -8,7 +8,7 @@
   "condition": "Breast Neoplasms",
   "indication_tracked": "Inluriyo is indicated as monotherapy for the treatment of adult patients with oestrogen receptor (ER)-positive, HER2-negative, locally advanced or metastatic breast cancer with an activating ESR1-mutation, who have disease progression following prior treatment with an endocrine based regimen (for biomarker-based patient selection, see section 4.2).In pre- or perimenopausal women, or men, Inluriyo should be combined with a luteinising hormone-releasing hormone (LHRH) agonist.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-22",
+  "last_checked": "2026-12-14",
   "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
@@ -67,7 +67,7 @@
     }
   },
   "pending": {
-    "FR": "Marketed in France (declared 22 Jun 2026); no HAS opinion in BDPM yet. Checked in the French public medicines database (BDPM) on 22 Nov 2026.",
+    "FR": "Marketed in France (declared 22 Jun 2026); no HAS opinion in BDPM yet. Checked in the French public medicines database (BDPM) on 14 Dec 2026.",
     "IT": "Class C(nn): authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 541/2026, Gazzetta Ufficiale 2026-04-30."
   },
   "no_decision": {},

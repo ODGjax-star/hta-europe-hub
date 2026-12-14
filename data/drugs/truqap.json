@@ -7,7 +7,7 @@
   "disease_area": "Breast cancer",
   "condition": "ER-positive, HER2-negative locally advanced or metastatic breast cancer with PIK3CA/AKT1/PTEN alterations",
   "indication_tracked": "In combination with fulvestrant, after recurrence or progression on or after endocrine therapy",
-  "last_checked": "2026-11-20",
+  "last_checked": "2026-12-14",
   "eu": {
     "ema_product_number": "",
     "initial_authorisation": "2024-06-17",
@@ -79,12 +79,20 @@
     },
     "IT": {
       "hta_body": "AIFA",
-      "decision_date": "2025-10-28",
-      "outcome_short": "Reimbursement approved (AIFA Board, Oct 2025)",
-      "opinion": "Reimbursement approved by the AIFA Board of Directors on 28 Oct 2025 (class H in the AIFA summary table).",
+      "decision_date": "2025-11-11",
+      "outcome_short": "Reimbursed · class H",
+      "opinion": "Reimbursed in combination with fulvestrant in the full authorised indication (Determina Pres. 1558/2025 of 11 Nov 2025, in force since 22 Nov 2025). Approved by the AIFA Board on 28 Oct 2025.",
       "comparator": "",
-      "reimbursement": "Approved for reimbursement by the AIFA Board on 28 Oct 2025, in combination with fulvestrant. Determina and Gazzetta Ufficiale details to be added.",
+      "reimbursement": "Class H, reimbursed by the national health service. Supply regime RNRL (hospital centres or oncologist). Contract 24 months.",
       "documents": [
+        {
+          "label": "AIFA Determina Pres. 1558/2025 (official PDF)",
+          "url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/1113"
+        },
+        {
+          "label": "TrovaNormeFarmaco: Determina Pres. 1558/2025",
+          "url": "https://trovanorme.aifa.gov.it/#/ricerca-rapida/dettaglio/TNF/0b223c92-beb1-4fef-8b6c-cc2929597f47"
+        },
         {
           "label": "AIFA: drugs admitted to reimbursement, Board 28 Oct 2025",
           "url": "https://www.aifa.gov.it/-/farmaci-ammessi-alla-rimborsabilita-cda-28.10.2025"
@@ -95,13 +103,14 @@
         }
       ],
       "price": {
-        "public": null,
-        "value": "",
-        "type": "",
-        "date": "",
-        "source": "",
-        "source_url": "",
-        "note": "Price from the AIFA determina not added yet."
+        "public": true,
+        "value": "€6,094.18 ex-factory per pack of 64 tablets (160 mg or 200 mg)",
+        "value_short": "€6,094.18 / 64 tabs",
+        "type": "Ex-factory price excl. VAT; public price incl. VAT €10,057.84",
+        "date": "2025-11-11",
+        "source": "AIFA Determina Pres. 1558/2025",
+        "source_url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/1113",
+        "note": "Mandatory confidential discount for public facilities (not public)."
       }
     }
   }
