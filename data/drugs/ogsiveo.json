@@ -85,13 +85,28 @@
     }
   },
   "pending": {
-    "IT": "Not yet classified by AIFA: its class C(nn) list of 24 Nov 2026 names Ogsiveo without a determina."
+    "IT": "Not yet classified by AIFA: its class C(nn) list of 24 Nov 2026 names Ogsiveo without a determina.",
+    "ES": "The pricing committee (CIPM) proposed on 23 Sep 2026 not to fund Ogsiveo. No final resolution yet: still under study (BIFIMED, checked 15 Dec 2026). AEMPS considers it an option for progressing desmoid tumours."
   },
   "pending_docs": {
     "IT": [
       {
         "label": "AIFA class C(nn) list, 24 Nov 2026",
         "url": "https://www.aifa.gov.it/documents/20142/847358/lista_farmaci_valutati_inserimento_classe_Cnn_24.11.2026.ods"
+      }
+    ],
+    "ES": [
+      {
+        "label": "AEMPS therapeutic positioning report IPT-454 (29 May 2026)",
+        "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-454-Ogsiveo-nirogacestat.pdf"
+      },
+      {
+        "label": "CIPM decisions, session 274 (23 Sep 2026)",
+        "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_274_.pdf"
+      },
+      {
+        "label": "BIFIMED: financing status by indication",
+        "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=769606"
       }
     ]
   },

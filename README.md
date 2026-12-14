@@ -5,9 +5,9 @@ A free, open-source hub of HTA (health technology assessment) and reimbursement 
 **Countries first:** pick a country, see its HTA body, how its process works, its latest decisions and news, then search by drug. Each drug page shows the full path from EU approval to national reimbursement and price.
 
 - **Goal:** all European countries and all therapy areas, added step by step
-- **Starting point (version 1):** Germany, France, Italy · oncology · decisions from 2025 (the EU HTA Regulation applies from 12 January 2025)
+- **Starting point (version 1):** Germany, France, Italy, Spain · oncology · decisions from 2025 (the EU HTA Regulation applies from 12 January 2025)
 - **Audience:** industry and HTA professionals, students. Not built for patients.
-- **Sources:** official sources only (EMA, G-BA/IQWiG, HAS, BDPM, AIFA, Gazzetta Ufficiale). Every step links to the official document.
+- **Sources:** official sources only (EMA, G-BA/IQWiG, HAS, BDPM, AIFA, Gazzetta Ufficiale, AEMPS, Spanish Ministry of Health). Every step links to the official document.
 
 > Always check the linked official document. Prices shown are public list prices; confidential discounts and managed entry agreements are not public and are never estimated.
 
@@ -18,7 +18,7 @@ A free, open-source hub of HTA (health technology assessment) and reimbursement 
 - Filter decisions by country, disease area and drug, and download the results as CSV
 - Open a drug page, in this order:
   1. **EPAR summary**, copied word for word from the EMA (not rewritten), with a link to the full EPAR, and the EU Joint Clinical Assessment if there is one
-  2. **HTA opinions** per country (G-BA, HAS, AIFA)
+  2. **HTA opinions** per country (G-BA, HAS, AIFA, AEMPS)
   3. **Reimbursement decisions** per country
   4. **Pricing**: one row per country with list price, date and official source; can be hidden, and filtered by "price public / not public"
 - Read the latest updates from each HTA body on its country page (refreshed daily)
@@ -48,7 +48,7 @@ data/
 scripts/
   fetch_ema_overview.py    copies the EMA EPAR summary into each drug file
   fetch_fr_prices.py       copies French list prices from the official BDPM files
-  fetch_news.py            collects news from the HTA bodies' RSS feeds
+  fetch_news.py            collects news from the HTA bodies' official feeds
 .github/workflows/
   fetch-news.yml           runs fetch_news.py once a day
 ```
@@ -60,7 +60,7 @@ The scripts use only Python's standard library (Python 3.9+), respect each site'
 1. Copy an existing file in `data/drugs/` (for example `alecensa.json`) to `data/drugs/<new-id>.json` and edit it by hand:
    - `brand`, `inn`, `company`, `therapy_area`, `disease_area`, `condition`, `indication_tracked`
    - `eu`: authorisation dates, `epar_url` (the EMA medicine page), `epar_summary_url`, `jca` / `jca_note`
-   - `countries.DE` / `FR` / `IT`: `hta_body`, `decision_date` (YYYY-MM-DD; after a reassessment use the latest, and put the first one in `first_decision_date`), `outcome_short`, `opinion`, `comparator`, `reimbursement`, `documents` (label + link to the official document)
+   - `countries.DE` / `FR` / `IT` / `ES`: `hta_body`, `decision_date` (YYYY-MM-DD; after a reassessment use the latest, and put the first one in `first_decision_date`), `outcome_short`, `opinion`, `comparator`, `reimbursement`, `documents` (label + link to the official document)
    - `price` per country: set `public` to `true` with `value`, `type`, `date`, `source`, `source_url`; `false` when the price is confidential; `null` when not added yet. Never guess a price.
    - No decision yet in a country? Leave it out of `countries` and add a line under `pending`, for example `"pending": {"FR": "No HAS opinion yet."}`
 2. Add the id to `data/drugs/index.json`.
@@ -92,9 +92,17 @@ Edit the lists in the script, then run `python scripts/build_hta_bodies.py`.
 
 The country's HTA bodies are already listed. To start tracking its decisions:
 
-1. In `data/countries.json`, set `"tracked": true` for that country (for example `ES`) and add `system`, `process` steps, `rating`, and `news_feeds` (official RSS feeds; an optional `exclude` word list removes off-topic items).
+1. In `data/countries.json`, set `"tracked": true` for that country (for example `NL`) and add `system`, `process` steps, `rating`, and `news_feeds` (official RSS feeds, or a JSON list of title/link/date with `"type": "json"`; an optional `exclude` word list removes off-topic items).
 2. Add the code to `COUNTRY_ORDER` at the top of `assets/js/app.js` and to the country links in `index.html`.
 3. Add that country's decisions to the drug files under `countries.<code>`.
+
+### Where the Spanish decisions come from
+
+- **AEMPS** therapeutic positioning reports (IPT): the clinical opinion
+- **CIPM** session decisions (`Acuerdos CIPM`, Ministry of Health): funding proposal and maximum ex-factory price
+- **BIFIMED** (Ministry of Health): the final financing status of each indication
+
+An entry goes under `countries.ES` only when BIFIMED shows a final outcome. A committee proposal that is not final yet goes under `pending.ES`.
 
 ## News updates
 

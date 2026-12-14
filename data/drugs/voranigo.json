@@ -116,7 +116,24 @@
       }
     }
   },
-  "pending": {},
-  "pending_docs": {},
+  "pending": {
+    "ES": "The pricing committee (CIPM) proposed on 18 Nov 2026 to fund Voranigo. Final resolution and price not published yet: still under study (BIFIMED, checked 15 Dec 2026). AEMPS notes it is the only authorised treatment that can delay radiotherapy or chemotherapy after surgery."
+  },
+  "pending_docs": {
+    "ES": [
+      {
+        "label": "AEMPS therapeutic positioning report IPT-477 (31 Jul 2026)",
+        "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-477-voranigo-vorasidenib.pdf"
+      },
+      {
+        "label": "CIPM highlights, 18 Nov 2026",
+        "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Noviembre_2026.pdf"
+      },
+      {
+        "label": "BIFIMED: financing status by indication",
+        "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=769592"
+      }
+    ]
+  },
   "no_decision": {}
 }

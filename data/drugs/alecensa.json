@@ -113,6 +113,43 @@
         "value_short": "€6,800.00 / pack"
       },
       "outcome_short": "Class H · conditional innovation"
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2025-09-24",
+      "first_decision_date": "2025-04-24",
+      "outcome_short": "Funded · after a first refusal",
+      "opinion": "AEMPS considers adjuvant alectinib the preferred option over chemotherapy after resection (stage IB of 4 cm or more to IIIA). The pricing committee (CIPM) refused funding on 24 Apr 2025, then accepted the company's appeal on 24 Sep 2025.",
+      "comparator": "Platinum-based chemotherapy",
+      "reimbursement": "Funded by the national health system (SNS) for adjuvant treatment. Dispensed by hospital pharmacies.",
+      "documents": [
+        {
+          "label": "AEMPS therapeutic positioning report IPT-370 (10 Jun 2025)",
+          "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2025/IPT-370-Alecensa-alectinib.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 262 (24 Sep 2025)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_262.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 258 (24 Apr 2025)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_258.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=715267"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€5,614.34 per pack of 224 capsules (150 mg); €6,015.39 per 240",
+        "value_short": "€5,614.34 / 224 caps",
+        "type": "Maximum ex-factory price excl. VAT",
+        "date": "2025-09-24",
+        "source": "CIPM decisions, session 262",
+        "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_262.pdf",
+        "note": "Maximum ex-factory price set by the committee. Mandatory 7.5% deduction (RDL 8/2010) and any confidential agreement not included."
+      }
     }
   },
   "eligibility_plain": "Adults with non-small-cell lung cancer (NSCLC) whose tumour has the ALK gene change (ALK-positive), after the tumour has been completely removed by surgery, when the cancer is at high risk of coming back. In the trial and in the NICE and SMC decisions this means stage IB (tumours 4 cm or larger) to stage IIIA (7th edition of the UICC/AJCC staging system). An ALK test of the tumour is needed to know if a patient is eligible.",

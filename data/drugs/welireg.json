@@ -122,6 +122,47 @@
         "source_url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/2024",
         "note": "Mandatory confidential discount for public facilities (not public)."
       }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2026-05-20",
+      "first_decision_date": "2026-01-28",
+      "outcome_short": "Funded with restrictions (von Hippel-Lindau disease) · kidney cancer not funded",
+      "opinion": "AEMPS: an option in advanced clear cell kidney cancer after two or more lines, and the only EU-authorised option for von Hippel-Lindau tumours when local procedures are unsuitable. The pricing committee (CIPM) refused both indications on 28 Jan 2026, then partly accepted the appeal on 20 May 2026.",
+      "comparator": "",
+      "reimbursement": "Funded by the national health system (SNS) since 1 Jul 2026 for von Hippel-Lindau disease only, limited to patients with a confirmed germline mutation, an essential need for treatment (by tumour size or symptoms) and no suitable organ-sparing alternative. Advanced kidney cancer is not funded. Two-year price/volume agreement. Dispensed by hospital pharmacies.",
+      "documents": [
+        {
+          "label": "AEMPS therapeutic positioning report IPT-391 (7 Aug 2025)",
+          "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2025/IPT-391-welireg-belzutifan.pdf"
+        },
+        {
+          "label": "Public report on the funding decision",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/informesPublicos/docs/InformePublicoWelireg.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 270 (20 May 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_270-.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 266 (28 Jan 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_266.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=767103"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€14,500 per pack of 90 tablets (40 mg)",
+        "value_short": "€14,500 / 90 tabs",
+        "type": "Maximum ex-factory price excl. VAT",
+        "date": "2026-05-20",
+        "source": "CIPM decisions, session 270",
+        "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_270-.pdf",
+        "note": "Maximum ex-factory price set by the committee. Mandatory 7.5% deduction (RDL 8/2010) and any confidential agreement not included."
+      }
     }
   },
   "pending": {},

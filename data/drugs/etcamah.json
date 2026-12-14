@@ -31,7 +31,8 @@
   },
   "no_decision": {
     "DE": "No G-BA benefit assessment found (checked 14 Dec 2026).",
-    "FR": "Not listed in the French public medicines database (BDPM). Checked in the French public medicines database (BDPM) on 14 Dec 2026."
+    "FR": "Not listed in the French public medicines database (BDPM). Checked in the French public medicines database (BDPM) on 14 Dec 2026.",
+    "ES": "No entry in the Spanish financing database (BIFIMED) and no AEMPS positioning report found (checked 15 Dec 2026)."
   },
   "pending_docs": {
     "IT": [

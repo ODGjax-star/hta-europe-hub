@@ -31,7 +31,8 @@
   "pending": {
     "DE": "G-BA benefit assessment started 1 Jul 2026; decision expected mid-December 2026.",
     "IT": "Class C(nn) since 5 Aug 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 1131/2026.",
-    "FR": "Early access refused by HAS twice, on 23 Apr and 17 Sep 2026. Marketed in France (declared 30 Nov 2026); no HAS reimbursement opinion in BDPM yet (checked 14 Dec 2026)."
+    "FR": "Early access refused by HAS twice, on 23 Apr and 17 Sep 2026. Marketed in France (declared 30 Nov 2026); no HAS reimbursement opinion in BDPM yet (checked 14 Dec 2026).",
+    "ES": "The pricing committee (CIPM) proposed on 21 Oct 2026 not to fund Zepzelca. No final resolution yet: still under study (BIFIMED, checked 15 Dec 2026). AEMPS considers Zepzelca plus atezolizumab the preferred maintenance option over atezolizumab alone."
   },
   "pending_docs": {
     "DE": [
@@ -54,6 +55,20 @@
       {
         "label": "HAS early access refusal, 23 Apr 2026",
         "url": "https://www.has-sante.fr/jcms/p_3966177/fr/zepzelca-lurbinectedine-cancer-bronchique-a-petites-cellules-stade-etendu-cbpc-se"
+      }
+    ],
+    "ES": [
+      {
+        "label": "AEMPS national comparative assessment IEC-001 (10 Nov 2026)",
+        "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IEC-001-Zepzelca-lurbinectedina.pdf"
+      },
+      {
+        "label": "CIPM decisions, session 275 (21 Oct 2026)",
+        "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_275_.pdf"
+      },
+      {
+        "label": "BIFIMED: financing status by indication",
+        "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=770721"
       }
     ]
   },

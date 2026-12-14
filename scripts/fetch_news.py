@@ -1,6 +1,6 @@
 """Collect the latest updates from each HTA body into data/news.json.
 
-Reads the RSS/Atom feeds listed under "news_feeds" in data/countries.json,
+Reads the RSS/Atom feeds (or JSON lists, "type": "json") under "news_feeds" in data/countries.json,
 adds new items (matched by link) to data/news.json and keeps the newest
 MAX_PER_COUNTRY per country. Only titles, dates and links are stored.
 
@@ -76,6 +76,12 @@ def clean(text):
     return " ".join((text or "").replace("​", "").replace("­", "").split())
 
 
+def parse_json(raw):
+    """Yield (title, link, date) from a JSON list of {title, link, date}, as used by AEMPS."""
+    for item in json.loads(raw.decode("utf-8-sig")):
+        yield clean(item.get("title")), (item.get("link") or "").strip(), to_iso((item.get("date") or "").replace("/", "-"))
+
+
 def parse(xml_bytes):
     """Yield (title, link, date) from an RSS 2.0 or Atom feed."""
     root = ET.fromstring(xml_bytes)
@@ -98,7 +104,8 @@ def main():
         for feed in country.get("news_feeds", []):
             exclude = [w.lower() for w in feed.get("exclude", [])]
             try:
-                entries = list(parse(fetch(feed["url"])))
+                reader = parse_json if feed.get("type") == "json" else parse
+                entries = list(reader(fetch(feed["url"])))
             except Exception as e:  # one broken feed must not stop the others
                 print(f"{code} {feed['name']}: FAILED ({e})")
                 continue

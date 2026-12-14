@@ -6,7 +6,7 @@ Sources, cross-checked (each body lists the sources that name it):
            https://health.ec.europa.eu/document/download/63a56ee2-bdaa-47ac-87a6-397eeb8c8e80_en?filename=hta_htacg_mp_members_en.pdf
   INAHTA - INAHTA members list, https://www.inahta.org/members/members_list/
 
-Countries that already have decisions tracked (DE, FR, IT) keep their hand-written
+Countries that already have decisions tracked (DE, FR, IT, ES) keep their hand-written
 details; only missing bodies and source tags are added. Run again after editing
 the lists below:  python scripts/build_hta_bodies.py
 """
@@ -172,6 +172,8 @@ def main():
         c["bodies"] += [x for x in extra["add"] if x["name"] not in names]
     for code, (name, group, bodies) in EUROPE.items():
         c = data.setdefault(code, {})
+        if c.get("tracked"):  # edited by hand in countries.json (e.g. Spain)
+            continue
         c.update({"name": name, "flag": flag(code), "group": group, "tracked": False, "bodies": bodies})
     FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{len(data) - 1} countries (+ EU) in countries.json")

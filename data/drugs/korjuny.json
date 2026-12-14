@@ -24,7 +24,36 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {},
+  "countries": {
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2026-08-01",
+      "outcome_short": "Not funded",
+      "opinion": "AEMPS concluded that catumaxomab is an option next to repeated paracentesis but brings no added value, citing limited clinical relevance, worse safety and complex administration.",
+      "comparator": "Paracentesis",
+      "reimbursement": "Not funded by the national health system (SNS). The date shown is the BIFIMED non-funding date.",
+      "documents": [
+        {
+          "label": "AEMPS therapeutic positioning report IPT-456 (29 May 2026)",
+          "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-456-Korjuny-catumaxomab.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=768938"
+        }
+      ],
+      "price": {
+        "public": false,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "status_label": "Not funded: no public price",
+        "note": "No official price published for a medicine outside the public benefit."
+      }
+    }
+  },
   "pending": {
     "IT": "Not yet classified by AIFA: its class C(nn) list of 24 Nov 2026 says the company must first meet obligations set by the EU decision."
   },

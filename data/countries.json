@@ -601,12 +601,11 @@
   "ES": {
     "name": "Spain",
     "flag": "🇪🇸",
-    "group": "EU",
-    "tracked": false,
     "bodies": [
       {
-        "name": "Spanish Agency of Medicines and Medical Devices (AEMPS)",
-        "url": "https://www.aemps.gob.es/",
+        "name": "AEMPS – Spanish Agency of Medicines and Medical Devices",
+        "role": "Clinical assessment: therapeutic positioning reports (IPT)",
+        "url": "https://www.aemps.gob.es/medicamentos-de-uso-humano/evaluacion-de-tecnologias-sanitarias/informes-de-posicionamiento-terapeutico/",
         "sources": [
           "EC"
         ]
@@ -616,7 +615,8 @@
         "url": "https://www.sanidad.gob.es/en/directoa/home.htm",
         "sources": [
           "EC"
-        ]
+        ],
+        "role": "Funding decision and maximum price, on the proposal of the pricing committee (CIPM)"
       },
       {
         "name": "AETS-ISCIII – Agencia de Evaluación de Tecnologías Sanitarias",
@@ -660,7 +660,24 @@
           "INAHTA"
         ]
       }
-    ]
+    ],
+    "system": "AEMPS clinical report, then Ministry of Health funding and price decision",
+    "process": [
+      "AEMPS publishes a therapeutic positioning report (IPT)",
+      "Company submits a price and funding dossier to the Ministry of Health",
+      "The pricing committee (CIPM) proposes to fund or refuse, and sets the maximum ex-factory price",
+      "The company can appeal; the final status appears in BIFIMED"
+    ],
+    "rating": "No added-benefit score: AEMPS places each medicine against its alternatives. Funding can be limited to some indications.",
+    "news_feeds": [
+      {
+        "name": "AEMPS – therapeutic positioning reports",
+        "url": "https://www.aemps.gob.es/assets/data/IPT/ddbb.json",
+        "type": "json"
+      }
+    ],
+    "tracked": true,
+    "group": "EU"
   },
   "SE": {
     "name": "Sweden",

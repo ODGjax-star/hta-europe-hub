@@ -119,6 +119,54 @@
         "source_url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/1385",
         "note": "Mandatory confidential discount for public facilities (not public)."
       }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2025-11-19",
+      "outcome_short": "Funded (small cell lung cancer)",
+      "opinion": "AEMPS considers serplulimab preferred over tislelizumab, and an additional option next to durvalumab and atezolizumab, in first-line extensive-stage small cell lung cancer. AEMPS also published reports on the later lung and oesophageal cancer indications (Nov 2026).",
+      "comparator": "Tislelizumab, durvalumab, atezolizumab",
+      "reimbursement": "Funded by the national health system (SNS) since 1 Jan 2026 for extensive-stage small cell lung cancer only. BIFIMED shows no funding request for the other indications (checked 15 Dec 2026). Hospital use.",
+      "documents": [
+        {
+          "label": "AEMPS therapeutic positioning report IPT-398 (27 Oct 2025)",
+          "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2025/IPT-398-Hetronifly-serplulimab.pdf"
+        },
+        {
+          "label": "Public report on the funding decision",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/informesPublicos/docs/Informe_publico_Hetronifly.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 264 (19 Nov 2025)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_264.pdf"
+        },
+        {
+          "label": "AEMPS therapeutic positioning report IPT-484 (3 Nov 2026)",
+          "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-484-hetronifly-serplulimab.pdf"
+        },
+        {
+          "label": "AEMPS therapeutic positioning report IPT-487 (10 Nov 2026)",
+          "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-487-Hetronifly-serplulimab.pdf"
+        },
+        {
+          "label": "AEMPS therapeutic positioning report IPT-496 (30 Nov 2026)",
+          "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-496-Hetronifly-serplulimab.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=767503"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€1,496.25 per 100 mg vial",
+        "value_short": "€1,496.25 / vial",
+        "type": "Maximum ex-factory price excl. VAT",
+        "date": "2025-11-19",
+        "source": "CIPM decisions, session 264",
+        "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_264.pdf",
+        "note": "Maximum ex-factory price set by the committee. Mandatory 7.5% deduction (RDL 8/2010) and any confidential agreement not included."
+      }
     }
   },
   "eligibility_plain": "Adults with extensive-stage small cell lung cancer who have not had treatment for it yet, together with carboplatin and etoposide chemotherapy. It is also approved for some adults with non-small-cell lung cancer (non-squamous, without EGFR, ALK or ROS1 changes) and for oesophageal squamous cell cancer with PD-L1 CPS ≥ 5.",

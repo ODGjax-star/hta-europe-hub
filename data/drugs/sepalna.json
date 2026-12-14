@@ -30,6 +30,7 @@
   "no_decision": {
     "DE": "No G-BA benefit assessment found (checked 14 Dec 2026).",
     "FR": "No HAS opinion or BDPM listing found (checked 14 Dec 2026).",
-    "IT": "No AIFA classification or reimbursement determina found (checked 14 Dec 2026)."
+    "IT": "No AIFA classification or reimbursement determina found (checked 14 Dec 2026).",
+    "ES": "No entry in the Spanish financing database (BIFIMED) and no AEMPS positioning report found (checked 15 Dec 2026)."
   }
 }

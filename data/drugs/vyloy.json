@@ -109,6 +109,47 @@
         "source_url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/1526",
         "note": "Not reimbursed; the determina states no price."
       }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2026-01-28",
+      "first_decision_date": "2025-09-24",
+      "outcome_short": "Not funded · committee proposed funding on 18 Nov 2026",
+      "opinion": "AEMPS considers zolbetuximab a treatment option and could not rank it against PD-1 inhibitors where both are suitable. The pricing committee (CIPM) refused funding on 24 Sep 2025 and rejected the appeal on 28 Jan 2026. On 18 Nov 2026 it proposed to fund the medicine.",
+      "comparator": "PD-1 inhibitors with chemotherapy",
+      "reimbursement": "Not funded since 1 Mar 2026 according to BIFIMED (checked 15 Dec 2026). The November 2026 proposal to fund it still needs a final resolution.",
+      "documents": [
+        {
+          "label": "AEMPS therapeutic positioning report IPT-377 (7 Jul 2025)",
+          "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2025/IPT-377-Vyloy-zolbetuximab.pdf"
+        },
+        {
+          "label": "CIPM highlights, 18 Nov 2026",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Noviembre_2026.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 266 (28 Jan 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_266.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 262 (24 Sep 2025)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_262.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=765859"
+        }
+      ],
+      "price": {
+        "public": false,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "status_label": "Not published yet",
+        "note": "The committee proposed funding on 18 Nov 2026; no price has been published."
+      }
     }
   },
   "pending": {},

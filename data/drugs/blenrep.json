@@ -111,6 +111,47 @@
         "source_url": "https://www.aifa.gov.it/documents/20142/847786/Determina_Pres-1191-2026_BLENREP.pdf",
         "note": ""
       }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2026-06-17",
+      "first_decision_date": "2026-04-28",
+      "outcome_short": "Funded · annual cost cap per patient",
+      "opinion": "AEMPS considers both Blenrep combinations, and ciltacabtagene autoleucel (CAR-T), treatment options for relapsed or refractory multiple myeloma in second line; there is no comparison between the two. The pricing committee (CIPM) refused funding on 28 Apr 2026, then accepted the appeal on 17 Jun 2026.",
+      "comparator": "",
+      "reimbursement": "Funded by the national health system (SNS) since 1 Aug 2026 in both authorised combinations, with a maximum annual cost per patient. Hospital use.",
+      "documents": [
+        {
+          "label": "AEMPS therapeutic positioning report IPT-439 (1 Apr 2026)",
+          "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-439-Blenrep-belantamab-mafodotina.pdf"
+        },
+        {
+          "label": "Public report on the funding decision",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/informesPublicos/docs/InformePublicoBlenrep.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 271 (17 Jun 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_271.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 269 (28 Apr 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_269.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=768203"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€19,375.20 per 100 mg vial; €13,562.64 per 70 mg vial",
+        "value_short": "€19,375.20 / 100 mg",
+        "type": "Maximum ex-factory price excl. VAT",
+        "date": "2026-06-17",
+        "source": "CIPM decisions, session 271",
+        "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_271.pdf",
+        "note": "Maximum ex-factory price set by the committee. Mandatory 7.5% deduction (RDL 8/2010) and any confidential agreement not included."
+      }
     }
   },
   "no_decision": {},

@@ -121,7 +121,20 @@
       }
     }
   },
-  "pending": {},
-  "pending_docs": {},
+  "pending": {
+    "ES": "Funding request under study (BIFIMED, checked 15 Dec 2026). AEMPS considers Ezmekly and selumetinib treatment options, with stronger evidence for selumetinib in adults."
+  },
+  "pending_docs": {
+    "ES": [
+      {
+        "label": "AEMPS therapeutic positioning report IPT-479 (15 Oct 2026)",
+        "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-479-ezmekly-mirdametinib.pdf"
+      },
+      {
+        "label": "BIFIMED: financing status by indication",
+        "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=769958"
+      }
+    ]
+  },
   "no_decision": {}
 }
