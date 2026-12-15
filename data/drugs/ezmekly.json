@@ -27,5 +27,34 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2025-12-10",
+      "outcome_short": "Children: SMR important · ASMR IV; adults: SMR low · ASMR V",
+      "opinion": "Favourable opinion for reimbursement. Children aged 2 years and above: SMR substantial (important), ASMR IV: minor clinical added value, on the same level as Koselugo (selumetinib). Adults: SMR low (faible), ASMR V: no clinical added value.",
+      "comparator": "",
+      "reimbursement": "Reimbursed at 65%; not approved for hospital use (agrément aux collectivités), per BDPM.",
+      "documents": [
+        {
+          "label": "HAS opinion page (CT-21549)",
+          "url": "https://www.has-sante.fr/jcms/p_3807407"
+        },
+        {
+          "label": "BDPM entry (SMR/ASMR source)",
+          "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61200478/extrait"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€5,478.98 per pack of 42 capsules (1 mg); €5,478.98 per pack of 42 dispersible tablets (1 mg); €10,825.08 per pack of 84 dispersible tablets (1 mg); €10,825.08 per pack of 42 capsules (2 mg); €21,517.28 per pack of 84 capsules (2 mg)",
+        "type": "Public price excluding dispensing fee (€5,480.00; €10,826.10; €21,518.30 including fee); reimbursement rate 65%",
+        "date": "2026-12-12",
+        "source": "Base de données publique des médicaments (price file updated 12 Dec 2026)",
+        "source_url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61200478/extrait",
+        "note": "Confidential CEPS discounts are not public.",
+        "value_short": "from €5,478.98 / pack"
+      }
+    }
+  }
 }

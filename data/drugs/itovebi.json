@@ -28,8 +28,8 @@
     "DE": {
       "hta_body": "G-BA (assessment by IQWiG)",
       "decision_date": "2026-02-19",
-      "outcome_short": "Indication of considerable added benefit (women without prior CDK4/6 inhibitor)",
-      "opinion": "a1) Women not treated before with a CDK4/6 inhibitor in the (neo)adjuvant setting: indication (Anhaltspunkt) of a considerable added benefit (overall survival advantage; more treatment stops due to side effects). a2) Women treated before with a CDK4/6 inhibitor: added benefit not proven. b) Men: added benefit not proven.",
+      "outcome_short": "Hint of considerable added benefit (women without prior CDK4/6 inhibitor)",
+      "opinion": "a1) Women not treated before with a CDK4/6 inhibitor in the (neo)adjuvant setting: hint (Anhaltspunkt) of a considerable added benefit (overall survival advantage; more treatment stops due to side effects). a2) Women treated before with a CDK4/6 inhibitor: added benefit not proven. b) Men: added benefit not proven.",
       "comparator": "a) Endocrine therapy options: tamoxifen, letrozole, exemestane, anastrozole, fulvestrant, everolimus + exemestane, or a CDK4/6 inhibitor (ribociclib, abemaciclib, palbociclib) with an aromatase inhibitor or fulvestrant; b) tamoxifen or palbociclib + an aromatase inhibitor. The trial compared inavolisib + palbociclib + fulvestrant with palbociclib + fulvestrant.",
       "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
       "documents": [

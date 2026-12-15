@@ -28,8 +28,8 @@
     "DE": {
       "hta_body": "G-BA (assessment by IQWiG)",
       "decision_date": "2026-09-03",
-      "outcome_short": "Indication of non-quantifiable added benefit (women, after therapy for advanced disease)",
-      "opinion": "b1) Women whose disease progressed after hormone therapy for advanced disease: indication (Anhaltspunkt) of a non-quantifiable added benefit. a1) and a2) (progression after (neo)adjuvant therapy) and b2) men after therapy for advanced disease: added benefit not proven.",
+      "outcome_short": "Hint of non-quantifiable added benefit (women, after therapy for advanced disease)",
+      "opinion": "b1) Women whose disease progressed after hormone therapy for advanced disease: hint (Anhaltspunkt) of a non-quantifiable added benefit. a1) and a2) (progression after (neo)adjuvant therapy) and b2) men after therapy for advanced disease: added benefit not proven.",
       "comparator": "a) Endocrine therapy options: tamoxifen, letrozole, exemestane, anastrozole, fulvestrant, everolimus + exemestane, or a CDK4/6 inhibitor (ribociclib, abemaciclib, palbociclib) with an aromatase inhibitor or fulvestrant (men: tamoxifen or palbociclib + an aromatase inhibitor); b) individualised therapy with a switch of endocrine therapy",
       "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
       "documents": [

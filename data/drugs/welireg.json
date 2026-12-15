@@ -26,5 +26,34 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2025-06-25",
+      "outcome_short": "VHL disease only: SMR moderate (conditional) · ASMR IV",
+      "opinion": "Favourable opinion for reimbursement in von Hippel-Lindau (VHL) disease-associated tumours only. SMR moderate (modéré), conditional on reassessment within 5 years. ASMR IV: minor clinical added value. This opinion does not cover the advanced clear cell renal cell carcinoma indication.",
+      "comparator": "",
+      "reimbursement": "Reimbursed at 100%, also approved for hospital use (agrément aux collectivités), per BDPM. The HAS opinion covers VHL disease-associated tumours only.",
+      "documents": [
+        {
+          "label": "HAS opinion page (CT-21310)",
+          "url": "https://www.has-sante.fr/jcms/p_3635779"
+        },
+        {
+          "label": "BDPM entry (SMR/ASMR source)",
+          "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63869763/extrait"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€14,177.30 per pack of 90 tablets (40 mg)",
+        "type": "Public price excluding dispensing fee (€14,178.32 including fee); reimbursement rate 100%",
+        "date": "2026-12-12",
+        "source": "Base de données publique des médicaments (price file updated 12 Dec 2026)",
+        "source_url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63869763/extrait",
+        "note": "Confidential CEPS discounts are not public.",
+        "value_short": "€14,177.30 / pack"
+      }
+    }
+  }
 }

@@ -8,8 +8,8 @@
   "condition": "Hematologic Neoplasms, Hematopoietic Stem Cell Transplantation",
   "indication_tracked": "Treatment of adult patients with haematological malignancies requiring an allogeneic haematopoietic stem cell transplantation following myeloablative conditioning for whom no other type of suitable donor cells is available",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -28,5 +28,44 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2026-12-03",
+      "outcome_short": "Non-quantifiable added benefit (orphan)",
+      "opinion": "Non-quantifiable added benefit, because the required evidence is incomplete. As an orphan medicine, its added benefit is deemed proven by the authorisation. The company did not submit a dossier, and no data were available for any endpoint.",
+      "comparator": "Not set: orphan medicine, added benefit deemed proven by the authorisation",
+      "reimbursement": "Not stated in the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA decision, 3 Dec 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-8160/2026-12-03_AM-RL-XII_Dorocubicel_D-1359.pdf"
+        },
+        {
+          "label": "G-BA procedure page (D-1359)",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1377/"
+        },
+        {
+          "label": "G-BA benefit assessment, 15 Sep 2026",
+          "url": "https://www.g-ba.de/downloads/92-975-9979/2026-09-15_Nutzenbewertung-GBA_Dorocubicel_D-1359.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "status_label": "Cost not stated by G-BA",
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "The G-BA decision of 3 Dec 2026 gives the therapy cost as \"not quantifiable\" (nicht bezifferbar)."
+      }
+    }
+  },
+  "pending": {},
+  "pending_docs": {},
+  "no_decision": {
+    "FR": "No HAS opinion or BDPM listing found (checked 29 Nov 2026).",
+    "IT": "No AIFA classification or reimbursement determina found (checked 29 Nov 2026)."
+  }
 }

@@ -8,8 +8,8 @@
   "condition": "Multiple Myeloma",
   "indication_tracked": "Monotherapy for the treatment of adult patients with relapsed or refractory multiple myeloma who have received at least 3 prior therapies, including a proteasome inhibitor, an immunomodulatory agent, and an anti-CD38 monoclonal antibody, and have demonstrated disease progression on the last therapy.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-11-29",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -26,5 +26,40 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2026-03-19",
+      "outcome_short": "Added benefit not proven (no suitable data)",
+      "opinion": "Added benefit not proven in either population (at least 3 or at least 4 prior therapies): no data allowing an assessment against the comparator.",
+      "comparator": "Individualised therapy chosen from listed regimens (e.g. carfilzomib-, daratumumab-, isatuximab-, elotuzumab- or pomalidomide-based combinations)",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA procedure page",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1269/"
+        },
+        {
+          "label": "G-BA decision, 19 Mar 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7730/2026-03-19_AM-RL-XII_Linvoseltamab_D-1245.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€212,956.34–279,220.49 per patient, first year",
+        "value_short": "€212,956–279,220 / year",
+        "type": "Annual therapy cost in the G-BA decision (first treatment year)",
+        "date": "2026-03-19",
+        "source": "G-BA decision of 19 Mar 2026",
+        "source_url": "https://www.g-ba.de/downloads/39-261-7730/2026-03-19_AM-RL-XII_Linvoseltamab_D-1245.pdf",
+        "note": ""
+      }
+    }
+  },
+  "no_decision": {
+    "FR": "No HAS opinion or BDPM listing found (checked 29 Nov 2026).",
+    "IT": "No AIFA classification or reimbursement determina found (checked 29 Nov 2026)."
+  },
+  "pending": {},
+  "pending_docs": {}
 }
