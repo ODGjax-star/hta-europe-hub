@@ -32,7 +32,8 @@
     "DE": "G-BA benefit assessment started 1 Jul 2026; decision expected mid-December 2026.",
     "FR": "Early access granted by HAS on 18 Jun 2026, for patients who cannot be treated again with platinum chemotherapy. Marketed in France (declared 31 Jul 2026); no HAS reimbursement opinion in BDPM yet (checked 14 Dec 2026).",
     "IT": "Class C(nn) since 5 Aug 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 1129/2026.",
-    "ES": "Funding request under study (BIFIMED, checked 15 Dec 2026)."
+    "ES": "Funding request under study (BIFIMED, checked 15 Dec 2026).",
+    "NL": "Placed in the lock on 10 Jun 2026, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026)."
   },
   "pending_docs": {
     "DE": [
@@ -57,6 +58,16 @@
       {
         "label": "BIFIMED: financing status by indication",
         "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=770969"
+      }
+    ],
+    "NL": [
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      },
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
       }
     ]
   }

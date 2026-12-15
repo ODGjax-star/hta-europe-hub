@@ -28,8 +28,17 @@
     "epar_summary_copied": "2026-11-21"
   },
   "countries": {},
-  "pending": {},
-  "pending_docs": {},
+  "pending": {
+    "NL": "Placed in the lock on 11 Aug 2025, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026)."
+  },
+  "pending_docs": {
+    "NL": [
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      }
+    ]
+  },
   "no_decision": {
     "DE": "No G-BA benefit assessment found (checked 14 Dec 2026).",
     "FR": "No HAS opinion or BDPM listing found (checked 14 Dec 2026).",

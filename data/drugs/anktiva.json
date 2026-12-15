@@ -30,7 +30,8 @@
   "pending": {
     "DE": "G-BA benefit assessment started 15 Sep 2026 (D-1376); assessment due 15 Dec 2026; decision expected early March 2027.",
     "IT": "Class C(nn) since 11 Jun 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 691/2026.",
-    "ES": "Funding request under study (BIFIMED, checked 15 Dec 2026)."
+    "ES": "Funding request under study (BIFIMED, checked 15 Dec 2026).",
+    "NL": "Placed in the lock on 12 Feb 2026, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026)."
   },
   "pending_docs": {
     "DE": [
@@ -49,6 +50,16 @@
       {
         "label": "BIFIMED: financing status by indication",
         "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=771603"
+      }
+    ],
+    "NL": [
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      },
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
       }
     ]
   },

@@ -5,9 +5,9 @@ A free, open-source hub of HTA (health technology assessment) and reimbursement 
 **Countries first:** pick a country, see its HTA body, how its process works, its latest decisions and news, then search by drug. Each drug page shows the full path from EU approval to national reimbursement and price.
 
 - **Goal:** all European countries and all therapy areas, added step by step
-- **Starting point (version 1):** Germany, France, Italy, Spain · oncology · decisions from 2025 (the EU HTA Regulation applies from 12 January 2025)
+- **Starting point (version 1):** Germany, France, Italy, Spain, the Netherlands · oncology · decisions from 2025 (the EU HTA Regulation applies from 12 January 2025)
 - **Audience:** industry and HTA professionals, students. Not built for patients.
-- **Sources:** official sources only (EMA, G-BA/IQWiG, HAS, BDPM, AIFA, Gazzetta Ufficiale, AEMPS, Spanish Ministry of Health). Every step links to the official document.
+- **Sources:** official sources only (EMA, G-BA/IQWiG, HAS, BDPM, AIFA, Gazzetta Ufficiale, AEMPS, Spanish Ministry of Health, Zorginstituut Nederland, Dutch Ministry of Health and Staatscourant). Every step links to the official document.
 
 > Always check the linked official document. Prices shown are public list prices; confidential discounts and managed entry agreements are not public and are never estimated.
 
@@ -60,7 +60,7 @@ The scripts use only Python's standard library (Python 3.9+), respect each site'
 1. Copy an existing file in `data/drugs/` (for example `alecensa.json`) to `data/drugs/<new-id>.json` and edit it by hand:
    - `brand`, `inn`, `company`, `therapy_area`, `disease_area`, `condition`, `indication_tracked`
    - `eu`: authorisation dates, `epar_url` (the EMA medicine page), `epar_summary_url`, `jca` / `jca_note`
-   - `countries.DE` / `FR` / `IT` / `ES`: `hta_body`, `decision_date` (YYYY-MM-DD; after a reassessment use the latest, and put the first one in `first_decision_date`), `outcome_short`, `opinion`, `comparator`, `reimbursement`, `documents` (label + link to the official document)
+   - `countries.DE` / `FR` / `IT` / `ES` / `NL`: `hta_body`, `decision_date` (YYYY-MM-DD; after a reassessment use the latest, and put the first one in `first_decision_date`), `outcome_short`, `opinion`, `comparator`, `reimbursement`, `documents` (label + link to the official document)
    - `price` per country: set `public` to `true` with `value`, `type`, `date`, `source`, `source_url`; `false` when the price is confidential; `null` when not added yet. Never guess a price.
    - No decision yet in a country? Leave it out of `countries` and add a line under `pending`, for example `"pending": {"FR": "No HAS opinion yet."}`
 2. Add the id to `data/drugs/index.json`.
@@ -92,7 +92,7 @@ Edit the lists in the script, then run `python scripts/build_hta_bodies.py`.
 
 The country's HTA bodies are already listed. To start tracking its decisions:
 
-1. In `data/countries.json`, set `"tracked": true` for that country (for example `NL`) and add `system`, `process` steps, `rating`, and `news_feeds` (official RSS feeds, or a JSON list of title/link/date with `"type": "json"`; an optional `exclude` word list removes off-topic items).
+1. In `data/countries.json`, set `"tracked": true` for that country (for example `PT`) and add `system`, `process` steps, `rating`, and `news_feeds` (official RSS feeds, or a JSON list of title/link/date with `"type": "json"`; an optional `exclude` word list removes off-topic items).
 2. Add the code to `COUNTRY_ORDER` at the top of `assets/js/app.js` and to the country links in `index.html`.
 3. Add that country's decisions to the drug files under `countries.<code>`.
 
@@ -103,6 +103,14 @@ The country's HTA bodies are already listed. To start tracking its decisions:
 - **BIFIMED** (Ministry of Health): the final financing status of each indication
 
 An entry goes under `countries.ES` only when BIFIMED shows a final outcome. A committee proposal that is not final yet goes under `pending.ES`.
+
+### Where the Dutch decisions come from
+
+- **Zorginstituut Nederland** package advice: the assessment and the price cut it asks for
+- **Ministry dashboard of lock medicines** (Farmatec CSV): which medicines are in the lock and where each one stands
+- **Staatscourant** (Government Gazette): the regulation that places a medicine in the lock or lifts it
+
+An entry goes under `countries.NL` only when a Staatscourant regulation has lifted the lock. A medicine still in the lock goes under `pending.NL`, with the Zorginstituut advice if there is one. Dutch list prices are in the G-Standaard (Z-Index), which is not open data, so they are not added.
 
 ## News updates
 

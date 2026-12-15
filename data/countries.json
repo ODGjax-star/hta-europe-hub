@@ -494,23 +494,23 @@
   "NL": {
     "name": "Netherlands",
     "flag": "🇳🇱",
-    "group": "EU",
-    "tracked": false,
     "bodies": [
       {
-        "name": "National Health Care Institute (Zorginstituut Nederland, ZIN)",
+        "name": "Zorginstituut Nederland (National Health Care Institute)",
         "url": "https://www.zorginstituutnederland.nl/",
         "sources": [
           "EC",
           "INAHTA"
-        ]
+        ],
+        "role": "Assessment and package advice to the Minister"
       },
       {
-        "name": "Ministry of Health, Welfare and Sport",
+        "name": "Ministry of Health, Welfare and Sport (VWS)",
         "url": "https://www.rijksoverheid.nl/ministeries/ministerie-van-volksgezondheid-welzijn-en-sport",
         "sources": [
           "EC"
-        ]
+        ],
+        "role": "Lock placement, price negotiation and reimbursement decision (published in the Staatscourant)"
       },
       {
         "name": "Netherlands Organisation for Health Research and Development (ZonMw)",
@@ -519,7 +519,23 @@
           "INAHTA"
         ]
       }
-    ]
+    ],
+    "system": "Zorginstituut assessment, then a Ministry of Health decision. Expensive new hospital medicines go into the \"lock\" (sluis) first",
+    "process": [
+      "Within four weeks of EU approval the Minister can place an expensive hospital medicine in the lock, which keeps it out of basic health insurance",
+      "Zorginstituut Nederland assesses added benefit and cost-effectiveness and sends a package advice to the Minister",
+      "The Ministry negotiates the price; financial arrangements are confidential",
+      "The Minister lifts the lock (often for a limited time) or keeps it; the decision is published in the Staatscourant"
+    ],
+    "rating": "No added-benefit score: Zorginstituut judges added benefit and cost-effectiveness, and often names the price cut needed. Hospital medicines that are not placed in the lock enter basic insurance without a separate decision.",
+    "news_feeds": [
+      {
+        "name": "Zorginstituut Nederland – news",
+        "url": "https://www.zorginstituutnederland.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22%22%7D"
+      }
+    ],
+    "tracked": true,
+    "group": "EU"
   },
   "PL": {
     "name": "Poland",

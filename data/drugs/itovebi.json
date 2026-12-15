@@ -175,7 +175,24 @@
       "source_url": "https://www.has-sante.fr/jcms/p_3826119"
     }
   },
-  "pending": {},
+  "pending": {
+    "NL": "Placed in the lock on 11 Aug 2025, so not covered by basic health insurance while it is assessed and the price is negotiated. Zorginstituut advised on 14 Sep 2026 not to include inavolisib unless the price falls by 89%: added benefit over a CDK4/6 inhibitor plus fulvestrant, but unfavourable cost-effectiveness. No decision yet."
+  },
   "no_decision": {},
-  "pending_docs": {}
+  "pending_docs": {
+    "NL": [
+      {
+        "label": "Zorginstituut package advice (14 Sep 2026)",
+        "url": "https://www.zorginstituutnederland.nl/documenten/2026/09/14/pakketadvies-sluisgeneesmiddel-inavolisib-itovebi-in-combinatie-met-palbociclib-en-fulvestrant-voor-de-behandeling-van-borstkanker"
+      },
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      },
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
+      }
+    ]
+  }
 }

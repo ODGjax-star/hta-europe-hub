@@ -165,7 +165,24 @@
       }
     }
   },
-  "pending": {},
-  "pending_docs": {},
+  "pending": {
+    "NL": "Placed in the lock on 22 Feb 2025, so not covered by basic health insurance while it is assessed and the price is negotiated. Covers both indications. Zorginstituut advised on 26 Aug 2026 not to include belzutifan for von Hippel-Lindau disease unless the price falls by at least 78%: added benefit over best supportive care, but unfavourable cost-effectiveness. The company did not ask for reimbursement in kidney cancer. No decision yet."
+  },
+  "pending_docs": {
+    "NL": [
+      {
+        "label": "Zorginstituut package advice, VHL (26 Aug 2026)",
+        "url": "https://www.zorginstituutnederland.nl/documenten/2026/08/26/pakketadvies-sluisgeneesmiddel-belzutifan-welireg-voor-de-ziekte-van-von-hippel-lindau"
+      },
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      },
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
+      }
+    ]
+  },
   "no_decision": {}
 }

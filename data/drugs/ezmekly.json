@@ -122,7 +122,8 @@
     }
   },
   "pending": {
-    "ES": "Funding request under study (BIFIMED, checked 15 Dec 2026). AEMPS considers Ezmekly and selumetinib treatment options, with stronger evidence for selumetinib in adults."
+    "ES": "Funding request under study (BIFIMED, checked 15 Dec 2026). AEMPS considers Ezmekly and selumetinib treatment options, with stronger evidence for selumetinib in adults.",
+    "NL": "Placed in the lock on 11 Aug 2025, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026)."
   },
   "pending_docs": {
     "ES": [
@@ -133,6 +134,16 @@
       {
         "label": "BIFIMED: financing status by indication",
         "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=769958"
+      }
+    ],
+    "NL": [
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      },
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
       }
     ]
   },

@@ -3,7 +3,7 @@
 :root{
   --green:#2b5b44; --green-dark:#1d3a2e; --orange:#e9a23b; --orange-ink:#c97f17;
   --bg:#fff; --soft:#f6f5f1; --ink:#15201a; --muted:#5f6b64; --line:#e6e4de;
-  --DE:#1e3b30; --FR:#3c7480; --IT:#b5583a; --ES:#8a5f16; --EU:#5b3a7a;
+  --DE:#1e3b30; --FR:#3c7480; --IT:#b5583a; --ES:#8a5f16; --NL:#24477a; --EU:#5b3a7a;
   --good:#2e7d4f; --good-soft:#e5f4e4; --warn:#9a5b00; --warn-soft:#f9eeda;
   --stripes:repeating-linear-gradient(135deg,rgba(255,255,255,.07) 0 2px,transparent 2px 14px);
 }
@@ -103,8 +103,8 @@ a{color:var(--green)}
 .empty{border:1px dashed var(--line);border-radius:16px;padding:28px;text-align:center;color:var(--muted)}
 
 /* country colours */
-.c-DE{background-color:var(--DE)}.c-FR{background-color:var(--FR)}.c-IT{background-color:var(--IT)}.c-ES{background-color:var(--ES)}.c-EU{background-color:var(--EU)}
-.t-DE{background:#e7efea}.t-FR{background:#e3eff1}.t-IT{background:#f6e6e0}.t-ES{background:#f5ecd9}
+.c-DE{background-color:var(--DE)}.c-FR{background-color:var(--FR)}.c-IT{background-color:var(--IT)}.c-ES{background-color:var(--ES)}.c-NL{background-color:var(--NL)}.c-EU{background-color:var(--EU)}
+.t-DE{background:#e7efea}.t-FR{background:#e3eff1}.t-IT{background:#f6e6e0}.t-ES{background:#f5ecd9}.t-NL{background:#e2e8f2}
 
 /* inner pages */
 .page{padding:28px 0 40px}

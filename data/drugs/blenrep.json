@@ -155,6 +155,19 @@
     }
   },
   "no_decision": {},
-  "pending": {},
-  "pending_docs": {}
+  "pending": {
+    "NL": "Placed in the lock on 11 Aug 2025, so not covered by basic health insurance while it is assessed and the price is negotiated. Zorginstituut advised (13 May 2026, corrected 30 Jun 2026) not to include belantamab mafodotin with bortezomib and dexamethasone unless the price falls by at least 61%: added benefit, but unfavourable cost-effectiveness. No reimbursement requested for the pomalidomide combination. No decision yet."
+  },
+  "pending_docs": {
+    "NL": [
+      {
+        "label": "Zorginstituut package advice (30 Jun 2026)",
+        "url": "https://www.zorginstituutnederland.nl/documenten/2026/06/30/pakketadvies-sluisgeneesmiddel-belantamab-mafodotin-blenrep-voor-de-behandeling-van-multipel-myeloom"
+      },
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      }
+    ]
+  }
 }

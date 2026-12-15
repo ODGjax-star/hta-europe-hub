@@ -29,13 +29,24 @@
   },
   "countries": {},
   "pending": {
-    "IT": "Class C(nn) since 23 Aug 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 1125/2026."
+    "IT": "Class C(nn) since 23 Aug 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 1125/2026.",
+    "NL": "Placed in the lock on 10 Jun 2026, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026)."
   },
   "pending_docs": {
     "IT": [
       {
         "label": "AIFA Determina Pres. 1125/2026",
         "url": "https://www.aifa.gov.it/documents/20142/4011501/Determina-Pres-1125-2026_ADSTILADRIN.pdf"
+      }
+    ],
+    "NL": [
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      },
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
       }
     ]
   },

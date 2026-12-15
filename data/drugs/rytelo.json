@@ -29,7 +29,8 @@
   "countries": {},
   "pending": {
     "DE": "G-BA benefit assessment started 15 Nov 2026 (orphan drug, D-1406); decision expected early May 2027.",
-    "IT": "Class C(nn): authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 724/2025, Gazzetta Ufficiale 2025-06-09."
+    "IT": "Class C(nn): authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 724/2025, Gazzetta Ufficiale 2025-06-09.",
+    "NL": "Placed in the lock on 22 Feb 2025, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026)."
   },
   "pending_docs": {
     "DE": [
@@ -42,6 +43,16 @@
       {
         "label": "AIFA Determina 724/2025",
         "url": "https://www.aifa.gov.it/documents/20142/2959517/Determina-PRES-724-2025_RYTELO.pdf"
+      }
+    ],
+    "NL": [
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      },
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
       }
     ]
   },
