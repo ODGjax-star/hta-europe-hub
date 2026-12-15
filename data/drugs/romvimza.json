@@ -122,13 +122,24 @@
     }
   },
   "pending": {
-    "IT": "Class C(nn) since 5 Apr 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 418/2026."
+    "IT": "Class C(nn) since 5 Apr 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 418/2026.",
+    "NL": "Placed in the lock on 16 Sep 2025, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026)."
   },
   "pending_docs": {
     "IT": [
       {
         "label": "AIFA Determina Pres. 418/2026",
         "url": "https://www.aifa.gov.it/documents/20142/3612905/Determina-Pres-418-2026_ROMVIMZA.pdf"
+      }
+    ],
+    "NL": [
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      },
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
       }
     ]
   },

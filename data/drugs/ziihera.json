@@ -124,5 +124,7 @@
       }
     ]
   },
-  "no_decision": {}
+  "no_decision": {
+    "NL": "Not placed in the lock (Ministry dashboard, updated 1 Dec 2026) and no Zorginstituut advice found (checked 15 Dec 2026). There is no Dutch decision to show."
+  }
 }

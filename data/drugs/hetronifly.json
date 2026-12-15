@@ -167,6 +167,38 @@
         "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_264.pdf",
         "note": "Maximum ex-factory price set by the committee. Mandatory 7.5% deduction (RDL 8/2010) and any confidential agreement not included."
       }
+    },
+    "NL": {
+      "hta_body": "Ministry of Health (VWS) – assessment by Zorginstituut Nederland",
+      "decision_date": "2026-09-11",
+      "outcome_short": "Reimbursed until 1 Jan 2028 · confidential arrangement",
+      "opinion": "Zorginstituut advised on 28 Apr 2026 not to include serplulimab unless the price falls by at least 33%: added benefit over chemotherapy in fit patients (ECOG 0–1), but unfavourable cost-effectiveness.",
+      "comparator": "Carboplatin plus etoposide",
+      "reimbursement": "Covered by basic health insurance from 12 Sep 2026 until 1 Jan 2028, first line with carboplatin and etoposide in extensive-stage small cell lung cancer with ECOG 0–1, after the Ministry agreed a financial arrangement with the company. Hospital medicine.",
+      "documents": [
+        {
+          "label": "Zorginstituut package advice (28 Apr 2026)",
+          "url": "https://www.zorginstituutnederland.nl/documenten/2026/04/28/pakketadvies-sluisgeneesmiddel-serplulimab-hetronifly-voor-de-behandeling-van-bepaalde-patienten-met-kleincellige-longkanker"
+        },
+        {
+          "label": "Government Gazette (Staatscourant) 2026, 32101: temporary inclusion",
+          "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-32101.html"
+        },
+        {
+          "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+          "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+        }
+      ],
+      "price": {
+        "public": false,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "status_label": "Confidential arrangement",
+        "note": "Covered under a confidential financial arrangement between the Ministry and the company."
+      }
     }
   },
   "eligibility_plain": "Adults with extensive-stage small cell lung cancer who have not had treatment for it yet, together with carboplatin and etoposide chemotherapy. It is also approved for some adults with non-small-cell lung cancer (non-squamous, without EGFR, ALK or ROS1 changes) and for oesophageal squamous cell cancer with PD-L1 CPS ≥ 5.",

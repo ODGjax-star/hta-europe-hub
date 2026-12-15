@@ -61,7 +61,8 @@
   },
   "pending": {
     "IT": "Class C(nn): authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 269/2026, Gazzetta Ufficiale 2026-03-25.",
-    "ES": "The pricing committee (CIPM) proposed on 23 Sep 2026 not to fund Lynozyfic. No final resolution yet: still under study (BIFIMED, checked 15 Dec 2026). AEMPS considers it an additional option after three or more lines."
+    "ES": "The pricing committee (CIPM) proposed on 23 Sep 2026 not to fund Lynozyfic. No final resolution yet: still under study (BIFIMED, checked 15 Dec 2026). AEMPS considers it an additional option after three or more lines.",
+    "NL": "Placed in the lock on 29 Apr 2025, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026)."
   },
   "pending_docs": {
     "IT": [
@@ -82,6 +83,16 @@
       {
         "label": "BIFIMED: financing status by indication",
         "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=769510"
+      }
+    ],
+    "NL": [
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      },
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
       }
     ]
   }

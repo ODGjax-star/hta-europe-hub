@@ -6,7 +6,7 @@
 (function () {
   "use strict";
 
-  const COUNTRY_ORDER = ["DE", "FR", "IT", "ES"]; // countries with decisions tracked
+  const COUNTRY_ORDER = ["DE", "FR", "IT", "ES", "NL"]; // countries with decisions tracked
   // Therapy areas shown in the search. Only those with data are selectable for now.
   const THERAPY_AREAS = ["Oncology", "Haematology", "Immunology", "Neurology", "Rare diseases"];
   const DISEASES = {

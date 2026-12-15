@@ -59,7 +59,8 @@
   },
   "pending": {
     "FR": "Marketed in France (declared 2 Sep 2026); no HAS opinion in BDPM yet. Checked in the French public medicines database (BDPM) on 14 Dec 2026.",
-    "IT": "Class C(nn) since 9 Aug 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 1021/2026."
+    "IT": "Class C(nn) since 9 Aug 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 1021/2026.",
+    "NL": "Placed in the lock on 28 Apr 2026, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026)."
   },
   "pending_docs": {
     "FR": [
@@ -72,6 +73,16 @@
       {
         "label": "AIFA Determina Pres. 1021/2026",
         "url": "https://www.aifa.gov.it/documents/20142/3899801/Determina-Pres-1021-2026_OJEMDA.pdf"
+      }
+    ],
+    "NL": [
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      },
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
       }
     ]
   },

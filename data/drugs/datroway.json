@@ -85,7 +85,8 @@
   },
   "pending": {
     "FR": "No HAS Transparency Committee opinion found for this indication (checked 14 Dec 2026). HAS refused early access in another indication, first-line triple-negative breast cancer, on 18 Nov 2026.",
-    "IT": "Class C(nn): authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 952/2025, Gazzetta Ufficiale 2025-07-18."
+    "IT": "Class C(nn): authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 952/2025, Gazzetta Ufficiale 2025-07-18.",
+    "NL": "Placed in the lock on 9 Apr 2025, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026)."
   },
   "pending_docs": {
     "IT": [
@@ -98,6 +99,20 @@
       {
         "label": "HAS early access refusal, 18 Nov 2026 (triple-negative)",
         "url": "https://www.has-sante.fr/jcms/p_4614463/fr/datroway-datopotamab-deruxtecan-cancer-du-sein"
+      }
+    ],
+    "NL": [
+      {
+        "label": "Government Gazette (Staatscourant) 2025, 11734: lock for Datroway and Tivdak",
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-11734.html"
+      },
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      },
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
       }
     ]
   }

@@ -150,6 +150,38 @@
         "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_262.pdf",
         "note": "Maximum ex-factory price set by the committee. Mandatory 7.5% deduction (RDL 8/2010) and any confidential agreement not included."
       }
+    },
+    "NL": {
+      "hta_body": "Ministry of Health (VWS) – assessment by Zorginstituut Nederland",
+      "decision_date": "2025-12-15",
+      "outcome_short": "Reimbursed · lock lifted, no financial arrangement",
+      "opinion": "Zorginstituut advised on 6 Oct 2025 to include adjuvant alectinib in basic insurance: added benefit over platinum-based chemotherapy and favourable cost-effectiveness. It may reassess the medicine when final overall survival data are published (expected in 2027).",
+      "comparator": "Platinum-based chemotherapy",
+      "reimbursement": "Covered by basic health insurance since 16 Dec 2025 for adjuvant treatment after complete resection of ALK-positive NSCLC at high risk of recurrence (stage IB–IIIA). The Ministry lifted the lock without a financial arrangement. Hospital medicine.",
+      "documents": [
+        {
+          "label": "Zorginstituut package advice (6 Oct 2025)",
+          "url": "https://www.zorginstituutnederland.nl/documenten/2025/10/06/pakketadvies-alectinib-alecensa-voor-niet-kleincellige-longkanker"
+        },
+        {
+          "label": "Government Gazette (Staatscourant) 2025, 43431: lock lifted",
+          "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-43431.html"
+        },
+        {
+          "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+          "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+        }
+      ],
+      "price": {
+        "public": false,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "status_label": "Not collected",
+        "note": "No confidential arrangement. The Dutch list price is in the G-Standaard (Z-Index), which is not open data; it has not been added here."
+      }
     }
   },
   "eligibility_plain": "Adults with non-small-cell lung cancer (NSCLC) whose tumour has the ALK gene change (ALK-positive), after the tumour has been completely removed by surgery, when the cancer is at high risk of coming back. In the trial and in the NICE and SMC decisions this means stage IB (tumours 4 cm or larger) to stage IIIA (7th edition of the UICC/AJCC staging system). An ALK test of the tumour is needed to know if a patient is eligible.",

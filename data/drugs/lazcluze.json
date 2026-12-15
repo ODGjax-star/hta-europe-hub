@@ -154,5 +154,24 @@
         "note": "Maximum ex-factory price set by the committee. Mandatory 7.5% deduction (RDL 8/2010) and any confidential agreement not included."
       }
     }
+  },
+  "pending": {
+    "NL": "Placed in the lock on 28 Jan 2025, so not covered by basic health insurance while it is assessed and the price is negotiated. Zorginstituut advised on 9 Jul 2026 not to include amivantamab plus lazertinib unless net treatment costs are no higher than those of osimertinib plus chemotherapy, which it judged of equal value. No decision yet."
+  },
+  "pending_docs": {
+    "NL": [
+      {
+        "label": "Zorginstituut package advice (9 Jul 2026)",
+        "url": "https://www.zorginstituutnederland.nl/documenten/2026/07/09/pakketadvies-amivantamab-rybrevant-icm-lazertinib-lazcluze-voor-gevorderde-niet-kleincellige-longkanker"
+      },
+      {
+        "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+        "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+      },
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
+      }
+    ]
   }
 }
