@@ -8,8 +8,8 @@
   "condition": "Desmoid Tumors",
   "indication_tracked": "Ogsiveo as monotherapy is indicated for the treatment of adult patients with progressing desmoid tumours who require systemic treatment.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -26,5 +26,74 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2026-04-02",
+      "outcome_short": "Hint of a minor added benefit (orphan)",
+      "opinion": "Hint (Anhaltspunkt) of a minor added benefit in adults with progressing desmoid tumours who require systemic treatment (orphan medicine).",
+      "comparator": "Not set: orphan medicine, added benefit deemed proven by the authorisation",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA procedure page",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1271/"
+        },
+        {
+          "label": "G-BA decision, 2 Apr 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7764/2026-04-02_AM-RL-XII_Nirogacestat_D-1255_BAnz.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€260,760.82 per patient per year",
+        "value_short": "€260,760.82 / year",
+        "type": "Annual therapy cost in the G-BA decision",
+        "date": "2026-04-02",
+        "source": "G-BA decision of 2 Apr 2026",
+        "source_url": "https://www.g-ba.de/downloads/39-261-7764/2026-04-02_AM-RL-XII_Nirogacestat_D-1255_BAnz.pdf",
+        "note": ""
+      }
+    },
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2026-03-04",
+      "outcome_short": "SMR important · ASMR IV (pretreated) / V (untreated)",
+      "opinion": "Opinion for initial listing (inscription) of 4 Mar 2026: SMR important. Minor clinical added value (ASMR IV) in pretreated patients; none (ASMR V) in patients not treated before.",
+      "comparator": "",
+      "reimbursement": "Marketed in France, but BDPM shows no reimbursement rate and no approval for hospital use (agréé collectivités) at the time of checking.",
+      "documents": [
+        {
+          "label": "HAS opinion page",
+          "url": "https://www.has-sante.fr/jcms/p_3892348"
+        },
+        {
+          "label": "BDPM entry (SMR/ASMR source)",
+          "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68487454/extrait"
+        }
+      ],
+      "price": {
+        "public": null,
+        "status_label": "No price in BDPM",
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "No price listed in the French public medicines database (BDPM) on 14 Dec 2026."
+      }
+    }
+  },
+  "pending": {
+    "IT": "Not yet classified by AIFA: its class C(nn) list of 24 Nov 2026 names Ogsiveo without a determina."
+  },
+  "pending_docs": {
+    "IT": [
+      {
+        "label": "AIFA class C(nn) list, 24 Nov 2026",
+        "url": "https://www.aifa.gov.it/documents/20142/847358/lista_farmaci_valutati_inserimento_classe_Cnn_24.11.2026.ods"
+      }
+    ]
+  },
+  "no_decision": {}
 }

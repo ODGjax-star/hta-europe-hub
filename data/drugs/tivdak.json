@@ -8,8 +8,8 @@
   "condition": "Uterine Cervical Neoplasms",
   "indication_tracked": "Tivdak as monotherapy is indicated for the treatment of adult patients with recurrent or metastatic cervical cancer with disease progression on or after systemic therapy (see section 5.1).",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [],
@@ -24,5 +24,93 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {}
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2026-02-19",
+      "outcome_short": "Added benefit not proven",
+      "opinion": "Added benefit not proven in any of the three patient groups: after platinum-based first-line chemotherapy without a PD-(L)1 antibody; after other first-line or sequential therapies; and patients not eligible for further standard systemic therapy.",
+      "comparator": "Cemiplimab (group a); individualised monotherapy, e.g. nab-paclitaxel, vinorelbine, ifosfamide, topotecan, pemetrexed, irinotecan or pembrolizumab (group b); best supportive care (group c)",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA procedure page",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1256/"
+        },
+        {
+          "label": "G-BA decision, 19 Feb 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7694/2026-02-19_AM-RL-XII_Tisotumab-vedotin_D-1236_BAnz.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€150,365.23 per patient per year",
+        "value_short": "€150,365.23 / year",
+        "type": "Annual therapy cost in the G-BA decision",
+        "date": "2026-02-19",
+        "source": "G-BA decision of 19 Feb 2026",
+        "source_url": "https://www.g-ba.de/downloads/39-261-7694/2026-02-19_AM-RL-XII_Tisotumab-vedotin_D-1236_BAnz.pdf",
+        "note": ""
+      }
+    },
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2026-01-28",
+      "outcome_short": "SMR important · ASMR IV",
+      "opinion": "Opinion for initial listing (inscription) of 28 Jan 2026: SMR important; minor clinical added value (ASMR IV) compared with single-agent chemotherapy.",
+      "comparator": "",
+      "reimbursement": "Marketed in France, but BDPM shows no reimbursement rate and no approval for hospital use (agréé collectivités) at the time of checking.",
+      "documents": [
+        {
+          "label": "HAS opinion page",
+          "url": "https://www.has-sante.fr/jcms/p_3861008"
+        },
+        {
+          "label": "BDPM entry (SMR/ASMR source)",
+          "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68448070/extrait"
+        }
+      ],
+      "price": {
+        "public": null,
+        "status_label": "No price in BDPM",
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "No price listed in the French public medicines database (BDPM) on 14 Dec 2026."
+      }
+    },
+    "IT": {
+      "hta_body": "AIFA",
+      "decision_date": "2026-11-26",
+      "outcome_short": "Reimbursed · class H · AIFA registry",
+      "opinion": "Reimbursed as monotherapy for recurrent or metastatic cervical cancer with progression on or after systemic therapy (Determina Pres. 1712/2026 of 26 Nov 2026).",
+      "comparator": "",
+      "reimbursement": "Class H (hospital use), reimbursed by the national health service, with an AIFA monitoring registry.",
+      "documents": [
+        {
+          "label": "AIFA Determina Pres. 1712/2026",
+          "url": "https://www.aifa.gov.it/documents/20142/961234/Determina_Pres-1712-2026_TIVDAK.pdf"
+        },
+        {
+          "label": "AIFA registry notice",
+          "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-tivdak"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€1,821.00 ex-factory per 40 mg vial",
+        "value_short": "€1,821.00 / 40 mg vial",
+        "type": "Ex-factory price (public price €3,005.38); confidential discounts may apply",
+        "date": "2026-11-26",
+        "source": "AIFA Determina Pres. 1712/2026",
+        "source_url": "https://www.aifa.gov.it/documents/20142/961234/Determina_Pres-1712-2026_TIVDAK.pdf",
+        "note": ""
+      }
+    }
+  },
+  "pending": {},
+  "pending_docs": {},
+  "no_decision": {}
 }

@@ -8,8 +8,8 @@
   "condition": "Carcinoma, Renal Cell, von Hippel-Lindau Disease",
   "indication_tracked": "Renal cell carcinoma (RCC) Welireg is indicated as monotherapy for the treatment of adult patients with advanced clear cell renal cell carcinoma that progressed following two or more lines of therapy that included a PD-(L)1 inhibitor and at least two VEGF-targeted therapies. von Hippel-Lindau (VHL) disease-associated tumours Welireg is indicated as monotherapy for the treatment of adult patients with von Hippel-Lindau disease who require therapy for associated, localised renal cell carcinoma (RCC), central nervous system (CNS) haemangioblastomas, or pancreatic neuroendocrine tumours (pNET), and for whom localised procedures are unsuitable.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -27,6 +27,38 @@
     "epar_summary_copied": "2026-11-21"
   },
   "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2025-09-18",
+      "outcome_short": "Hint of a minor added benefit (kidney cancer, vs everolimus) · not proven (others)",
+      "opinion": "Two decisions of 18 Sep 2025. Advanced clear cell kidney cancer (D-1174): hint (Anhaltspunkt) of a minor added benefit where everolimus is the suitable option; added benefit not proven where axitinib, cabozantinib, lenvatinib + everolimus or sunitinib is. Von Hippel-Lindau disease (D-1175): added benefit not proven.",
+      "comparator": "Kidney cancer: individualised choice of axitinib, cabozantinib, everolimus, lenvatinib + everolimus or sunitinib. Von Hippel-Lindau disease: monitoring (wait and see)",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA procedure page",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1195/"
+        },
+        {
+          "label": "G-BA decision, 18 Sep 2025",
+          "url": "https://www.g-ba.de/downloads/39-261-7440/2025-09-18_AM-RL-XII_Belzutifan_D-1174_BAnz.pdf"
+        },
+        {
+          "label": "G-BA decision, 18 Sep 2025 (von Hippel-Lindau disease, D-1175)",
+          "url": "https://www.g-ba.de/downloads/39-261-7439/2025-09-18_AM-RL-XII_Belzutifan_D-1175_BAnz.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€204,564.74 per patient per year",
+        "value_short": "€204,564.74 / year",
+        "type": "Annual therapy cost in both G-BA decisions",
+        "date": "2025-09-18",
+        "source": "G-BA decision of 18 Sep 2025",
+        "source_url": "https://www.g-ba.de/downloads/39-261-7440/2025-09-18_AM-RL-XII_Belzutifan_D-1174_BAnz.pdf",
+        "note": ""
+      }
+    },
     "FR": {
       "hta_body": "HAS – Commission de la Transparence",
       "decision_date": "2025-06-25",
@@ -54,6 +86,45 @@
         "note": "Confidential CEPS discounts are not public.",
         "value_short": "€14,177.30 / pack"
       }
+    },
+    "IT": {
+      "hta_body": "AIFA",
+      "decision_date": "2026-05-28",
+      "outcome_short": "Reimbursed · class H (von Hippel-Lindau disease)",
+      "opinion": "Reimbursed for tumours associated with von Hippel-Lindau disease (Determina 675/2026, notice in Gazzetta Ufficiale no. 122 of 28 May 2026; the date shown is the Gazzetta notice). The determina lists advanced kidney cancer as authorised but not among the reimbursed indications.",
+      "comparator": "",
+      "reimbursement": "Class H, reimbursed by the national health service for von Hippel-Lindau disease (pack of 90 tablets).",
+      "documents": [
+        {
+          "label": "AIFA Determina Pres. 675/2026 (official PDF)",
+          "url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/2024"
+        },
+        {
+          "label": "TrovaNormeFarmaco: Determina Pres. 675/2026",
+          "url": "https://trovanorme.aifa.gov.it/#/ricerca-rapida/dettaglio/TNF/aa7abfa1-db6b-4d27-bc8e-7eb9ca189578"
+        },
+        {
+          "label": "AIFA innovation assessment (WELIREG)",
+          "url": "https://www.aifa.gov.it/documents/20142/3810501/WELIREG_19563.pdf"
+        },
+        {
+          "label": "AIFA innovative medicines list, 31 Oct 2026 (cites the determina)",
+          "url": "https://www.aifa.gov.it/documents/20142/3329101/Farmaci_innovativi_31.10.2026.ods"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€16,066.49 ex-factory per pack of 90 tablets (40 mg)",
+        "value_short": "€16,066.49 / pack",
+        "type": "Ex-factory price excl. VAT; public price incl. VAT €26,516.13",
+        "date": "2026-05-21",
+        "source": "AIFA Determina Pres. 675/2026",
+        "source_url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/2024",
+        "note": "Mandatory confidential discount for public facilities (not public)."
+      }
     }
-  }
+  },
+  "pending": {},
+  "pending_docs": {},
+  "no_decision": {}
 }

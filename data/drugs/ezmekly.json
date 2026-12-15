@@ -8,8 +8,8 @@
   "condition": "Neurofibromatosis 1, Neurofibroma, Plexiform",
   "indication_tracked": "Ezmekly as monotherapy is indicated for the treatment of symptomatic, inoperable plexiform neurofibromas (PN) in paediatric and adult patients with neurofibromatosis type 1 (NF1) aged 2 years and above.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-21",
-  "countries_checked": false,
+  "last_checked": "2026-12-14",
+  "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
     "flags": [
@@ -28,6 +28,34 @@
     "epar_summary_copied": "2026-11-21"
   },
   "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2026-03-19",
+      "outcome_short": "Hint of a non-quantifiable added benefit (orphan)",
+      "opinion": "Hint (Anhaltspunkt) of a non-quantifiable added benefit, because the data do not allow quantification (orphan medicine).",
+      "comparator": "Not set: orphan medicine, added benefit deemed proven by the authorisation",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA procedure page",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1268/"
+        },
+        {
+          "label": "G-BA decision, 19 Mar 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7735/2026-03-19_AM-RL-XII_Mirdametinib_D-1246_BAnz.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€79,031.49–315,399.50 per patient per year",
+        "value_short": "€79,031.49–315,399.50 / year",
+        "type": "Annual therapy cost in the G-BA decision",
+        "date": "2026-03-19",
+        "source": "G-BA decision of 19 Mar 2026",
+        "source_url": "https://www.g-ba.de/downloads/39-261-7735/2026-03-19_AM-RL-XII_Mirdametinib_D-1246_BAnz.pdf",
+        "note": ""
+      }
+    },
     "FR": {
       "hta_body": "HAS – Commission de la Transparence",
       "decision_date": "2025-12-10",
@@ -55,6 +83,45 @@
         "note": "Confidential CEPS discounts are not public.",
         "value_short": "from €5,478.98 / pack"
       }
+    },
+    "IT": {
+      "hta_body": "AIFA",
+      "decision_date": "2026-10-30",
+      "outcome_short": "Reimbursed · class H",
+      "opinion": "Reimbursed as monotherapy for symptomatic, inoperable plexiform neurofibromas in patients aged 2 years and over with NF1 (Determina Pres. 1421/2026, notice in Gazzetta Ufficiale no. 253 of 30 Oct 2026; the date shown is the Gazzetta notice).",
+      "comparator": "",
+      "reimbursement": "Class H, reimbursed by the national health service from 31 Oct 2026. Contract 24 months.",
+      "documents": [
+        {
+          "label": "AIFA Determina Pres. 1421/2026 (official PDF)",
+          "url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/2642"
+        },
+        {
+          "label": "TrovaNormeFarmaco: Determina Pres. 1421/2026",
+          "url": "https://trovanorme.aifa.gov.it/#/ricerca-rapida/dettaglio/TNF/949db766-09cf-4447-b213-a5632d7b93ca"
+        },
+        {
+          "label": "AIFA innovation assessment (EZMEKLY)",
+          "url": "https://www.aifa.gov.it/documents/20142/4229001/EZMEKLY_20345_innovativita_v.1_CSE_post_CSE.pdf"
+        },
+        {
+          "label": "AIFA innovative medicines list, 31 Oct 2026 (cites the determina)",
+          "url": "https://www.aifa.gov.it/documents/20142/3329101/Farmaci_innovativi_31.10.2026.ods"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€5,236.14 ex-factory per pack of 42 capsules or dispersible tablets (1 mg); €10,472.28 per pack of 84 dispersible tablets (1 mg) or 42 capsules (2 mg); €20,944.56 per pack of 84 capsules (2 mg)",
+        "value_short": "from €5,236.14 / pack",
+        "type": "Ex-factory price excl. VAT; public price incl. VAT €8,641.73, €17,283.45 and €34,566.90",
+        "date": "2026-10-20",
+        "source": "AIFA Determina Pres. 1421/2026",
+        "source_url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/2642",
+        "note": "Mandatory confidential discount for public facilities (not public)."
+      }
     }
-  }
+  },
+  "pending": {},
+  "pending_docs": {},
+  "no_decision": {}
 }
