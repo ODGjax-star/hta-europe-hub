@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-11",
+      "title": "MEDIMEX (examétazime)",
+      "url": "https://www.has-sante.fr/jcms/p_4633383/fr/medimex-exametazime"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-11",
+      "title": "Ordine del giorno riunione Commissione Scientifica e Economica del Farmaco (CSE)",
+      "url": "https://www.aifa.gov.it/-/ordine-del-giorno-riunione-commissione-scientifica-e-economica-del-farmaco-cse-28"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-11",
+      "title": "CCNCE: pubblicata nota sulla sottoscrizione dei contratti per le sperimentazioni cliniche",
+      "url": "https://www.aifa.gov.it/-/ccnce-pubblicata-nota-sottoscrizione-contratti-sperimentazioni-cliniche"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-11",
+      "title": "Chiusura Registri di monitoraggio GAZYVARO",
+      "url": "https://www.aifa.gov.it/-/chiusura-registri-di-monitoraggio-gazyvaro"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-11",
+      "title": "Manutenzione Straordinaria dei Servizi Online di AIFA",
+      "url": "https://www.aifa.gov.it/-/manutenzione-straordinaria-dei-servizi-online-di-aifa-11"
+    },
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
@@ -175,6 +210,13 @@
       "date": "2026-12-03",
       "title": "Stratégie de vaccination contre la COVID-19",
       "url": "https://has-sante.fr/jcms/p_4627136/fr/strategie-de-vaccination-contre-la-covid-19"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-03",
+      "title": "Stratégies de vaccination contre la COVID-19 et la grippe saisonnière",
+      "url": "https://www.has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere"
     },
     {
       "country": "DE",
@@ -576,34 +618,6 @@
       "url": "https://www.aifa.gov.it/-/aggiornamento-registro-di-monitoraggio-lunsumio"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-06",
-      "title": "Aggiornamento Registri di monitoraggio TEVIMBRA",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-registri-di-monitoraggio-tevimbra"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-06",
-      "title": "Aggiornamento Registri di monitoraggio Enhertu",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-registri-di-monitoraggio-enhertu"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-06",
-      "title": "Aggiornamento Registro di monitoraggio Imfinzi neoadiuvante/adiuvante NSCLC",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-registro-di-monitoraggio-imfinzi-neoadiuvante/adiuvante-nsclc"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-06",
-      "title": "Aggiornamento Registri di monitoraggio RYBREVANT",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-registri-di-monitoraggio-rybrevant"
-    },
-    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-11-05",
@@ -728,20 +742,6 @@
       "date": "2026-09-02",
       "title": "INDACATEROL/GLYCOPYRRONIUM (indacatérol/glycopyrronium)",
       "url": "https://has-sante.fr/jcms/p_4382509/fr/indacaterol/glycopyrronium-indacaterol/glycopyrronium"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-05-28",
-      "title": "KYGEVVI (doxécitine/doxribtimine)",
-      "url": "https://www.has-sante.fr/jcms/p_4023264/fr/kygevvi-doxecitine/doxribtimine"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-05-28",
-      "title": "KYGEVVI (doxécitine/doxribtimine)",
-      "url": "https://has-sante.fr/jcms/p_4023264/fr/kygevvi-doxecitine/doxribtimine"
     }
   ]
 }
