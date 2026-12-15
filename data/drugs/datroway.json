@@ -53,6 +53,34 @@
         "source_url": "https://www.g-ba.de/downloads/39-261-7538/2025-11-20_AM-RL-XII_Datopotamab-deruxtecan_D-1203_BAnz.pdf",
         "note": ""
       }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2026-10-21",
+      "outcome_short": "Not funded",
+      "opinion": "The pricing committee (CIPM) decided against funding on 21 Oct 2026 because the company had not submitted a price proposal that could be assessed for this indication. No AEMPS positioning report found (checked 15 Dec 2026).",
+      "comparator": "",
+      "reimbursement": "Not funded by the national health system (SNS) since 1 Dec 2026 in the indication tracked. BIFIMED shows the newer triple-negative breast cancer indication as still under study.",
+      "documents": [
+        {
+          "label": "CIPM decisions, session 275 (21 Oct 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_275_.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=771348"
+        }
+      ],
+      "price": {
+        "public": false,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "status_label": "Not funded: no public price",
+        "note": "No official price published for a medicine outside the public benefit."
+      }
     }
   },
   "pending": {

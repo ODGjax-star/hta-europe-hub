@@ -70,7 +70,9 @@
     "FR": "Marketed in France (declared 22 Jun 2026); no HAS opinion in BDPM yet. Checked in the French public medicines database (BDPM) on 14 Dec 2026.",
     "IT": "Class C(nn): authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 541/2026, Gazzetta Ufficiale 2026-04-30."
   },
-  "no_decision": {},
+  "no_decision": {
+    "ES": "No entry in the Spanish financing database (BIFIMED) and no AEMPS positioning report found (checked 15 Dec 2026)."
+  },
   "pending_docs": {
     "IT": [
       {

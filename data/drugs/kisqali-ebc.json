@@ -114,6 +114,51 @@
         "source_url": "https://www.aifa.gov.it/documents/20142/961234/Determina_Pres-204-2026_KISQALI-ribociclib.pdf",
         "note": "Mandatory confidential discount for public facilities (not public)."
       }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2026-10-21",
+      "first_decision_date": "2025-09-24",
+      "outcome_short": "Funded · after earlier refusals",
+      "opinion": "AEMPS concluded that ribociclib plus an aromatase inhibitor is superior to the aromatase inhibitor alone as adjuvant treatment. The pricing committee (CIPM) refused this indication on 24 Sep 2025, 25 Mar 2026 and 15 Jul 2026, then accepted the company's appeal on 21 Oct 2026.",
+      "comparator": "Aromatase inhibitor alone",
+      "reimbursement": "Funded by the national health system (SNS) for adjuvant treatment of early breast cancer at high risk of recurrence. Dispensed by hospital pharmacies.",
+      "documents": [
+        {
+          "label": "AEMPS therapeutic positioning report IPT-404 (27 Oct 2025)",
+          "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2025/IPT-404-Kisqali-ribociclib.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 275 (21 Oct 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_275_.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 272 (15 Jul 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_272.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 268 (25 Mar 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_268.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 262 (24 Sep 2025)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_262.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=768070"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€2,962.96 per 42 tablets; €4,444.44 per 63 tablets (200 mg)",
+        "value_short": "€2,962.96 / 42 tabs",
+        "type": "Maximum ex-factory price excl. VAT",
+        "date": "2026-10-21",
+        "source": "CIPM decisions, session 275",
+        "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_275_.pdf",
+        "note": "Maximum ex-factory price set by the committee. Mandatory 7.5% deduction (RDL 8/2010) and any confidential agreement not included."
+      }
     }
   }
 }

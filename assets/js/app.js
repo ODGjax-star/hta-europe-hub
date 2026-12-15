@@ -6,7 +6,7 @@
 (function () {
   "use strict";
 
-  const COUNTRY_ORDER = ["DE", "FR", "IT"];
+  const COUNTRY_ORDER = ["DE", "FR", "IT", "ES"]; // countries with decisions tracked
   // Therapy areas shown in the search. Only those with data are selectable for now.
   const THERAPY_AREAS = ["Oncology", "Haematology", "Immunology", "Neurology", "Rare diseases"];
   const DISEASES = {
@@ -55,6 +55,8 @@
     if (p && p.public === false) return "Not public";
     return "Price to be added";
   }
+
+  const trackedNames = () => COUNTRY_ORDER.map((c) => state.countries[c].name);
 
   // One row per drug x country decision
   function decisions() {
@@ -249,8 +251,7 @@
   // ---------- views ----------
   function viewHome(app) {
     const all = decisions();
-    const order = ["IT", "FR", "DE"];
-    const mosaic = order.map((code) => {
+    const mosaic = [...COUNTRY_ORDER].reverse().map((code) => {
       const c = state.countries[code], n = all.filter((r) => r.country === code).length;
       return '<a class="c-' + code + '" href="#/country/' + code + '"><span class="big">' + c.flag + '</span><div class="lbl"><b>' + esc(c.name) + "</b>" +
         esc(c.bodies[0].name.split(" ")[0]) + " · " + n + " decisions</div></a>";
@@ -271,13 +272,13 @@
         '</ul><a class="more" href="#/country/' + code + '">All ' + esc(c.name) + " decisions →</a></div>";
     }).join("");
     app.innerHTML =
-      '<section class="hero"><div class="wrap"><div><span class="eyebrow-pill">All of Europe\'s HTA bodies in one place · starting with Germany, France, Italy</span>' +
+      '<section class="hero"><div class="wrap"><div><span class="eyebrow-pill">All of Europe\'s HTA bodies in one place · starting with ' + esc(trackedNames().join(", ")) + '</span>' +
       "<h1>HTA decisions, <em>country by country</em>.</h1>" +
       '<p class="lead">See how each country\'s HTA body judged new medicines — the opinion, the reimbursement decision and the list price — straight from official sources.</p>' +
       '<div class="pick"><span>Choose a country</span><div>' + pick + "</div></div>" +
       '<div class="pick" style="margin-top:22px"><span>Or find a drug</span>' + globalSearch() + "</div>" +
       '</div><div class="mosaic">' + mosaic + "</div></div></section>" +
-      '<div class="wrap overlap"><div class="cat">' + cats + "</div>" +
+      '<div class="wrap overlap"><div class="cat home">' + cats + "</div>" +
       '<section class="sec"><div class="sec-head"><div><div class="kicker">What\'s new</div><h2>Latest decisions by country</h2></div></div><div class="cols">' + columns + "</div></section>" +
       '<section class="sec"><div class="sec-head"><div><div class="kicker">Across Europe</div><h2>All HTA bodies, country by country</h2></div><div class="pills"><a class="btn" href="#/countries">Full list with sources →</a></div></div>' +
       '<div class="grid">' + europeCodes().map(countryTile).join("") + "</div></section>" +
@@ -340,9 +341,9 @@
 
   function viewAbout(app) {
     app.innerHTML = '<div class="wrap page"><div class="crumbs"><a href="#/">Home</a> › About</div><h1 class="title">About HTA Europe Hub</h1>' +
-      '<p>A free, open-source hub of HTA and reimbursement decisions across Europe: every country\'s HTA body, its decisions, prices and latest news, for all therapy areas. An open alternative to paid HTA trackers. Version 1 starts with oncology in Germany, France and Italy, from 2025, and grows country by country. Every entry links to the official document.</p>' +
+      '<p>A free, open-source hub of HTA and reimbursement decisions across Europe: every country\'s HTA body, its decisions, prices and latest news, for all therapy areas. An open alternative to paid HTA trackers. Version 1 starts with oncology in ' + esc(trackedNames().join(", ").replace(/, ([^,]*)$/, " and $1")) + ', from 2025, and grows country by country. Every entry links to the official document.</p>' +
       '<h2 class="step"><span class="num">1</span>Official sources</h2><div class="grid">' +
-      ["EU", "DE", "FR", "IT"].flatMap((code) => state.countries[code].bodies.map((b) =>
+      ["EU", ...COUNTRY_ORDER].flatMap((code) => state.countries[code].bodies.map((b) =>
         '<a class="box" target="_blank" rel="noopener" href="' + esc(b.url) + '"><h3>' + state.countries[code].flag + " " + esc(b.name) + '</h3><p class="muted small">' + esc(b.role) + "</p></a>")).join("") + "</div>" +
       '<h2 class="step"><span class="num">2</span>Suggest a decision or a correction</h2><p>Open an issue on the project\'s GitHub page with the drug, the country and the link to the official document. Prices are only added when they are officially published.</p>' +
       '<h2 class="step"><span class="num">3</span>How prices are shown</h2><p>List prices from official publications only. Confidential discounts are never public, so a price marked "not public" was not disclosed by the authority.</p></div>';

@@ -113,7 +113,16 @@
       }
     }
   },
-  "pending": {},
-  "pending_docs": {},
+  "pending": {
+    "ES": "Funding request under study (BIFIMED, checked 15 Dec 2026)."
+  },
+  "pending_docs": {
+    "ES": [
+      {
+        "label": "BIFIMED: financing status by indication",
+        "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=772000"
+      }
+    ]
+  },
   "no_decision": {}
 }

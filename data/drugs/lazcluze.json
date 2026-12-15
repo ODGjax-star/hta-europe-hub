@@ -112,6 +112,47 @@
         "source_url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/1756",
         "note": "Mandatory confidential discount for public facilities (not public)."
       }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2025-10-22",
+      "first_decision_date": "2025-06-19",
+      "outcome_short": "Funded · after a first refusal",
+      "opinion": "AEMPS: lazertinib plus amivantamab delays progression longer than osimertinib alone but is clearly more toxic; a suitable option for patients in good general condition. No ranking against osimertinib plus chemotherapy. The pricing committee (CIPM) refused funding on 19 Jun 2025, then accepted the appeal on 22 Oct 2025.",
+      "comparator": "Osimertinib",
+      "reimbursement": "Funded by the national health system (SNS) since 1 Dec 2025 in the full authorised indication, with amivantamab. Dispensed by hospital pharmacies.",
+      "documents": [
+        {
+          "label": "AEMPS therapeutic positioning report IPT-395 (10 Oct 2025)",
+          "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2025/IPT-395-Lazcluze-lazertinib.pdf"
+        },
+        {
+          "label": "Public report on the funding decision",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/informesPublicos/docs/InformePublicoLazcluze.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 263 (22 Oct 2025)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_263.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 260 (19 Jun 2025)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_260.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=766762"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€6,067 per pack (28 tablets of 240 mg, or 56 tablets of 80 mg)",
+        "value_short": "€6,067 / pack",
+        "type": "Maximum ex-factory price excl. VAT",
+        "date": "2025-10-22",
+        "source": "CIPM decisions, session 263",
+        "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_263.pdf",
+        "note": "Maximum ex-factory price set by the committee. Mandatory 7.5% deduction (RDL 8/2010) and any confidential agreement not included."
+      }
     }
   }
 }

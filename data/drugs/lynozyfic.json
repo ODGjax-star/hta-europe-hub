@@ -60,13 +60,28 @@
     "FR": "No HAS opinion or BDPM listing found (checked 14 Dec 2026)."
   },
   "pending": {
-    "IT": "Class C(nn): authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 269/2026, Gazzetta Ufficiale 2026-03-25."
+    "IT": "Class C(nn): authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 269/2026, Gazzetta Ufficiale 2026-03-25.",
+    "ES": "The pricing committee (CIPM) proposed on 23 Sep 2026 not to fund Lynozyfic. No final resolution yet: still under study (BIFIMED, checked 15 Dec 2026). AEMPS considers it an additional option after three or more lines."
   },
   "pending_docs": {
     "IT": [
       {
         "label": "AIFA Determina 269/2026",
         "url": "https://www.aifa.gov.it/documents/20142/3612905/Determina-Pres-269-2026_LYNOZYFIC.pdf"
+      }
+    ],
+    "ES": [
+      {
+        "label": "AEMPS therapeutic positioning report IPT-469 (27 Jul 2026)",
+        "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-469-lynozyfic-linvoseltamab.pdf"
+      },
+      {
+        "label": "CIPM decisions, session 274 (23 Sep 2026)",
+        "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_274_.pdf"
+      },
+      {
+        "label": "BIFIMED: financing status by indication",
+        "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=769510"
       }
     ]
   }

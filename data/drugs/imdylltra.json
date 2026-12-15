@@ -31,7 +31,8 @@
   "pending": {
     "DE": "G-BA benefit assessment started 1 Jul 2026; decision expected mid-December 2026.",
     "FR": "Early access granted by HAS on 18 Jun 2026, for patients who cannot be treated again with platinum chemotherapy. Marketed in France (declared 31 Jul 2026); no HAS reimbursement opinion in BDPM yet (checked 14 Dec 2026).",
-    "IT": "Class C(nn) since 5 Aug 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 1129/2026."
+    "IT": "Class C(nn) since 5 Aug 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 1129/2026.",
+    "ES": "Funding request under study (BIFIMED, checked 15 Dec 2026)."
   },
   "pending_docs": {
     "DE": [
@@ -50,6 +51,12 @@
       {
         "label": "HAS early access decision, 18 Jun 2026",
         "url": "https://www.has-sante.fr/jcms/p_4099821/fr/imdylltra-tarlatamab-cancer-bronchique-a-petites-cellules-au-stade-etendu"
+      }
+    ],
+    "ES": [
+      {
+        "label": "BIFIMED: financing status by indication",
+        "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=770969"
       }
     ]
   }

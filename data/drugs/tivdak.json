@@ -108,6 +108,47 @@
         "source_url": "https://www.aifa.gov.it/documents/20142/961234/Determina_Pres-1712-2026_TIVDAK.pdf",
         "note": ""
       }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2026-09-23",
+      "first_decision_date": "2026-07-15",
+      "outcome_short": "Funded · after a first refusal",
+      "opinion": "AEMPS considers tisotumab vedotin preferred over single-agent chemotherapy, and over cemiplimab in patients already treated with immunotherapy for recurrent or metastatic disease. The pricing committee (CIPM) refused funding on 15 Jul 2026, then accepted the appeal on 23 Sep 2026.",
+      "comparator": "Single-agent chemotherapy; cemiplimab",
+      "reimbursement": "Funded by the national health system (SNS) since 1 Dec 2026 in the authorised indication. Hospital use.",
+      "documents": [
+        {
+          "label": "AEMPS therapeutic positioning report IPT-450 (18 May 2026)",
+          "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-450-Tivdak-tisotumab-vedotina.pdf"
+        },
+        {
+          "label": "Public report on the funding decision",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/informesPublicos/docs/InformePublicoTivdak.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 274 (23 Sep 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_274_.pdf"
+        },
+        {
+          "label": "CIPM decisions, session 272 (15 Jul 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_272.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=769334"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€1,821 per 40 mg vial",
+        "value_short": "€1,821 / vial",
+        "type": "Maximum ex-factory price excl. VAT",
+        "date": "2026-09-23",
+        "source": "CIPM decisions, session 274",
+        "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_274_.pdf",
+        "note": "Maximum ex-factory price set by the committee. Mandatory 7.5% deduction (RDL 8/2010) and any confidential agreement not included."
+      }
     }
   },
   "pending": {},
