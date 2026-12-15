@@ -7,7 +7,7 @@
   "disease_area": "Lung cancer",
   "condition": "Advanced non-small-cell lung cancer (NSCLC) with EGFR exon 19 deletions or exon 21 L858R mutations",
   "indication_tracked": "First-line treatment in combination with amivantamab (Rybrevant)",
-  "last_checked": "2026-11-20",
+  "last_checked": "2026-12-14",
   "eu": {
     "ema_product_number": "",
     "initial_authorisation": "2025-01-20",
@@ -79,12 +79,20 @@
     },
     "IT": {
       "hta_body": "AIFA",
-      "decision_date": "2026-02-25",
-      "outcome_short": "Reimbursement approved (AIFA Board, Feb 2026)",
-      "opinion": "Reimbursement approved by the AIFA Board of Directors on 25 Feb 2026, in combination with amivantamab.",
+      "decision_date": "2026-03-26",
+      "outcome_short": "Reimbursed · class H",
+      "opinion": "Reimbursed in combination with amivantamab in the full authorised first-line indication (Determina Pres. 386/2026 of 26 Mar 2026, notice in Gazzetta Ufficiale no. 78 of 3 Apr 2026). Approved by the AIFA Board on 25 Feb 2026.",
       "comparator": "",
-      "reimbursement": "Approved for reimbursement by the AIFA Board on 25 Feb 2026. Determina and Gazzetta Ufficiale details to be added.",
+      "reimbursement": "Class H, reimbursed by the national health service from 4 Apr 2026 (packs of 56 tablets of 80 mg and 28 tablets of 240 mg; the other packs are in class C, not reimbursed). Supply regime RNRL. Contract 24 months.",
       "documents": [
+        {
+          "label": "AIFA Determina Pres. 386/2026 (official PDF)",
+          "url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/1756"
+        },
+        {
+          "label": "TrovaNormeFarmaco: Determina Pres. 386/2026",
+          "url": "https://trovanorme.aifa.gov.it/#/ricerca-rapida/dettaglio/TNF/6b268edc-f40e-4f8a-9ffe-d2e5352d63eb"
+        },
         {
           "label": "AIFA press release 07/2026",
           "url": "https://www.aifa.gov.it/documents/20142/3346516/Comunicato_AIFA_07-2026_EN.pdf"
@@ -95,13 +103,14 @@
         }
       ],
       "price": {
-        "public": null,
-        "value": "",
-        "type": "",
-        "date": "",
-        "source": "",
-        "source_url": "",
-        "note": "Price from the AIFA determina not added yet."
+        "public": true,
+        "value": "€6,110.00 ex-factory per pack of 56 tablets (80 mg) or 28 tablets (240 mg)",
+        "value_short": "€6,110.00 / pack",
+        "type": "Ex-factory price excl. VAT; public price incl. VAT €10,083.94",
+        "date": "2026-03-26",
+        "source": "AIFA Determina Pres. 386/2026",
+        "source_url": "https://trovanorme.aifa.gov.it/tnf-service/determina/tnf/pubblicate/allegato/1756",
+        "note": "Mandatory confidential discount for public facilities (not public)."
       }
     }
   }

@@ -8,7 +8,7 @@
   "condition": "Anemia, Myelodysplastic Syndromes",
   "indication_tracked": "Treatment of transfusion-dependent anaemia in adults with low- to intermediate-1 risk myelodysplastic syndromes (MDS) who have failed to respond or have lost response to or are ineligible for erythropoiesis-stimulating agents (ESA).",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-29",
+  "last_checked": "2026-12-14",
   "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
@@ -28,7 +28,8 @@
   },
   "countries": {},
   "pending": {
-    "DE": "G-BA benefit assessment started 15 Nov 2026 (orphan drug, D-1406); decision expected early May 2027."
+    "DE": "G-BA benefit assessment started 15 Nov 2026 (orphan drug, D-1406); decision expected early May 2027.",
+    "IT": "Class C(nn): authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 724/2025, Gazzetta Ufficiale 2025-06-09."
   },
   "pending_docs": {
     "DE": [
@@ -36,10 +37,15 @@
         "label": "G-BA procedure page (D-1406)",
         "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1418/"
       }
+    ],
+    "IT": [
+      {
+        "label": "AIFA Determina 724/2025",
+        "url": "https://www.aifa.gov.it/documents/20142/2959517/Determina-PRES-724-2025_RYTELO.pdf"
+      }
     ]
   },
   "no_decision": {
-    "FR": "No HAS opinion or BDPM listing found (checked 29 Nov 2026).",
-    "IT": "No AIFA classification or reimbursement determina found (checked 29 Nov 2026)."
+    "FR": "No HAS opinion or BDPM listing found (checked 14 Dec 2026)."
   }
 }

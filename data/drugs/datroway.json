@@ -7,7 +7,7 @@
   "disease_area": "Breast cancer",
   "condition": "Unresectable or metastatic HR-positive, HER2-negative breast cancer",
   "indication_tracked": "After endocrine therapy and at least one line of chemotherapy in the advanced setting",
-  "last_checked": "2026-11-20",
+  "last_checked": "2026-12-14",
   "eu": {
     "ema_product_number": "",
     "initial_authorisation": "2025-04-04",
@@ -26,7 +26,7 @@
       "hta_body": "G-BA (assessment by IQWiG)",
       "decision_date": "2025-11-20",
       "outcome_short": "Added benefit not proven (all groups)",
-      "opinion": "Added benefit not proven in all three groups: HER2 IHC 0 after one chemotherapy line; HER2-low after one chemotherapy line (vs trastuzumab deruxtecan); after two or more chemotherapy lines.",
+      "opinion": "Added benefit not proven in all three groups: HER2 IHC 0 after one chemotherapy line; HER2-low after one chemotherapy line (vs trastuzumab deruxtecan); after two or more chemotherapy lines. A separate assessment in first-line triple-negative breast cancer is under way (decision expected mid-February 2027).",
       "comparator": "Capecitabine, eribulin or vinorelbine (HER2 IHC 0); trastuzumab deruxtecan (HER2-low); sacituzumab govitecan (later lines)",
       "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
       "documents": [
@@ -37,6 +37,10 @@
         {
           "label": "G-BA decision, 20 Nov 2025",
           "url": "https://www.g-ba.de/downloads/39-261-7538/2025-11-20_AM-RL-XII_Datopotamab-deruxtecan_D-1203_BAnz.pdf"
+        },
+        {
+          "label": "G-BA procedure, triple-negative (ongoing)",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1396/"
         }
       ],
       "price": {
@@ -52,7 +56,21 @@
     }
   },
   "pending": {
-    "FR": "No HAS Transparency Committee opinion found yet for this indication.",
-    "IT": "No AIFA reimbursement decision found yet."
+    "FR": "No HAS Transparency Committee opinion found for this indication (checked 14 Dec 2026). HAS refused early access in another indication, first-line triple-negative breast cancer, on 18 Nov 2026.",
+    "IT": "Class C(nn): authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 952/2025, Gazzetta Ufficiale 2025-07-18."
+  },
+  "pending_docs": {
+    "IT": [
+      {
+        "label": "AIFA Determina 952/2025",
+        "url": "https://www.aifa.gov.it/documents/20142/3061001/Determina-PRES-952-2025_DATROWAY.pdf"
+      }
+    ],
+    "FR": [
+      {
+        "label": "HAS early access refusal, 18 Nov 2026 (triple-negative)",
+        "url": "https://www.has-sante.fr/jcms/p_4614463/fr/datroway-datopotamab-deruxtecan-cancer-du-sein"
+      }
+    ]
   }
 }

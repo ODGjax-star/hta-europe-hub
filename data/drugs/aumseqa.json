@@ -8,7 +8,7 @@
   "condition": "Carcinoma, Non-Small-Cell Lung",
   "indication_tracked": "Aumseqa as monotherapy is indicated for:- the first-line treatment of adult patients with advanced non-small cell lung cancer (NSCLC)whose tumours have EGFR exon 19 deletions or exon 21 (L858R) substitution mutations (forbiomarker-based patient selection, see section 4.2).- the treatment of adult patients with advanced EGFR T790M mutation-positive NSCLC (forbiomarker-based patient selection, see section 4.2)",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-11-22",
+  "last_checked": "2026-12-14",
   "countries_checked": true,
   "eu": {
     "ema_status": "Revoked",
@@ -38,7 +38,7 @@
     ]
   },
   "no_decision": {
-    "DE": "No G-BA benefit assessment found (checked 22 Nov 2026).",
-    "FR": "Not listed in the French public medicines database (BDPM), checked 22 Nov 2026."
+    "DE": "No G-BA benefit assessment found (checked 14 Dec 2026).",
+    "FR": "Not listed in the French public medicines database (BDPM), checked 14 Dec 2026."
   }
 }
