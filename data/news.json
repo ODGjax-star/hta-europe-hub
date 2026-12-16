@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-15",
+      "title": "Somapacitan (Neues Anwendungsgebiet: idiopathischer Kleinwuchs; Kinder und Jugendliche)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1438/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-15",
+      "title": "Somapacitan (Neues Anwendungsgebiet: Noonan-Syndrom, Kinder und Jugendliche)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1437/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-15",
+      "title": "Somapacitan (Neues Anwendungsgebiet: Wachstumsstörung als Folge einer intrauterinen Wachstumsverzögerung, Kinder ≥ 4 Jahre und Jugendliche)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1434/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-15",
+      "title": "Olezarsen (Aufhebung des regulatorischen Orphanstatus: Chylomikronämiesyndrom)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1436/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-15",
+      "title": "Olezarsen (Neues Anwendungsgebiet: Hypertriglyceridämie)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1435/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-15",
+      "title": "Somapacitan (Aufhebung des regulatorischen Orphanstatus: Wachstumsstörung durch Wachstumshormonmangel, ≥ 3 bis < 18 Jahre; Wachstumshormonmangel bei Erwachsenen)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1433/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-15",
+      "title": "Nogapendekin alfa inbakicept (BCG-unresponsives nicht-muskelinvasives Blasenkarzinom (NMIBC), in Kombination mit Bacillus Calmette-Guérin (BCG))",
+      "url": "/bewertungsverfahren/nutzenbewertung/1402/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-15",
+      "title": "Tucatinib (Neues Anwendungsgebiet: Mammakarzinom, HER+, Erhaltungstherapie, Kombination mit Trastuzumab und Pertuzumab)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1432/"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-15",
+      "title": "AIFA aggiorna le Liste di Trasparenza",
+      "url": "https://www.aifa.gov.it/-/aifa-aggiorna-le-liste-di-trasparenza-61"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-15",
+      "title": "Aggiornamento Registro di monitoraggio BRUKINSA (LLC)",
+      "url": "https://www.aifa.gov.it/-/aggiornamento-registro-di-monitoraggio-brukinsa-llc-"
+    },
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
@@ -114,6 +184,13 @@
       "url": "https://has-sante.fr/jcms/p_4630596/fr/klisyri-tirbanibuline"
     },
     {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-12-09",
+      "title": "Twee nieuwe leden starten bij Kwaliteitsraad",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/09/twee-nieuwe-leden-starten-bij-kwaliteitsraad"
+    },
+    {
       "country": "IT",
       "source": "AIFA – news",
       "date": "2026-12-07",
@@ -219,6 +296,20 @@
       "url": "https://www.has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere"
     },
     {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-12-03",
+      "title": "Horizonscan: meer obesitasmedicijnen en nieuwe groep kankervaccins op komst",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/03/horizonscan-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-12-02",
+      "title": "Informe de Posicionamiento Terapéutico de Retifanlimab (ZYNYZ®) para el tratamiento de primera línea en pacientes adultos con carcinoma de células de Merkel (CCM) metastásico o localmente avanzado recurrente que no es susceptible de cirugía curativa o radioterapia",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-482-zynyz-retifanlimab.pdf"
+    },
+    {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-01",
@@ -308,6 +399,34 @@
       "date": "2026-12-01",
       "title": "Avvio del procedimento di retrocessione - 1° semestre 2026",
       "url": "https://www.aifa.gov.it/-/avvio-procedimento-retrocessione-1-semestre-2026"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-30",
+      "title": "Informe de Posicionamiento Terapéutico de Epcoritamab (Tepkinly®) para el tratamiento en combinación con lenalidomida y rituximab para el tratamiento de pacientes adultos con linfoma folicular en recaída o refractario",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-495-Tepkinly-epcoritamab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-30",
+      "title": "Informe de Posicionamiento Terapéutico de serplulimab (Hetronifly®) en combinación con quimioterapia basada en fluoropirimidina y platino para el tratamiento de primera línea de pacientes adultos con carcinoma esofágico de células escamosas localmente avanzado, irresecable, recurrente o metastásico cuyos tumores expresan PD-L1 con un CPS ≥ 5",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-496-Hetronifly-serplulimab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-30",
+      "title": "Informe de Posicionamiento Terapéutico de asciminib (Scemblix®) para el tratamiento de pacientes adultos con leucemia mieloide crónica en fase crónica con cromosoma Filadelfia positivo (LMC-FC Ph+) con la mutación T315I que son resistentes o intolerantes o no elegibles a ponatinib",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-497-Scemblix-asciminib.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-30",
+      "title": "Informe de Posicionamiento Terapéutico de retifanlimab (Zynyz®) en combinación con carboplatino y paclitaxel para el tratamiento de primera línea de pacientes adultos con carcinoma de células escamosas del canal anal metastásico o localmente recurrente e inoperable",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-498-Zynyz-retifanlimab.pdf"
     },
     {
       "country": "FR",
@@ -499,6 +618,13 @@
       "url": "https://www.aifa.gov.it/-/spesa-farmaceutica-gennaio-giugno-2026-monitoraggio-aifa"
     },
     {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-11-19",
+      "title": "Behandeling hoge bloeddruk met zenuwonderbreking niet vergoed",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/11/19/renale-denervatie-geen-vergoede-zorg"
+    },
+    {
       "country": "IT",
       "source": "AIFA – news",
       "date": "2026-11-18",
@@ -590,6 +716,69 @@
       "url": "https://www.aifa.gov.it/-/proroga-autorizzazione-transitoria-uso-apteni-patch-test-assenza-alternative-cliniche-in-commercio"
     },
     {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-10",
+      "title": "IEC de lurbinectedina (Zepzelca®), en combinación con atezolizumab, para el tratamiento de mantenimiento de pacientes adultos con cáncer de pulmón microcítico en estadio extendido (CPM-EE) cuya enfermedad no ha progresado después del tratamiento de inducción de primera línea con atezolizumab, carboplatino y etopósido",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IEC-001-Zepzelca-lurbinectedina.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-10",
+      "title": "Informe de Posicionamiento Terapéutico de serplulimab (Hetronifly®) en combinación con carboplatino y nab-paclitaxel para el tratamiento de primera línea de pacientes adultos con cáncer de pulmón no microcítico (CPNM) escamoso localmente avanzado irresecable o metastásico",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-487-Hetronifly-serplulimab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-10",
+      "title": "Informe de Posicionamiento Terapéutico de nivolumab (Opdivo®) para el tratamiento de adultos y adolescentes de 12 o más años con linfoma de Hodgkin clásico estadio III-IV previamente no tratado en combinación con doxorrubicina, vinblastina y dacarbacina",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-488-Opdivo-nivolumab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-10",
+      "title": "Informe de Posicionamiento Terapéutico de rilzabrutinib (Wayrilz®) para el tratamiento de la trombocitopenia inmune (TPI) en pacientes adultos que son refractarios a otros tratamientos",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-489-Wayrilz-rilzabrutinib.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-10",
+      "title": "Informe de Posicionamiento Terapéutico de inotuzumab ozogamicina (Besponsa®) en monoterapia para el tratamiento de pacientes pediátricos a partir de 1 año de edad con leucemia linfoblástica aguda de precursores de linfocitos B positivos para CD22: en primera recaída tras un trasplante alogénico de progenitores hematopoyéticos; tras cualquier primera recaída en pacientes con enfermedad de muy alto riesgo; tras una segunda o posterior recaída; y en aquellos con enfermedad refractaria",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-490-Besponsa-inotuzumab-ozogamicina.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-10",
+      "title": "Informe de Posicionamiento Terapéutico de atogepant (Aquipta®) para el tratamiento agudo de la migraña con o sin aura en adultos",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-491-Aquipta-atogepant.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-10",
+      "title": "Informe de Posicionamiento Terapéutico de Aficamten (Myqorzo®) para el tratamiento de miocardiopatía hipertrófica obstructiva (MCHo) sintomática (clase funcional II-III de la New York Heart Association, NYHA) en pacientes adultos",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-492-Myqorzo-aficamten.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-10",
+      "title": "Informe de Posicionamiento Terapéutico de setmelanotida (Imcivree®) para el tratamiento de la obesidad y el control del hambre en adultos y niños mayores de 4 años con obesidad hipotalámica adquirida debida a una lesión o alteración hipotalámica",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-493-Imcivree-setmelanotida.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-10",
+      "title": "Informe de Posicionamiento Terapéutico de vadadustat (Vafseo®) para el tratamiento de la anemia sintomática asociada a enfermedad renal crónica (ERC) en adultos en diálisis de mantenimiento crónica",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-494-Vafseo-vadadustat.pdf"
+    },
+    {
       "country": "IT",
       "source": "AIFA – news",
       "date": "2026-11-06",
@@ -602,20 +791,6 @@
       "date": "2026-11-06",
       "title": "Ordine del giorno riunione Commissione Scientifica e Economica del Farmaco (CSE)",
       "url": "https://www.aifa.gov.it/-/ordine-giorno-riunione-commissione-scientifica-economica-farmaco-cse-1"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-06",
-      "title": "Aggiornamento Registro di monitoraggio Rybrevant (amivantamab) carcinoma polmonare non a piccole cellule (NSCLC)",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-registro-di-monitoraggio-rybrevant-amivantamab-carcinoma-polmonare-non-a-piccole-cellule-nsclc-"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-06",
-      "title": "Aggiornamento Registro di monitoraggio LUNSUMIO",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-registro-di-monitoraggio-lunsumio"
     },
     {
       "country": "FR",
@@ -660,6 +835,55 @@
       "url": "https://has-sante.fr/jcms/p_4592745/fr/cofact-complexe-prothrombique-humain"
     },
     {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-11-03",
+      "title": "Tweede cochleair implantaat vergoed uit het basispakket",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/11/03/tweede-cochleair-implantaat-vergoed-uit-het-basispakket"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-03",
+      "title": "Informe de Posicionamiento Terapéutico de teplizumab (Teizeild®) para retrasar el inicio del estadio 3 de la diabetes tipo 1 (DM1), en pacientes adultos y pediátricos a partir de 8 años de edad, con DM1 en estadio 2",
+      "url": "https://pre-webaemps.aemps.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-480-teizeild-teplizumab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-03",
+      "title": "Informe de Posicionamiento Terapéutico de niraparib/abiraterona (Akeega®) en combinación con prednisona o prednisolona está indicado en combinación con tratamiento de deprivación de andrógenos (TDA) para el tratamiento de pacientes adultos con cáncer de próstata hormonosensible metastásico (CPHSm) y con mutaciones en los genes BRCA1/2 (germinales y/o somáticas)",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-483-akeega-niraparib-abiraterona.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-03",
+      "title": "Informe de Posicionamiento Terapéutico de serplulimab (Hetronifly®) en combinación con carboplatino y pemetrexed para el tratamiento de primera línea de pacientes adultos con cáncer de pulmón no microcítico (CPNM) no escamoso sin mutaciones positivas de EGFR, ALK o ROS1 y que presentan CPNM localmente avanzado que no son candidatos a cirugía o radioterapia, o CPNM metastásico",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-484-hetronifly-serplulimab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-03",
+      "title": "Informe de Posicionamiento Terapéutico de doxecitina/doxribtimina (Kygevvi®) para el tratamiento de pacientes pediátricos y adultos con deficiencia de timidina quinasa 2 (TK2d) confirmada genéticamente con una edad de inicio de los síntomas igual o anterior a los 12 años",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-485-kygevvi-doxecitina-doxribtimina.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-03",
+      "title": "Informe de Posicionamiento Terapéutico de mepolizumab (Nucala®) para el tratamiento de mantenimiento adicional para la enfermedad pulmonar obstructiva crónica (EPOC) no controlada caracterizada por eosinófilos elevados en sangre, en combinación con un corticosteroide inhalado (ICS), un agonista beta2 adrenérgico de acción prolongada (LABA) y un antagonista muscarínico de acción prolongada (LAMA)",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-486-nucala-mepolizumab.pdf"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-10-29",
+      "title": "Vergoed medicijn tegen zeldzame vorm taaislijmziekte na proefperiode",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/11/02/herbeoordeling-kaftrio-kalydeco-bij-taaislijmziekte"
+    },
+    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-10-23",
@@ -695,6 +919,27 @@
       "url": "https://www.has-sante.fr/jcms/p_4585749/fr/clobetasol-substipharm-propionate-de-clobetasol"
     },
     {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-10-21",
+      "title": "Nieuwe cijfers verpleeghuizen tonen verandering in ouderenzorg",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/10/22/nieuwe-cijfers-verpleeghuizen-tonen-verandering-in-ouderenzorg"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-10-15",
+      "title": "Informe de Posicionamiento Terapéutico de mirdametinib (Ezmekly®) para el tratamiento de neurofibromas plexiformes (NP) sintomáticos e inoperables en pacientes pediátricos a partir de los 2 años de edad y adultos con neurofibromatosis tipo 1 (NF1)",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-479-ezmekly-mirdametinib.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-10-15",
+      "title": "Informe de Posicionamiento Terapéutico de dabrafenib (Tafinlar®) en combinación con trametinib (Mekinist®) para el tratamiento de pacientes adultos con cáncer diferenciado de tiroides localmente avanzado o metastásico con mutación BRAF V600E, refractario o no elegible a yodo radiactivo (RAI, por sus siglas en inglés), que ha progresado durante o después de una terapia sistémica previa",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-481-tafinlar-dabrafenib-mekinist-trametinib.pdf"
+    },
+    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-10-13",
@@ -716,6 +961,20 @@
       "url": "https://www.has-sante.fr/jcms/p_4528060/fr/pyrukynd-mitapivat"
     },
     {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-09-29",
+      "title": "Kunstalvleesklier bij diabetes type 1 nog niet in basispakket",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/09/29/standpunt-bihormonale-kunstalvleesklier"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-09-24",
+      "title": "Meer duidelijkheid en eerlijkheid bij eten en drinken ouderenzorg",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/09/24/advies-eten-en-drinken"
+    },
+    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-09-15",
@@ -730,6 +989,20 @@
       "url": "https://has-sante.fr/jcms/p_4442712/fr/exdensur-depemokimab"
     },
     {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-09-15",
+      "title": "Zorginstituut: mebeverine bij prikkelbaredarmsyndroom uit het basispakket",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/09/15/mebeverine-bij-prikkelbaredarmsyndroom-uit-het-basispakket"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-09-04",
+      "title": "Zorginstituut: kinderbrilarmoede aanpakken, maar niet via basispakket",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/09/04/kinderbrilarmoede-aanpakken-maar-niet-via-basispakket"
+    },
+    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-09-02",
@@ -742,6 +1015,209 @@
       "date": "2026-09-02",
       "title": "INDACATEROL/GLYCOPYRRONIUM (indacatérol/glycopyrronium)",
       "url": "https://has-sante.fr/jcms/p_4382509/fr/indacaterol/glycopyrronium-indacaterol/glycopyrronium"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-31",
+      "title": "Informe de Posicionamiento Terapéutico de nivolumab (Opdivo®) en combinación con brentuximab vedotina para el tratamiento de niños a partir de 5 años de edad, adolescentes y adultos de hasta 30 años de edad con linfoma de Hodgkin clásico en recaída o refractario después de una línea de tratamiento previa",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-473-opdivo-nivolumab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-31",
+      "title": "Informe de Posicionamiento Terapéutico de depemokimab (Exdensur®) como tratamiento adicional a los corticoesteroides intranasales para el tratamiento en adultos con rinosinusitis crónica con poliposis nasal grave para quienes la terapia con corticoesteroides sistémicos y/o cirugía no proporciona un control adecuado de la enfermedad",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-474-exdensur-depemokimab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-31",
+      "title": "Informe de Posicionamiento Terapéutico de odronextamab (Ordspono®) como monoterapia para el tratamiento de pacientes adultos con linfoma B difuso de células grandes en recaída o refractario (LBDCG R/R) después de dos o más líneas de tratamiento sistémico",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-475-ordspono-odronextamab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-31",
+      "title": "Informe de Posicionamiento Terapéutico de nipocalimab (Imaavy®), como complemento de la terapia estándar para el tratamiento de la miastenia gravis generalizada en pacientes adultos y adolescentes a partir de 12 años con anticuerpos positivos frente al receptor de la acetilcolina (AChR) o frente al receptor muscular específico tirosina quinasa (MuSK)",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-476-imaavy-nipocalimab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-31",
+      "title": "Informe de Posicionamiento Terapéutico de vorasidenib (Voranigo®) en monoterapia para el tratamiento del astrocitoma u oligodendroglioma de Grado 2 predominantemente no captante con mutación en IDH1 R132 o IDH2 R172 en pacientes adultos y adolescentes a partir de 12 años de edad y que pesan al menos 40 kg, que sólo han sido sometidos a intervención quirúrgica y que no necesitan radioterapia o quimioterapia inmediatamente",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-477-voranigo-vorasidenib.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-31",
+      "title": "Informe de Posicionamiento Terapéutico de pembrolizumab (Keytruda®) en combinación con paclitaxel, con o sin bevacizumab para el tratamiento del carcinoma epitelial de ovario, de trompa de Falopio o peritoneal primario resistente a platino en pacientes adultas cuyos tumores expresen PD L1 con una CPS ≥ 1 y que han recibido uno o dos tratamientos sistémicos previos",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-478-keytruda-pembrolizumab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-27",
+      "title": "Informe de Posicionamiento Terapéutico de lisocabtagén maraleucel (Breyanzi®) en el tratamiento de pacientes adultos con linfoma de células del manto (LCM) en recaída o refractario, después de al menos dos líneas de tratamiento sistémico que incluyan un inhibidor de la tirosina quinasa de Bruton (BTK)",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-466-breyanzi-lisocabtagen-maraleucel.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-27",
+      "title": "Informe de Posicionamiento Terapéutico de durvalumab (Imfinzi®) para el tratamiento de pacientes adultos con adenocarcinoma gástrico o de la unión gastroesofágica resecable en combinación con quimioterapia FLOT para el tratamiento neoadyuvante y adyuvante y seguido de durvalumab en monoterapia adyuvante",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-467-imfinzi-durvalumab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-27",
+      "title": "Informe de Posicionamiento Terapéutico de selumetinib (Koselugo®) para el tratamiento de pacientes adultos con neurofibromatosis de tipo 1 (NF1) que presenten neurofibromas plexiformes (NP) sintomáticos e inoperables",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-468-koselugo-selumetinib.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-27",
+      "title": "IPT de linvoseltamab (Lynozyfic®) en monoterapia para el tratamiento de pacientes adultos con mieloma múltiple en recaída y refractario que han recibido al menos 3 tratamientos previos, incluidos un inhibidor del proteasoma, un agente inmunomodulador y un anticuerpo monoclonal anti-CD38, y han presentado progresión de la enfermedad al último tratamiento",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-469-lynozyfic-linvoseltamab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-27",
+      "title": "Informe de Posicionamiento Terapéutico de odronextamab (Ordspono®) como monoterapia en el tratamiento de pacientes adultos con linfoma folicular en recaída o refractario (LF R/R) después de dos o más líneas de tratamiento sistémico",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-470-ordspono-odronextamab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-27",
+      "title": "Informe de Posicionamiento Terapéutico de resmetirom (Rezdiffra®), en combinación con la dieta y el ejercicio, para el tratamiento de adultos con esteatohepatitis asociada a disfunción metabólica (MASH, por sus siglas en inglés) no cirrótica con fibrosis hepática de moderada a avanzada",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-471-rezdiffra-resmetirom.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-27",
+      "title": "Informe de Posicionamiento Terapéutico de Tezepelumab (Tezspire®) como tratamiento adicional a los corticoesteroides intranasales para el tratamiento de pacientes adultos con rinosinusitis crónica con poliposis nasal grave en los que el tratamiento con corticoesteroides sistémicos y/o cirugía no proporciona un control adecuado de la enfermedad",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-472-tezspire-tezepelumab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-23",
+      "title": "Informe de Posicionamiento Terapéutico de inebilizumab (Uplizna®) para el tratamiento de pacientes adultos con enfermedad relacionada con la inmunoglobulina G4 (ER-IgG4) activa",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-460-uplizna-inebilizumab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-23",
+      "title": "Informe de Posicionamiento Terapéutico de diflunisal (Attrogy®) para el tratamiento de la amiloidosis hereditaria por transtiretina (ATTRh) en pacientes adultos con polineuropatía en estadio 1 o 2",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-461-attrogy-diflunisal.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-23",
+      "title": "Informe de Posicionamiento Terapéutico de sutimlimab (Enjaymo®) para el tratamiento de la anemia hemolítica por crioaglutininas en pacientes adultos",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-462-sutimlimab-enjaymo.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-23",
+      "title": "Informe de Posicionamiento Terapéutico de tafasitamab (Minjuvi®) en combinación con lenalidomida y rituximab para el tratamiento de pacientes adultos con linfoma folicular (LF) (grado 1-3a) refractario o en recaída al tratamiento tras, al menos, una línea de tratamiento sistémico",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-463-tafasitamab-minjuvi.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-23",
+      "title": "Informe de Posicionamiento Terapéutico de olezarsén (Tryngolza®) indicado como complemento a la dieta en pacientes adultos para el tratamiento del síndrome de quilomicronemia familiar (SQF) confirmado genéticamente",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-464-olezarsen-tryngolza.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-23",
+      "title": "Informe de Posicionamiento Terapéutico de lisocabtagén maraleucel (Breyanzi®) en el tratamiento de pacientes adultos con linfoma B difuso de células grandes, linfoma B de células grandes primario mediastínico o linfoma folicular grado 3b recaído o refractario tras dos o más líneas de tratamiento sistémico",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-465-breyanzi-lisocabtagen-maraleucel.pdf"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-07-16",
+      "title": "Patiënten krijgen meer inzicht in kwaliteit van prostaatoperaties",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/07/16/patienten-krijgen-meer-inzicht-in-kwaliteit-van-prostaatoperaties"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-07-06",
+      "title": "Zorgkosten in 2026: meer geld naar huisartsenzorg en ziekenvervoer",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/07/07/zorgkosten-in-2026-meer-geld-naar-huisartsenzorg-en-ziekenvervoer"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-06-22",
+      "title": "Zorginstituut: ouderen bespreken zorgwensen nog te weinig",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/06/22/zorginstituut-ouderen-bespreken-zorgwensen-nog-te-weinig"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-06-09",
+      "title": "Susan Janssen per 1 juni gestart als directeur Onderzoek, Ontwikkeling & Geneesmiddelen",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/06/09/susan-janssen-per-1-juni-gestart-als-directeur-oog"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-06-04",
+      "title": "Maagverkleining in basispakket voor kleine groep tieners met obesitas",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/06/04/maagverkleining-in-basispakket-voor-kleine-groep-tieners-met-obesitas"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-04-20",
+      "title": "Revalidatieprogramma IMSR bij chronische pijn: alleen vergoeding als niets anders werkt",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/04/20/revalidatieprogramma-imsr-bij-chronische-pijn-alleen-vergoeding-als-niets-anders-werkt"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-04-02",
+      "title": "Nog weinig informatie over kwaliteit van zorg is openbaar",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/04/02/nog-weinig-informatie-over-kwaliteit-van-zorg-is-openbaar"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-03-30",
+      "title": "Hartrevalidatie niet meer vergoed bij pijn op de borst bij inspanning en boezemfibrilleren",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/03/31/hartrevalidatie-niet-meer-vergoed-bij-pijn-op-de-borst-bij-inspanning-en-boezemfibrilleren"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-03-26",
+      "title": "Aantal uren kraamzorg per gezin daalt, kwetsbare gezinnen ontvangen structureel minder uren",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/03/26/aantal-uren-kraamzorg-per-gezin-daalt-kwetsbare-gezinnen-ontvangen-structureel-minder-uren"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-03-19",
+      "title": "Zorginstituut: vergoed allergiemedicijnen alleen bij langdurig gebruik",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/03/19/oproep-zorginstituut-allergiemedicijnen-alleen-verzekerd-bij-langdurig-gebruik"
     }
   ]
 }
