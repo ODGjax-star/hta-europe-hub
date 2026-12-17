@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-16",
+      "title": "Chiusura Registro di monitoraggio TAFINLAR-MEKINIST (mel. avanzato)",
+      "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-tafinlar-mekinist-mel-avanzato"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-16",
+      "title": "Chiusura Registri di monitoraggio OPDIVO e YERVOY (mel. avanzato)",
+      "url": "https://www.aifa.gov.it/-/chiusura-registri-di-monitoraggio-opdivo-e-yervoy-mel-avanzato"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-16",
+      "title": "Chiusura Registri di monitoraggio KEYTRUDA",
+      "url": "https://www.aifa.gov.it/-/chiusura-registri-di-monitoraggio-keytruda"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-16",
+      "title": "Chiusura Registro di monitoraggio IMFINZI (NSCLC)",
+      "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-imfinzi-nsclc-"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-16",
+      "title": "Chiusura Managed Entry Agreements (MEA) Registro GIOTRIF",
+      "url": "https://www.aifa.gov.it/-/chiusura-managed-entry-agreements-mea-registro-giotrif"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-16",
+      "title": "Chiusura Registro di monitoraggio GIOTRIF",
+      "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-giotrif"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-16",
+      "title": "Chiusura Registro di monitoraggio ADCETRIS",
+      "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-adcetris"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-16",
+      "title": "Informazioni sulla carenza del farmaco Xenpozyme",
+      "url": "https://www.aifa.gov.it/-/informazioni-sulla-carenza-del-farmaco-xenpozyme"
+    },
+    {
+      "country": "NL",
+      "source": "Zorginstituut Nederland – news",
+      "date": "2026-12-16",
+      "title": "Zorginstituut wil meer landelijke regie op kwaliteit van zorg",
+      "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/16/zorginstituut-wil-meer-landelijke-regie-op-kwaliteit-van-zorg"
+    },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
@@ -70,6 +133,13 @@
       "date": "2026-12-15",
       "title": "Aggiornamento Registro di monitoraggio BRUKINSA (LLC)",
       "url": "https://www.aifa.gov.it/-/aggiornamento-registro-di-monitoraggio-brukinsa-llc-"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-15",
+      "title": "Nota Informativa Importante di Sicurezza (NIIS) su Mounjaro (tirzepatide)",
+      "url": "https://www.aifa.gov.it/-/nota-informativa-importante-sicurezza-niis-mounjaro-tirzepatide"
     },
     {
       "country": "FR",
@@ -625,20 +695,6 @@
       "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/11/19/renale-denervatie-geen-vergoede-zorg"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-18",
-      "title": "Richiamo alle indicazioni sulle modalità di pagamento della tariffa per la relazione annuale di sicurezza (Annual Safety Report, ASR)",
-      "url": "https://www.aifa.gov.it/-/richiamo-indicazioni-modalita-pagamento-tariffa-relazione-annuale-sicurezza-asr"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-18",
-      "title": "Farmaco per il tumore del pancreas, AIFA già al lavoro",
-      "url": "https://www.aifa.gov.it/-/farmaco-per-il-tumore-del-pancreas-aifa-gia-al-lavoro"
-    },
-    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-11-17",
@@ -646,32 +702,11 @@
       "url": "https://www.has-sante.fr/jcms/p_4611635/fr/velarudis-mycobacterium-bovis-bcg-bacille-de-calmette-guerin-souche-danoise-1331-vivant-attenue"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-17",
-      "title": "Sunset Clause - Warning di prossima decadenza del 17 novembre 2026",
-      "url": "https://www.aifa.gov.it/-/sunset-clause-warning-di-prossima-decadenza-del-17-novembre-2026"
-    },
-    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-11-17",
       "title": "VELARUDIS (Mycobacterium Bovis BCG (bacille de Calmette-Guérin), souche danoise 1331, vivant atténué)",
       "url": "https://has-sante.fr/jcms/p_4611635/fr/velarudis-mycobacterium-bovis-bcg-bacille-de-calmette-guerin-souche-danoise-1331-vivant-attenue"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-16",
-      "title": "AIFA aggiorna le Liste di Trasparenza",
-      "url": "https://www.aifa.gov.it/-/aifa-aggiorna-liste-trasparenza-1"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-16",
-      "title": "Cessata commercializzazione di Emend (aprepitant)",
-      "url": "https://www.aifa.gov.it/-/cessata-commercializzazione-di-emend-aprepitant-"
     },
     {
       "country": "FR",
@@ -700,20 +735,6 @@
       "date": "2026-11-12",
       "title": "REDEMPLO (plozasiran)",
       "url": "https://has-sante.fr/jcms/p_4606369/fr/redemplo-plozasiran"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-10",
-      "title": "Chiarimenti sull’utilizzo delle fonti bibliografiche dei materiali promozionali dei medicinali",
-      "url": "https://www.aifa.gov.it/-/chiarimenti-utilizzo-fonti-bibliografiche-materiali-promozionali-medicinali"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-10",
-      "title": "Proroga autorizzazione transitoria all’uso di apteni per patch test in assenza di alternative cliniche in commercio",
-      "url": "https://www.aifa.gov.it/-/proroga-autorizzazione-transitoria-uso-apteni-patch-test-assenza-alternative-cliniche-in-commercio"
     },
     {
       "country": "ES",
@@ -777,20 +798,6 @@
       "date": "2026-11-10",
       "title": "Informe de Posicionamiento Terapéutico de vadadustat (Vafseo®) para el tratamiento de la anemia sintomática asociada a enfermedad renal crónica (ERC) en adultos en diálisis de mantenimiento crónica",
       "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-494-Vafseo-vadadustat.pdf"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-06",
-      "title": "Spesa farmaceutica gennaio-aprile 2026: monitoraggio AIFA",
-      "url": "https://www.aifa.gov.it/-/spesa-farmaceutica-gennaio-aprile-2026-monitoraggio-aifa"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-06",
-      "title": "Ordine del giorno riunione Commissione Scientifica e Economica del Farmaco (CSE)",
-      "url": "https://www.aifa.gov.it/-/ordine-giorno-riunione-commissione-scientifica-economica-farmaco-cse-1"
     },
     {
       "country": "FR",
