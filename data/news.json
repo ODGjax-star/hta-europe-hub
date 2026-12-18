@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-17",
+      "title": "Lurbinectedin (Kleinzelliges Lungenkarzinom, extensives Stadium, Erhaltungstherapie, Kombination mit Atezolizumab)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1369/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-17",
+      "title": "Leniolisib (Aktiviertes Phosphoinositid-3-Kinase-Delta-Syndrom, ≥ 12 Jahre, ≥ 45 kg)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1368/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-17",
+      "title": "Tarlatamab (fortgeschrittenes kleinzelliges Lungenkarzinom, vorbehandelt)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1367/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-17",
+      "title": "Venetoclax (Neues Anwendungsgebiet: Chronische lymphatische Leukämie, Erstlinie, Kombination mit Ibrutinib)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1370/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-17",
+      "title": "Burosumab (Neues Anwendungsgebiet: X-chromosomale Hypophosphatämie; ≥ 1 Monat bis < 1 Jahr)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1375/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-17",
+      "title": "Deutivacaftor/Tezacaftor/Vanzacaftor (Neubewertung Orphan > 30 Mio: Zystische Fibrose, mindestens eine Nicht-Klasse-I-Mutation, ≥ 6 Jahre)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1373/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-17",
+      "title": "Atogepant (Neues Anwendungsgebiet: Migräne Akutbehandlung)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1372/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-17",
+      "title": "Ganaxolon (CDKL5-Mangelerkrankung, Zusatztherapie, 2 bis < 18 Jahre)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1374/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-17",
+      "title": "Venetoclax (Neues Anwendungsgebiet: Chronische lymphatische Leukämie, Erstlinie, Kombination mit Acalabrutinib mit oder ohne Obinutuzumab)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1376/"
+    },
+    {
+      "country": "DE",
+      "source": "G-BA – benefit assessments (latest changes)",
+      "date": "2026-12-17",
+      "title": "Atidarsagen autotemcel OTL-200 (Neubewertung nach Fristablauf: Metachromatische Leukodystrophie mit biallelischer Mutation im ARSA-Gen)",
+      "url": "/bewertungsverfahren/nutzenbewertung/1371/"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-17",
+      "title": "EMA annuncia il go-live dell’ePI",
+      "url": "https://www.aifa.gov.it/-/ema-annuncia-il-go-live-dell-epi"
+    },
     {
       "country": "IT",
       "source": "AIFA – news",
@@ -639,34 +716,6 @@
       "url": "/bewertungsverfahren/nutzenbewertung/1358/"
     },
     {
-      "country": "DE",
-      "source": "G-BA – benefit assessments (latest changes)",
-      "date": "2026-11-19",
-      "title": "Blinatumomab (Neubewertung Orphan > 30 Mio: Akute lymphatische B-Zell-Leukämie, Ph-, CD19+, neu diagnostiziert, Erwachsene)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1354/"
-    },
-    {
-      "country": "DE",
-      "source": "G-BA – benefit assessments (latest changes)",
-      "date": "2026-11-19",
-      "title": "Remibrutinib (chronische spontane Urtikaria)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1359/"
-    },
-    {
-      "country": "DE",
-      "source": "G-BA – benefit assessments (latest changes)",
-      "date": "2026-11-19",
-      "title": "Clesrovimab (Sekundärprophylaxe von RSV-Erkrankungen, Kinder während ihrer 1. RSV-Saison)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1352/"
-    },
-    {
-      "country": "DE",
-      "source": "G-BA – benefit assessments (latest changes)",
-      "date": "2026-11-19",
-      "title": "Marstacimab (Neues Anwendungsgebiet: Hämophilie B, ≥ 12 Jahre, mit Faktor IX-Inhibitoren)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1357/"
-    },
-    {
       "country": "IT",
       "source": "AIFA – news",
       "date": "2026-11-19",
@@ -679,13 +728,6 @@
       "date": "2026-11-19",
       "title": "Attivazione web Registro di monitoraggio ZIIHERA",
       "url": "https://www.aifa.gov.it/-/attivazione-web-registro-di-monitoraggio-ziihera"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-19",
-      "title": "Spesa farmaceutica gennaio-giugno 2026: monitoraggio AIFA",
-      "url": "https://www.aifa.gov.it/-/spesa-farmaceutica-gennaio-giugno-2026-monitoraggio-aifa"
     },
     {
       "country": "NL",
