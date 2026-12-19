@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-18",
+      "title": "HALOPERIDOL HIKMA LP (décanoate d’halopéridol)",
+      "url": "https://www.has-sante.fr/jcms/p_4641050/fr/haloperidol-hikma-lp-decanoate-d-haloperidol"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-18",
+      "title": "Pubblicato il Joint Clinical Assessment europeo di daraxonrasib per il trattamento del carcinoma pancreatico metastatico",
+      "url": "https://www.aifa.gov.it/-/pubblicato-il-joint-clinical-assessment-europeo-di-daraxonrasib-per-il-trattamento-del-carcinoma-pancreatico-metastatico"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-18",
+      "title": "Chiusura Registro di monitoraggio VENCLYXTO",
+      "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-venclyxto"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-18",
+      "title": "Chiusura Registri di monitoraggio OPDIVO (HNSCC-CHL)",
+      "url": "https://www.aifa.gov.it/-/chiusura-registri-di-monitoraggio-opdivo-hnscc-chl-"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-18",
+      "title": "Chiusura Registro di monitoraggio OPDIVO-YERVOY (RCC)",
+      "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-opdivo-yervoy-rcc"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-18",
+      "title": "Chiusura Registro di monitoraggio LUTATHERA",
+      "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-lutathera"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-18",
+      "title": "Chiusura Registro di monitoraggio OPDIVO-YERVOY (mesotelioma)",
+      "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-opdivo-yervoy-mesotelioma"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-18",
+      "title": "Chiusura Registro di monitoraggio IMBRUVICA (LLC-WM)",
+      "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-imbruvica-llc-wm"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-18",
+      "title": "Chiusura Registro di monitoraggio BAVENCIO",
+      "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-bavencio"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-12-18",
+      "title": "IECC de tarlatamab (Imdylltra®) para el tratamiento de pacientes adultos con cáncer de pulmón microcítico en estadio extendido (CPM‑EE) que requieren tratamiento sistémico tras la progresión de la enfermedad durante o después del tratamiento de primera línea con quimioterapia basada en platino",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IECC-002-tarlatamab-imdylltra.pdf"
+    },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
@@ -618,53 +688,11 @@
       "url": "https://www.aifa.gov.it/-/tabelle-farmaci-di-classe-a-e-h-al-31-07-2026"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-23",
-      "title": "Comunicazione AIFA su Barbesaclone 25 mg",
-      "url": "https://www.aifa.gov.it/-/comunicazione-aifa-su-barbesaclone-25-mg-7"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-23",
-      "title": "Esiti runione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
-      "url": "https://www.aifa.gov.it/-/esiti-runione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-4"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-23",
-      "title": "Ordine del giorno riunione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
-      "url": "https://www.aifa.gov.it/-/ordine-del-giorno-riunione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-12"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-23",
-      "title": "Aggiornamento Registri CASGEVY_ SCD e TDT",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-registri-casgevy_-scd-e-tdt"
-    },
-    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-11-20",
       "title": "DATROWAY (datopotamab déruxtécan)",
       "url": "https://www.has-sante.fr/jcms/p_4614476/fr/datroway-datopotamab-deruxtecan"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-20",
-      "title": "Esiti runione Commissione Scientifica e Economica del Farmaco (CSE)",
-      "url": "https://www.aifa.gov.it/-/esiti-runione-commissione-scientifica-e-economica-del-farmaco-cse-23"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-20",
-      "title": "Ordine del giorno riunione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
-      "url": "https://www.aifa.gov.it/-/ordine-del-giorno-riunione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-11"
     },
     {
       "country": "FR",
@@ -714,20 +742,6 @@
       "date": "2026-11-19",
       "title": "Inotuzumab ozogamicin (Neues Anwendungsgebiet: akute lymphatische Vorläufer B-Zell-Leukämie, rezidiviert/refraktär, nach allogener Stammzelltransplantation oder nach Rezidiv mit sehr hohem Risiko oder nach ≥ 2 Vortherapien, CD22+, pädiatrische Patienten ≥ 1 Jahr)",
       "url": "/bewertungsverfahren/nutzenbewertung/1358/"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-19",
-      "title": "Aggiornamento scheda Multifarmaco di monitoraggio semplificato intravitreali anti VEGF YESAFILI",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-monitoraggio-semplificato-intravitreali-anti-vegf-yesafili"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-19",
-      "title": "Attivazione web Registro di monitoraggio ZIIHERA",
-      "url": "https://www.aifa.gov.it/-/attivazione-web-registro-di-monitoraggio-ziihera"
     },
     {
       "country": "NL",
@@ -842,6 +856,13 @@
       "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-494-Vafseo-vadadustat.pdf"
     },
     {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-10",
+      "title": "IECC de lurbinectedina (Zepzelca®), en combinación con atezolizumab, para el tratamiento de mantenimiento de pacientes adultos con cáncer de pulmón microcítico en estadio extendido (CPM-EE) cuya enfermedad no ha progresado después del tratamiento de inducción de primera línea con atezolizumab, carboplatino y etopósido",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IECC-001-Zepzelca-lurbinectedina.pdf"
+    },
+    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-11-05",
@@ -924,6 +945,13 @@
       "date": "2026-11-03",
       "title": "Informe de Posicionamiento Terapéutico de mepolizumab (Nucala®) para el tratamiento de mantenimiento adicional para la enfermedad pulmonar obstructiva crónica (EPOC) no controlada caracterizada por eosinófilos elevados en sangre, en combinación con un corticosteroide inhalado (ICS), un agonista beta2 adrenérgico de acción prolongada (LABA) y un antagonista muscarínico de acción prolongada (LAMA)",
       "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-486-nucala-mepolizumab.pdf"
+    },
+    {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-11-03",
+      "title": "Informe de Posicionamiento Terapéutico de teplizumab (Teizeild®) para retrasar el inicio del estadio 3 de la diabetes tipo 1 (DM1), en pacientes adultos y pediátricos a partir de 8 años de edad, con DM1 en estadio 2",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-480-teizeild-teplizumab.pdf"
     },
     {
       "country": "NL",
@@ -1059,13 +1087,6 @@
       "url": "https://www.has-sante.fr/jcms/p_4382509/fr/indacaterol/glycopyrronium-indacaterol/glycopyrronium"
     },
     {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-09-02",
-      "title": "INDACATEROL/GLYCOPYRRONIUM (indacatérol/glycopyrronium)",
-      "url": "https://has-sante.fr/jcms/p_4382509/fr/indacaterol/glycopyrronium-indacaterol/glycopyrronium"
-    },
-    {
       "country": "ES",
       "source": "AEMPS – therapeutic positioning reports",
       "date": "2026-07-31",
@@ -1176,27 +1197,6 @@
       "date": "2026-07-23",
       "title": "Informe de Posicionamiento Terapéutico de sutimlimab (Enjaymo®) para el tratamiento de la anemia hemolítica por crioaglutininas en pacientes adultos",
       "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-462-sutimlimab-enjaymo.pdf"
-    },
-    {
-      "country": "ES",
-      "source": "AEMPS – therapeutic positioning reports",
-      "date": "2026-07-23",
-      "title": "Informe de Posicionamiento Terapéutico de tafasitamab (Minjuvi®) en combinación con lenalidomida y rituximab para el tratamiento de pacientes adultos con linfoma folicular (LF) (grado 1-3a) refractario o en recaída al tratamiento tras, al menos, una línea de tratamiento sistémico",
-      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-463-tafasitamab-minjuvi.pdf"
-    },
-    {
-      "country": "ES",
-      "source": "AEMPS – therapeutic positioning reports",
-      "date": "2026-07-23",
-      "title": "Informe de Posicionamiento Terapéutico de olezarsén (Tryngolza®) indicado como complemento a la dieta en pacientes adultos para el tratamiento del síndrome de quilomicronemia familiar (SQF) confirmado genéticamente",
-      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-464-olezarsen-tryngolza.pdf"
-    },
-    {
-      "country": "ES",
-      "source": "AEMPS – therapeutic positioning reports",
-      "date": "2026-07-23",
-      "title": "Informe de Posicionamiento Terapéutico de lisocabtagén maraleucel (Breyanzi®) en el tratamiento de pacientes adultos con linfoma B difuso de células grandes, linfoma B de células grandes primario mediastínico o linfoma folicular grado 3b recaído o refractario tras dos o más líneas de tratamiento sistémico",
-      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-465-breyanzi-lisocabtagen-maraleucel.pdf"
     },
     {
       "country": "NL",
