@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-22",
+      "title": "Online il Rapporto vaccini 2024",
+      "url": "https://www.aifa.gov.it/-/online-il-rapporto-vaccini-2024"
+    },
     {
       "country": "NL",
       "source": "Zorginstituut Nederland – news",
       "date": "2026-12-21",
       "title": "Advies Zorginstituut verbetert proces toelating geneesmiddelen tot basispakket",
       "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/21/advies-zorginstituut-verbetert-proces-toelating-geneesmiddelen-tot-basispakket"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-21",
+      "title": "Monitoraggio della spesa farmaceutica (gennaio - luglio 2026)",
+      "url": "https://www.aifa.gov.it/-/monitoraggio-spesa-farmaceutica-gennaio-luglio-2026"
     },
     {
       "country": "FR",
@@ -154,6 +168,13 @@
       "date": "2026-12-17",
       "title": "EMA annuncia il go-live dell’ePI",
       "url": "https://www.aifa.gov.it/-/ema-annuncia-il-go-live-dell-epi"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-17",
+      "title": "Accesso precoce al daraxonrasib (legge 648/1996): chiarimenti relativi al test sullo stato mutazionale RAS",
+      "url": "https://www.aifa.gov.it/-/accesso-precoce-daraxonrasib-chiarimenti-test-stato-mutazionale"
     },
     {
       "country": "IT",
@@ -672,27 +693,6 @@
       "date": "2026-11-27",
       "title": "PAXNEURY (guanfacine)",
       "url": "https://has-sante.fr/jcms/p_4621193/fr/paxneury-guanfacine"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-26",
-      "title": "Esiti runione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
-      "url": "https://www.aifa.gov.it/-/esiti-runione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-5"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-25",
-      "title": "Ordine del giorno riunione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
-      "url": "https://www.aifa.gov.it/-/ordine-del-giorno-riunione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-13"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-24",
-      "title": "Tabelle farmaci di classe A e H al 31/07/2026",
-      "url": "https://www.aifa.gov.it/-/tabelle-farmaci-di-classe-a-e-h-al-31-07-2026"
     },
     {
       "country": "FR",
