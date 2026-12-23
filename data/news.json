@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-23",
+      "title": "Aggiornamento dell’elenco dei farmaci innovativi al 30 novembre 2026",
+      "url": "https://www.aifa.gov.it/-/aggiornamento-elenco-farmaci-innovativi-al-30-novembre-2026"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-23",
+      "title": "Determina procedimento di retrocessione - primo semestre 2026",
+      "url": "https://www.aifa.gov.it/-/determina-procedimento-di-retrocessione-primo-semestre-2026"
+    },
     {
       "country": "IT",
       "source": "AIFA – news",
@@ -639,13 +653,6 @@
       "url": "https://www.aifa.gov.it/-/ordine-del-giorno-riunione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-14"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-12-01",
-      "title": "Avvio del procedimento di retrocessione - 1° semestre 2026",
-      "url": "https://www.aifa.gov.it/-/avvio-procedimento-retrocessione-1-semestre-2026"
-    },
-    {
       "country": "ES",
       "source": "AEMPS – therapeutic positioning reports",
       "date": "2026-11-30",
@@ -679,13 +686,6 @@
       "date": "2026-11-27",
       "title": "PAXNEURY (guanfacine)",
       "url": "https://www.has-sante.fr/jcms/p_4621193/fr/paxneury-guanfacine"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-11-27",
-      "title": "Esiti runione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
-      "url": "https://www.aifa.gov.it/-/esiti-runione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-6"
     },
     {
       "country": "FR",
