@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-24",
+      "title": "Esiti runione Commissione Scientifica e Economica del Farmaco (CSE)",
+      "url": "https://www.aifa.gov.it/-/esiti-runione-commissione-scientifica-e-economica-del-farmaco-cse-24"
+    },
     {
       "country": "IT",
       "source": "AIFA – news",
@@ -14,6 +21,27 @@
       "date": "2026-12-23",
       "title": "Determina procedimento di retrocessione - primo semestre 2026",
       "url": "https://www.aifa.gov.it/-/determina-procedimento-di-retrocessione-primo-semestre-2026"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-23",
+      "title": "VALPROATE DE SODIUM ELOA PHARMA (valproate de sodium)",
+      "url": "https://www.has-sante.fr/jcms/p_4645183/fr/valproate-de-sodium-eloa-pharma-valproate-de-sodium"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-23",
+      "title": "mNEXSPIKE (vaccin à ARNm contre la COVID-19 (ARNm-1283))",
+      "url": "https://www.has-sante.fr/jcms/p_4645168/fr/mnexspike-vaccin-a-arnm-contre-la-covid-19-arnm-1283"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-23",
+      "title": "RYTELO (imételstat)",
+      "url": "https://www.has-sante.fr/jcms/p_4645072/fr/rytelo-imetelstat"
     },
     {
       "country": "IT",
@@ -646,13 +674,6 @@
       "url": "https://www.aifa.gov.it/-/farmaci-biosimilari-italia-report-aifa-aggiornati-marzo-2026"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-12-01",
-      "title": "Ordine del giorno riunione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
-      "url": "https://www.aifa.gov.it/-/ordine-del-giorno-riunione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-14"
-    },
-    {
       "country": "ES",
       "source": "AEMPS – therapeutic positioning reports",
       "date": "2026-11-30",
@@ -1059,20 +1080,6 @@
       "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/09/24/advies-eten-en-drinken"
     },
     {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-09-15",
-      "title": "EXDENSUR (dépémokimab)",
-      "url": "https://www.has-sante.fr/jcms/p_4442712/fr/exdensur-depemokimab"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-09-15",
-      "title": "EXDENSUR (dépémokimab)",
-      "url": "https://has-sante.fr/jcms/p_4442712/fr/exdensur-depemokimab"
-    },
-    {
       "country": "NL",
       "source": "Zorginstituut Nederland – news",
       "date": "2026-09-15",
@@ -1085,13 +1092,6 @@
       "date": "2026-09-04",
       "title": "Zorginstituut: kinderbrilarmoede aanpakken, maar niet via basispakket",
       "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/09/04/kinderbrilarmoede-aanpakken-maar-niet-via-basispakket"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-09-02",
-      "title": "INDACATEROL/GLYCOPYRRONIUM (indacatérol/glycopyrronium)",
-      "url": "https://www.has-sante.fr/jcms/p_4382509/fr/indacaterol/glycopyrronium-indacaterol/glycopyrronium"
     },
     {
       "country": "ES",
