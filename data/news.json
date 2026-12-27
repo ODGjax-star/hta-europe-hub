@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
     {
       "country": "IT",
@@ -42,6 +42,27 @@
       "date": "2026-12-23",
       "title": "RYTELO (imételstat)",
       "url": "https://www.has-sante.fr/jcms/p_4645072/fr/rytelo-imetelstat"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-23",
+      "title": "VALPROATE DE SODIUM ELOA PHARMA (valproate de sodium)",
+      "url": "https://has-sante.fr/jcms/p_4645183/fr/valproate-de-sodium-eloa-pharma-valproate-de-sodium"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-23",
+      "title": "mNEXSPIKE (vaccin à ARNm contre la COVID-19 (ARNm-1283))",
+      "url": "https://has-sante.fr/jcms/p_4645168/fr/mnexspike-vaccin-a-arnm-contre-la-covid-19-arnm-1283"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-23",
+      "title": "RYTELO (imételstat)",
+      "url": "https://has-sante.fr/jcms/p_4645072/fr/rytelo-imetelstat"
     },
     {
       "country": "IT",
@@ -133,6 +154,13 @@
       "date": "2026-12-18",
       "title": "IECC de tarlatamab (Imdylltra®) para el tratamiento de pacientes adultos con cáncer de pulmón microcítico en estadio extendido (CPM‑EE) que requieren tratamiento sistémico tras la progresión de la enfermedad durante o después del tratamiento de primera línea con quimioterapia basada en platino",
       "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IECC-002-tarlatamab-imdylltra.pdf"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-18",
+      "title": "HALOPERIDOL HIKMA LP (décanoate d’halopéridol)",
+      "url": "https://has-sante.fr/jcms/p_4641050/fr/haloperidol-hikma-lp-decanoate-d-haloperidol"
     },
     {
       "country": "DE",
@@ -396,6 +424,13 @@
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
+      "date": "2026-12-11",
+      "title": "MEDIMEX (examétazime)",
+      "url": "https://has-sante.fr/jcms/p_4633383/fr/medimex-exametazime"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
       "date": "2026-12-10",
       "title": "ATTROGY (diflunisal)",
       "url": "https://www.has-sante.fr/jcms/p_4632405/fr/attrogy-diflunisal"
@@ -588,6 +623,13 @@
       "date": "2026-12-03",
       "title": "Horizonscan: meer obesitasmedicijnen en nieuwe groep kankervaccins op komst",
       "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/03/horizonscan-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-03",
+      "title": "Stratégies de vaccination contre la COVID-19 et la grippe saisonnière",
+      "url": "https://has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere"
     },
     {
       "country": "ES",
@@ -1003,27 +1045,6 @@
       "url": "https://has-sante.fr/jcms/p_4586524/fr/isoprotrace-gallium-68ga-gozetotide"
     },
     {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-10-22",
-      "title": "CANRENOATE DE POTASSIUM ESTEVE (canrénoate de potassium)",
-      "url": "https://www.has-sante.fr/jcms/p_4586394/fr/canrenoate-de-potassium-esteve-canrenoate-de-potassium"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-10-22",
-      "title": "CANRENOATE DE POTASSIUM ESTEVE (canrénoate de potassium)",
-      "url": "https://has-sante.fr/jcms/p_4586394/fr/canrenoate-de-potassium-esteve-canrenoate-de-potassium"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-10-21",
-      "title": "CLOBETASOL SUBSTIPHARM (propionate de clobétasol)",
-      "url": "https://www.has-sante.fr/jcms/p_4585749/fr/clobetasol-substipharm-propionate-de-clobetasol"
-    },
-    {
       "country": "NL",
       "source": "Zorginstituut Nederland – news",
       "date": "2026-10-21",
@@ -1043,27 +1064,6 @@
       "date": "2026-10-15",
       "title": "Informe de Posicionamiento Terapéutico de dabrafenib (Tafinlar®) en combinación con trametinib (Mekinist®) para el tratamiento de pacientes adultos con cáncer diferenciado de tiroides localmente avanzado o metastásico con mutación BRAF V600E, refractario o no elegible a yodo radiactivo (RAI, por sus siglas en inglés), que ha progresado durante o después de una terapia sistémica previa",
       "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-481-tafinlar-dabrafenib-mekinist-trametinib.pdf"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-10-13",
-      "title": "TESTOSTERONE UNDECANOATE SUN (undécanoate de testostérone)",
-      "url": "https://www.has-sante.fr/jcms/p_4584177/fr/testosterone-undecanoate-sun-undecanoate-de-testosterone"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-10-13",
-      "title": "TESTAVAN (testostérone)",
-      "url": "https://www.has-sante.fr/jcms/p_4584189/fr/testavan-testosterone"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-10-02",
-      "title": "PYRUKYND (mitapivat)",
-      "url": "https://www.has-sante.fr/jcms/p_4528060/fr/pyrukynd-mitapivat"
     },
     {
       "country": "NL",
