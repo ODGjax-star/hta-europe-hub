@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
     {
       "country": "IT",
@@ -1059,6 +1059,13 @@
       "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-462-sutimlimab-enjaymo.pdf"
     },
     {
+      "country": "ES",
+      "source": "AEMPS – therapeutic positioning reports",
+      "date": "2026-07-23",
+      "title": "Informe de Posicionamiento Terapéutico de tafasitamab (Minjuvi®) en combinación con lenalidomida y rituximab para el tratamiento de pacientes adultos con linfoma folicular (LF) (grado 1-3a) refractario o en recaída al tratamiento tras, al menos, una línea de tratamiento sistémico",
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-463-tafasitamab-minjuvi.pdf"
+    },
+    {
       "country": "NL",
       "source": "Zorginstituut Nederland – news",
       "date": "2026-07-16",
@@ -1094,6 +1101,13 @@
       "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/06/04/maagverkleining-in-basispakket-voor-kleine-groep-tieners-met-obesitas"
     },
     {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-05-28",
+      "title": "KYGEVVI (doxécitine/doxribtimine)",
+      "url": "https://www.has-sante.fr/jcms/p_4023264/fr/kygevvi-doxecitine/doxribtimine"
+    },
+    {
       "country": "NL",
       "source": "Zorginstituut Nederland – news",
       "date": "2026-04-20",
@@ -1127,6 +1141,139 @@
       "date": "2026-03-19",
       "title": "Zorginstituut: vergoed allergiemedicijnen alleen bij langdurig gebruik",
       "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/03/19/oproep-zorginstituut-allergiemedicijnen-alleen-verzekerd-bij-langdurig-gebruik"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-02-20",
+      "title": "VOQUILY (mélatonine)",
+      "url": "https://www.has-sante.fr/jcms/p_3868221/fr/voquily-melatonine"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-02-11",
+      "title": "REZDIFFRA (resmétirom)",
+      "url": "https://www.has-sante.fr/jcms/p_3859992/fr/rezdiffra-resmetirom"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2025-12-18",
+      "title": "RICIMED (fragments F(ab')2 d’immunoglobuline équine anti-ricine)",
+      "url": "https://www.has-sante.fr/jcms/p_3806165/fr/ricimed-fragments-f-ab-2-d-immunoglobuline-equine-anti-ricine"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2025-10-02",
+      "title": "Élaboration d’une stratégie vaccinale contre l’encéphalite à tiques (TBE) chez les sujets à risque d’exposition au virus de l’encéphalite à tiques (TBEV)",
+      "url": "https://www.has-sante.fr/jcms/p_3689262/fr/elaboration-d-une-strategie-vaccinale-contre-l-encephalite-a-tiques-tbe-chez-les-sujets-a-risque-d-exposition-au-virus-de-l-encephalite-a-tiques-tbev"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2025-09-10",
+      "title": "DOVPRELA (prétomanide)",
+      "url": "https://www.has-sante.fr/jcms/p_3644419/fr/dovprela-pretomanide"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2025-06-27",
+      "title": "WELIREG (belzutifan)",
+      "url": "https://www.has-sante.fr/jcms/p_3633425/fr/welireg-belzutifan"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2025-02-25",
+      "title": "TEPEZZA (téprotumumab)",
+      "url": "https://www.has-sante.fr/jcms/p_3592975/fr/tepezza-teprotumumab"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2024-11-29",
+      "title": "ZIIHERA (zanidatamab)",
+      "url": "https://www.has-sante.fr/jcms/p_3563117/fr/ziihera-zanidatamab"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2024-04-15",
+      "title": "WINREVAIR (sotatercept)",
+      "url": "https://www.has-sante.fr/jcms/p_3508336/fr/winrevair-sotatercept"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2024-01-05",
+      "title": "ELFABRIO (pegunigalsidase alfa)",
+      "url": "https://www.has-sante.fr/jcms/p_3487125/fr/elfabrio-pegunigalsidase-alfa"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2023-11-09",
+      "title": "OPZELURA (ruxolitinib)",
+      "url": "https://www.has-sante.fr/jcms/p_3472190/fr/opzelura-ruxolitinib"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2023-10-11",
+      "title": "TIBSOVO (ivosidenib)",
+      "url": "https://www.has-sante.fr/jcms/p_3467581/fr/tibsovo-ivosidenib"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2023-07-18",
+      "title": "ZEPZELCA (lurbinectédine)",
+      "url": "https://www.has-sante.fr/jcms/p_3453050/fr/zepzelca-lurbinectedine"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2022-09-22",
+      "title": "ZOKINVY (lonafarnib)",
+      "url": "https://www.has-sante.fr/jcms/p_3368574/fr/zokinvy-lonafarnib"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2022-05-31",
+      "title": "TRODELVY (sacituzumab govitecan)",
+      "url": "https://www.has-sante.fr/jcms/p_3342049/fr/trodelvy-sacituzumab-govitecan"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2022-05-30",
+      "title": "UPLIZNA (inebilizumab)",
+      "url": "https://www.has-sante.fr/jcms/p_3341919/fr/uplizna-inebilizumab"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2022-02-22",
+      "title": "TAVNEOS (avacopan)",
+      "url": "https://www.has-sante.fr/jcms/p_3318768/fr/tavneos-avacopan"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2022-02-10",
+      "title": "ENSPRYNG (satralizumab)",
+      "url": "https://www.has-sante.fr/jcms/p_3316380/fr/enspryng-satralizumab"
+    },
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2021-12-13",
+      "title": "VOXZOGO (vosoritide)",
+      "url": "https://www.has-sante.fr/jcms/p_3304529/fr/voxzogo-vosoritide"
     }
   ]
 }
