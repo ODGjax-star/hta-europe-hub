@@ -107,7 +107,7 @@ a{color:var(--green)}
 .t-DE{background:#e7efea}.t-FR{background:#e3eff1}.t-IT{background:#f6e6e0}.t-ES{background:#f5ecd9}.t-NL{background:#e2e8f2}
 
 /* inner pages */
-.page{padding:28px 0 40px}
+.page{padding:28px 20px 40px}
 h1.title{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.02em;margin:0 0 4px}
 h2.step{display:flex;align-items:center;gap:12px;font-size:1.25rem;margin:34px 0 14px}
 h2.step .num{flex:none;width:34px;height:34px;border-radius:10px;background:var(--green);color:var(--orange);display:flex;align-items:center;justify-content:center;font-weight:800}
