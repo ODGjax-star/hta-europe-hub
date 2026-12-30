@@ -76,6 +76,16 @@ def clean(text):
     return " ".join((text or "").replace("​", "").replace("­", "").split())
 
 
+# The same page can appear under two hosts: keep one address per page
+SAME_HOST = {"has-sante.fr": "www.has-sante.fr", "pre-webaemps.aemps.es": "www.aemps.gob.es"}
+
+
+def full_url(link, base):
+    """Complete relative links (G-BA) and use one host per site, so nothing is saved twice."""
+    parts = urllib.parse.urlsplit(urllib.parse.urljoin(base, link))
+    return urllib.parse.urlunsplit(parts._replace(netloc=SAME_HOST.get(parts.netloc, parts.netloc)))
+
+
 def parse_json(raw):
     """Yield (title, link, date) from a JSON list of {title, link, date}, as used by AEMPS."""
     for item in json.loads(raw.decode("utf-8-sig")):
@@ -96,7 +106,12 @@ def parse(xml_bytes):
 def main():
     countries = json.loads(COUNTRIES.read_text(encoding="utf-8"))
     news = json.loads(NEWS.read_text(encoding="utf-8")) if NEWS.exists() else {"items": []}
-    items = {i["url"]: i for i in news.get("items", [])}
+    items = {}
+    for i in news.get("items", []):  # also repairs links saved before full_url existed
+        feeds = countries.get(i["country"], {}).get("news_feeds", [])
+        base = next((f["url"] for f in feeds if f["name"] == i["source"]), "")
+        i["url"] = full_url(i["url"], base)
+        items.setdefault(i["url"], i)
     today = datetime.date.today().isoformat()
     added = 0
 
@@ -111,7 +126,10 @@ def main():
                 continue
             new = 0
             for title, link, date in entries:
-                if not title or not link or link in items:
+                if not title or not link:
+                    continue
+                link = full_url(link, feed["url"])
+                if link in items:
                     continue
                 if any(w in title.lower() for w in exclude):
                     continue

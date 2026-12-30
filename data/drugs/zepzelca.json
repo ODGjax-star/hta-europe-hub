@@ -8,7 +8,7 @@
   "condition": "Small Cell Lung Carcinoma",
   "indication_tracked": "Zepzelca, in combination with atezolizumab, is indicated for the maintenance treatment of adult patients with extensive-stage small cell lung cancer (ES-SCLC) whose disease has not progressed after first-line induction therapy with atezolizumab, carboplatin and etoposide.",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-30",
   "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
@@ -26,22 +26,48 @@
     "epar_summary_note": "Copied word for word from the Overview section of the EMA medicine page. Only paragraph breaks and bullet marks were added.",
     "epar_summary_copied": "2026-11-21"
   },
-  "countries": {},
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2026-12-17",
+      "outcome_short": "Hint of a non-quantifiable added benefit (orphan)",
+      "opinion": "Hint (Anhaltspunkt) of a non-quantifiable added benefit, because the data do not allow quantification (orphan medicine). No significant difference in overall survival; more serious and severe side effects. The EORTC symptom and quality-of-life results were not assessable, because observation times and questionnaire return rates differed between the groups.",
+      "comparator": "Not set: orphan medicine, added benefit deemed proven by the authorisation",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA procedure page",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1369/"
+        },
+        {
+          "label": "G-BA decision, 17 Dec 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-8200/2026-12-17_AM-RL-XII_Lurbinectedin_D-1346.pdf"
+        },
+        {
+          "label": "G-BA reasons for the decision (Tragende Gründe)",
+          "url": "https://www.g-ba.de/downloads/40-268-13239/2026-12-17_AM-RL-XII_Lurbinectedin_D-1346_TrG.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€296,566.47 per patient per year (Zepzelca €228,199.96 + atezolizumab €68,366.51)",
+        "value_short": "€296,566.47 / year",
+        "type": "Annual therapy cost in the G-BA decision (combination)",
+        "date": "2026-12-17",
+        "source": "G-BA decision of 17 Dec 2026",
+        "source_url": "https://www.g-ba.de/downloads/39-261-8200/2026-12-17_AM-RL-XII_Lurbinectedin_D-1346.pdf",
+        "note": ""
+      }
+    }
+  },
   "eligibility_plain": "Adults with extensive-stage small cell lung cancer whose disease has not got worse after first treatment with atezolizumab, carboplatin and etoposide. It is used as maintenance treatment together with atezolizumab.",
   "pending": {
-    "DE": "G-BA benefit assessment started 1 Jul 2026; decision expected mid-December 2026.",
     "IT": "Class C(nn) since 5 Aug 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 1131/2026.",
     "FR": "Early access refused by HAS twice, on 23 Apr and 17 Sep 2026. Marketed in France (declared 30 Nov 2026); no HAS reimbursement opinion in BDPM yet (checked 14 Dec 2026).",
     "ES": "The pricing committee (CIPM) proposed on 21 Oct 2026 not to fund Zepzelca. No final resolution yet: still under study (BIFIMED, checked 15 Dec 2026). AEMPS considers Zepzelca plus atezolizumab the preferred maintenance option over atezolizumab alone.",
     "NL": "Placed in the lock on 10 Jun 2026, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026)."
   },
   "pending_docs": {
-    "DE": [
-      {
-        "label": "G-BA procedure page",
-        "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1369/"
-      }
-    ],
     "IT": [
       {
         "label": "AIFA Determina 1131/2026, Gazzetta Ufficiale 2026-08-24",

@@ -8,7 +8,7 @@
   "condition": "Anemia, Myelodysplastic Syndromes",
   "indication_tracked": "Treatment of transfusion-dependent anaemia in adults with low- to intermediate-1 risk myelodysplastic syndromes (MDS) who have failed to respond or have lost response to or are ineligible for erythropoiesis-stimulating agents (ESA).",
   "indication_source": "Therapeutic indication as published in EMA's medicines data (word for word)",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-30",
   "countries_checked": true,
   "eu": {
     "ema_status": "Authorised",
@@ -30,7 +30,8 @@
   "pending": {
     "DE": "G-BA benefit assessment started 15 Nov 2026 (orphan drug, D-1406); decision expected early May 2027.",
     "IT": "Class C(nn): authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 724/2025, Gazzetta Ufficiale 2025-06-09.",
-    "NL": "Placed in the lock on 22 Feb 2025, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026)."
+    "NL": "Placed in the lock on 22 Feb 2025, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026).",
+    "FR": "Early access refused by HAS on 17 Dec 2026 (published 23 Dec 2026). No HAS reimbursement opinion found."
   },
   "pending_docs": {
     "DE": [
@@ -54,10 +55,15 @@
         "label": "Zorginstituut: medicines currently in the lock",
         "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
       }
+    ],
+    "FR": [
+      {
+        "label": "HAS early access refusal, 17 Dec 2026",
+        "url": "https://www.has-sante.fr/jcms/p_4645072/fr/rytelo-imetelstat"
+      }
     ]
   },
   "no_decision": {
-    "FR": "No HAS opinion or BDPM listing found (checked 14 Dec 2026).",
     "ES": "No entry in the Spanish financing database (BIFIMED) and no AEMPS positioning report found (checked 15 Dec 2026)."
   }
 }

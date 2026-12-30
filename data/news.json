@@ -44,27 +44,6 @@
       "url": "https://www.has-sante.fr/jcms/p_4645072/fr/rytelo-imetelstat"
     },
     {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-12-23",
-      "title": "VALPROATE DE SODIUM ELOA PHARMA (valproate de sodium)",
-      "url": "https://has-sante.fr/jcms/p_4645183/fr/valproate-de-sodium-eloa-pharma-valproate-de-sodium"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-12-23",
-      "title": "mNEXSPIKE (vaccin à ARNm contre la COVID-19 (ARNm-1283))",
-      "url": "https://has-sante.fr/jcms/p_4645168/fr/mnexspike-vaccin-a-arnm-contre-la-covid-19-arnm-1283"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-12-23",
-      "title": "RYTELO (imételstat)",
-      "url": "https://has-sante.fr/jcms/p_4645072/fr/rytelo-imetelstat"
-    },
-    {
       "country": "IT",
       "source": "AIFA – news",
       "date": "2026-12-22",
@@ -156,81 +135,74 @@
       "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IECC-002-tarlatamab-imdylltra.pdf"
     },
     {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-12-18",
-      "title": "HALOPERIDOL HIKMA LP (décanoate d’halopéridol)",
-      "url": "https://has-sante.fr/jcms/p_4641050/fr/haloperidol-hikma-lp-decanoate-d-haloperidol"
-    },
-    {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-17",
       "title": "Lurbinectedin (Kleinzelliges Lungenkarzinom, extensives Stadium, Erhaltungstherapie, Kombination mit Atezolizumab)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1369/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1369/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-17",
       "title": "Leniolisib (Aktiviertes Phosphoinositid-3-Kinase-Delta-Syndrom, ≥ 12 Jahre, ≥ 45 kg)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1368/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1368/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-17",
       "title": "Tarlatamab (fortgeschrittenes kleinzelliges Lungenkarzinom, vorbehandelt)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1367/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1367/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-17",
       "title": "Venetoclax (Neues Anwendungsgebiet: Chronische lymphatische Leukämie, Erstlinie, Kombination mit Ibrutinib)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1370/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1370/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-17",
       "title": "Burosumab (Neues Anwendungsgebiet: X-chromosomale Hypophosphatämie; ≥ 1 Monat bis < 1 Jahr)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1375/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1375/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-17",
       "title": "Deutivacaftor/Tezacaftor/Vanzacaftor (Neubewertung Orphan > 30 Mio: Zystische Fibrose, mindestens eine Nicht-Klasse-I-Mutation, ≥ 6 Jahre)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1373/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1373/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-17",
       "title": "Atogepant (Neues Anwendungsgebiet: Migräne Akutbehandlung)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1372/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1372/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-17",
       "title": "Ganaxolon (CDKL5-Mangelerkrankung, Zusatztherapie, 2 bis < 18 Jahre)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1374/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1374/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-17",
       "title": "Venetoclax (Neues Anwendungsgebiet: Chronische lymphatische Leukämie, Erstlinie, Kombination mit Acalabrutinib mit oder ohne Obinutuzumab)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1376/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1376/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-17",
       "title": "Atidarsagen autotemcel OTL-200 (Neubewertung nach Fristablauf: Metachromatische Leukodystrophie mit biallelischer Mutation im ARSA-Gen)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1371/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1371/"
     },
     {
       "country": "IT",
@@ -314,56 +286,56 @@
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-15",
       "title": "Somapacitan (Neues Anwendungsgebiet: idiopathischer Kleinwuchs; Kinder und Jugendliche)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1438/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1438/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-15",
       "title": "Somapacitan (Neues Anwendungsgebiet: Noonan-Syndrom, Kinder und Jugendliche)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1437/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1437/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-15",
       "title": "Somapacitan (Neues Anwendungsgebiet: Wachstumsstörung als Folge einer intrauterinen Wachstumsverzögerung, Kinder ≥ 4 Jahre und Jugendliche)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1434/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1434/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-15",
       "title": "Olezarsen (Aufhebung des regulatorischen Orphanstatus: Chylomikronämiesyndrom)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1436/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1436/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-15",
       "title": "Olezarsen (Neues Anwendungsgebiet: Hypertriglyceridämie)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1435/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1435/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-15",
       "title": "Somapacitan (Aufhebung des regulatorischen Orphanstatus: Wachstumsstörung durch Wachstumshormonmangel, ≥ 3 bis < 18 Jahre; Wachstumshormonmangel bei Erwachsenen)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1433/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1433/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-15",
       "title": "Nogapendekin alfa inbakicept (BCG-unresponsives nicht-muskelinvasives Blasenkarzinom (NMIBC), in Kombination mit Bacillus Calmette-Guérin (BCG))",
-      "url": "/bewertungsverfahren/nutzenbewertung/1402/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1402/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-15",
       "title": "Tucatinib (Neues Anwendungsgebiet: Mammakarzinom, HER+, Erhaltungstherapie, Kombination mit Trastuzumab und Pertuzumab)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1432/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1432/"
     },
     {
       "country": "IT",
@@ -424,13 +396,6 @@
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
-      "date": "2026-12-11",
-      "title": "MEDIMEX (examétazime)",
-      "url": "https://has-sante.fr/jcms/p_4633383/fr/medimex-exametazime"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
       "date": "2026-12-10",
       "title": "ATTROGY (diflunisal)",
       "url": "https://www.has-sante.fr/jcms/p_4632405/fr/attrogy-diflunisal"
@@ -466,13 +431,6 @@
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
-      "date": "2026-12-10",
-      "title": "ATTROGY (diflunisal)",
-      "url": "https://has-sante.fr/jcms/p_4632405/fr/attrogy-diflunisal"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
       "date": "2026-12-09",
       "title": "YEYTUO (lénacapavir)",
       "url": "https://www.has-sante.fr/jcms/p_4630627/fr/yeytuo-lenacapavir"
@@ -490,20 +448,6 @@
       "date": "2026-12-09",
       "title": "Aggiornamento prezzi dei farmaci classificati in fascia C con ricetta",
       "url": "https://www.aifa.gov.it/-/aggiornamento-prezzi-farmaci-classificati-fascia-c-con-ricetta"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-12-09",
-      "title": "YEYTUO (lénacapavir)",
-      "url": "https://has-sante.fr/jcms/p_4630627/fr/yeytuo-lenacapavir"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-12-09",
-      "title": "KLISYRI (tirbanibuline)",
-      "url": "https://has-sante.fr/jcms/p_4630596/fr/klisyri-tirbanibuline"
     },
     {
       "country": "NL",
@@ -534,53 +478,46 @@
       "url": "https://www.aifa.gov.it/-/esiti-runione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-7"
     },
     {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-12-04",
-      "title": "MAKMORSA (mexilétine)",
-      "url": "https://has-sante.fr/jcms/p_4627738/fr/makmorsa-mexiletine"
-    },
-    {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-03",
       "title": "Selpercatinib (Neues Anwendungsgebiet: Schilddrüsenkarzinom, RET-Fusions+, refraktär für radioaktives Iod, ≥ 2 Jahre bis < 12 Jahre)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1364/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1364/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-03",
       "title": "Selpercatinib (Neues Anwendungsgebiet: Solide Tumore, RET-Fusion+, ≥ 2 bis < 18 Jahre)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1363/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1363/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-03",
       "title": "Dorocubicel/nicht-expandierte allogene CD34-Zellen aus der Nabelschnur (Hämatologische Malignitäten, allogene hämatopoetische Stammzelltransplantation angezeigt, keine Spende verfügbar)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1377/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1377/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-03",
       "title": "Mexiletin (Neues Anwendungsgebiet: Myotonie, 6 bis ≤ 17 Jahre, ≥ 20 kg)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1365/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1365/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-03",
       "title": "Vamorolon (Neues Anwendungsgebiet: Duchenne-Muskeldystrophie, ≥ 2 bis < 4 Jahre)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1366/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1366/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-03",
       "title": "Selpercatinib (Neues Anwendungsgebiet: RET-mutiertes medulläres Schilddrüsenkarzinom (MTC), ≥ 2 Jahre bis < 12 Jahre)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1362/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1362/"
     },
     {
       "country": "IT",
@@ -607,13 +544,6 @@
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-12-03",
-      "title": "Stratégie de vaccination contre la COVID-19",
-      "url": "https://has-sante.fr/jcms/p_4627136/fr/strategie-de-vaccination-contre-la-covid-19"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-12-03",
       "title": "Stratégies de vaccination contre la COVID-19 et la grippe saisonnière",
       "url": "https://www.has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere"
     },
@@ -623,13 +553,6 @@
       "date": "2026-12-03",
       "title": "Horizonscan: meer obesitasmedicijnen en nieuwe groep kankervaccins op komst",
       "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/03/horizonscan-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-12-03",
-      "title": "Stratégies de vaccination contre la COVID-19 et la grippe saisonnière",
-      "url": "https://has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere"
     },
     {
       "country": "ES",
@@ -643,70 +566,70 @@
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-01",
       "title": "Extrakt aus Cannabisblüten (Chronische Schmerzen im unteren Rückenbereich mit radikulärer (neuropathischer) Komponente)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1398/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1398/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-01",
       "title": "Daraxonrasib (Adenokarzinom des Pankreas; nach mind. 1 Vortherapie)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1431/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1431/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-01",
       "title": "Trastuzumab deruxtecan (Neues Anwendungsgebiet: Mammakarzinom, HER2+, Erstlinie, Kombination mit Pertuzumab)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1412/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1412/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-01",
       "title": "Melphalanflufenamid (Neues Anwendungsgebiet: Multiples Myelom, nach 2 Vortherapien, Kombination mit Dexamethason)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1430/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1430/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-01",
       "title": "Teclistamab (Neues Anwendungsgebiet: Multiples Myelom, rezidiviert oder refraktär, nach mind. einer Vortherapie, Kombination mit Daratumumab)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1411/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1411/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-01",
       "title": "Teclistamab (Neues Anwendungsgebiet/Neubewertung nach Fristablauf: Multiples Myelom, rezidiviert oder refraktär, nach mind. einer Vortherapie, Monotherapie)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1429/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1429/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-01",
       "title": "Trastuzumab deruxtecan (Neues Anwendungsgebiet: Mammakarzinom, HER2+, adjuvante Therapie)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1428/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1428/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-01",
       "title": "Trastuzumab deruxtecan (Neues Anwendungsgebiet: Solide Tumore, HER2+ (IHC3+), vorbehandelt)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1391/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1391/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-01",
       "title": "Filgotinib (Neues Anwendungsgebiet: Ankylosierende Spondylitis)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1427/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1427/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-12-01",
       "title": "Filgotinib (Neues Anwendungsgebiet: axiale Spondyloarthritis, nicht-röntgenologisch)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1426/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1426/"
     },
     {
       "country": "IT",
@@ -753,65 +676,51 @@
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
-      "date": "2026-11-27",
-      "title": "PAXNEURY (guanfacine)",
-      "url": "https://has-sante.fr/jcms/p_4621193/fr/paxneury-guanfacine"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
       "date": "2026-11-20",
       "title": "DATROWAY (datopotamab déruxtécan)",
       "url": "https://www.has-sante.fr/jcms/p_4614476/fr/datroway-datopotamab-deruxtecan"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-11-20",
-      "title": "DATROWAY (datopotamab déruxtécan)",
-      "url": "https://has-sante.fr/jcms/p_4614476/fr/datroway-datopotamab-deruxtecan"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-11-19",
       "title": "Blinatumomab (Neubewertung Orphan > 30 Mio: Akute lymphatische B-Zell-Leukämie, Ph-, CD19+, Hochrisiko-Erstrezidiv, Kinder ab ≥1 Monat)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1351/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1351/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-11-19",
       "title": "Blinatumomab (Neubewertung Orphan > 30 Mio: Akute lymphatische B-Zell-Leukämie, CD19+, rezidiviert oder refraktär, Erwachsene)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1345/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1345/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-11-19",
       "title": "Blinatumomab (Neubewertung Orphan > 30 Mio: Akute lymphatische B-Zell-Leukämie, Ph-, CD19+, rezidiviert / refraktär, nach ≥ 2 Vortherapien oder nach allogener Stammzelltransplantation, Kinder ≥ 1 Monat)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1348/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1348/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-11-19",
       "title": "Nivolumab/Relatlimab (Melanom, PD-L1-Expression < 1 %, fortgeschritten, Erstlinie, ≥ 12 Jahre)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1335/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1335/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-11-19",
       "title": "Blinatumomab (Neubewertung Orphan > 30 Mio: Akute lymphatische B-Zell-Leukämie, Ph-, CD19+, MRD-positiv, Erwachsene)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1349/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1349/"
     },
     {
       "country": "DE",
       "source": "G-BA – benefit assessments (latest changes)",
       "date": "2026-11-19",
       "title": "Inotuzumab ozogamicin (Neues Anwendungsgebiet: akute lymphatische Vorläufer B-Zell-Leukämie, rezidiviert/refraktär, nach allogener Stammzelltransplantation oder nach Rezidiv mit sehr hohem Risiko oder nach ≥ 2 Vortherapien, CD22+, pädiatrische Patienten ≥ 1 Jahr)",
-      "url": "/bewertungsverfahren/nutzenbewertung/1358/"
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1358/"
     },
     {
       "country": "NL",
@@ -830,13 +739,6 @@
     {
       "country": "FR",
       "source": "HAS – opinions on medicines",
-      "date": "2026-11-17",
-      "title": "VELARUDIS (Mycobacterium Bovis BCG (bacille de Calmette-Guérin), souche danoise 1331, vivant atténué)",
-      "url": "https://has-sante.fr/jcms/p_4611635/fr/velarudis-mycobacterium-bovis-bcg-bacille-de-calmette-guerin-souche-danoise-1331-vivant-attenue"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
       "date": "2026-11-12",
       "title": "Vaccination contre les infections invasives à pneumocoques : place du vaccin CAPVAXIVE - Recommandation",
       "url": "https://www.has-sante.fr/jcms/p_4606429/fr/vaccination-contre-les-infections-invasives-a-pneumocoques-place-du-vaccin-capvaxive-recommandation"
@@ -847,20 +749,6 @@
       "date": "2026-11-12",
       "title": "REDEMPLO (plozasiran)",
       "url": "https://www.has-sante.fr/jcms/p_4606369/fr/redemplo-plozasiran"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-11-12",
-      "title": "Vaccination contre les infections invasives à pneumocoques : place du vaccin CAPVAXIVE - Recommandation",
-      "url": "https://has-sante.fr/jcms/p_4606429/fr/vaccination-contre-les-infections-invasives-a-pneumocoques-place-du-vaccin-capvaxive-recommandation"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-11-12",
-      "title": "REDEMPLO (plozasiran)",
-      "url": "https://has-sante.fr/jcms/p_4606369/fr/redemplo-plozasiran"
     },
     {
       "country": "ES",
@@ -954,27 +842,6 @@
       "url": "https://www.has-sante.fr/jcms/p_4592745/fr/cofact-complexe-prothrombique-humain"
     },
     {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-11-05",
-      "title": "NUSTENDI (acide bempédoïque/ézétimibe)",
-      "url": "https://has-sante.fr/jcms/p_4592713/fr/nustendi-acide-bempedoique/ezetimibe"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-11-05",
-      "title": "MYQORZO (aficamten)",
-      "url": "https://has-sante.fr/jcms/p_4592681/fr/myqorzo-aficamten"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-11-05",
-      "title": "COFACT (complexe prothrombique humain)",
-      "url": "https://has-sante.fr/jcms/p_4592745/fr/cofact-complexe-prothrombique-humain"
-    },
-    {
       "country": "NL",
       "source": "Zorginstituut Nederland – news",
       "date": "2026-11-03",
@@ -986,7 +853,7 @@
       "source": "AEMPS – therapeutic positioning reports",
       "date": "2026-11-03",
       "title": "Informe de Posicionamiento Terapéutico de teplizumab (Teizeild®) para retrasar el inicio del estadio 3 de la diabetes tipo 1 (DM1), en pacientes adultos y pediátricos a partir de 8 años de edad, con DM1 en estadio 2",
-      "url": "https://pre-webaemps.aemps.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-480-teizeild-teplizumab.pdf"
+      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-480-teizeild-teplizumab.pdf"
     },
     {
       "country": "ES",
@@ -1017,13 +884,6 @@
       "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-486-nucala-mepolizumab.pdf"
     },
     {
-      "country": "ES",
-      "source": "AEMPS – therapeutic positioning reports",
-      "date": "2026-11-03",
-      "title": "Informe de Posicionamiento Terapéutico de teplizumab (Teizeild®) para retrasar el inicio del estadio 3 de la diabetes tipo 1 (DM1), en pacientes adultos y pediátricos a partir de 8 años de edad, con DM1 en estadio 2",
-      "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-480-teizeild-teplizumab.pdf"
-    },
-    {
       "country": "NL",
       "source": "Zorginstituut Nederland – news",
       "date": "2026-10-29",
@@ -1036,13 +896,6 @@
       "date": "2026-10-23",
       "title": "ISOPROTRACE (gallium (68Ga) gozétotide)",
       "url": "https://www.has-sante.fr/jcms/p_4586524/fr/isoprotrace-gallium-68ga-gozetotide"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2026-10-23",
-      "title": "ISOPROTRACE (gallium (68Ga) gozétotide)",
-      "url": "https://has-sante.fr/jcms/p_4586524/fr/isoprotrace-gallium-68ga-gozetotide"
     },
     {
       "country": "NL",
