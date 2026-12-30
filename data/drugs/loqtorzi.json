@@ -1,0 +1,145 @@
+{
+  "id": "loqtorzi",
+  "brand": "Loqtorzi",
+  "inn": "toripalimab",
+  "company": "Topalliance Biosciences Europe Limited",
+  "therapy_area": "Oncology",
+  "disease_area": "Other cancers",
+  "condition": "Nasopharyngeal carcinoma; oesophageal squamous cell carcinoma",
+  "indication_tracked": "With cisplatin and gemcitabine, first-line recurrent or metastatic nasopharyngeal carcinoma not amenable to surgery or radiotherapy; and with cisplatin and paclitaxel, first-line unresectable advanced, recurrent or metastatic oesophageal squamous cell carcinoma",
+  "indication_source": "Short summary of the EMA therapeutic indication – see the EMA page for the official wording",
+  "last_checked": "2026-12-30",
+  "countries_checked": true,
+  "eu": {
+    "ema_status": "Authorised",
+    "flags": [],
+    "initial_authorisation": "2024-09-19",
+    "indication_authorisation": "2024-09-19",
+    "chmp_opinion_indication": "2024-07-25",
+    "jca": null,
+    "jca_note": "No EU Joint Clinical Assessment: authorised before the EU HTA Regulation applied (12 January 2025).",
+    "epar_summary": "",
+    "epar_summary_note": "Official EMA overview text goes here, copied word for word. Run scripts/fetch_ema_overview.py to fill it automatically.",
+    "epar_summary_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/loqtorzi",
+    "epar_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/loqtorzi"
+  },
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA (assessment by IQWiG)",
+      "decision_date": "2026-07-02",
+      "outcome_short": "Added benefit not proven (NPC and oesophageal)",
+      "opinion": "Nasopharyngeal carcinoma: added benefit not proven vs tislelizumab + cisplatin + gemcitabine (no assessable data); decision limited until 15 Jan 2027. Oesophageal carcinoma: added benefit not proven (patient group a).",
+      "comparator": "NPC: tislelizumab + cisplatin + gemcitabine",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA decision NPC, 2 Jul 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7903/2026-07-02_AM-RL-XII_Toripalimab_D-1272.pdf"
+        },
+        {
+          "label": "G-BA decision oesophageal, 2 Jul 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7901/2026-07-02_AM-RL-XII_Toripalimab_D-1273.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Official price not added yet."
+      }
+    },
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2026-04-01",
+      "outcome_short": "NPC: SMR important · ASMR III",
+      "opinion": "Nasopharyngeal carcinoma: favourable opinion, SMR important, ASMR III (moderate) versus gemcitabine-cisplatin alone.",
+      "comparator": "Gemcitabine + cisplatin",
+      "reimbursement": "Favourable opinion for reimbursement in NPC. Oesophageal indication: no HAS opinion found.",
+      "documents": [
+        {
+          "label": "HAS opinion page",
+          "url": "https://www.has-sante.fr/jcms/p_3995814"
+        },
+        {
+          "label": "Full opinion CT-21563",
+          "url": "https://www.has-sante.fr/upload/docs/evamed/CT-21563_LOQTORZI_PIC_INS_AvisDef_CT21563.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Official price not added yet."
+      }
+    },
+    "IT": {
+      "hta_body": "AIFA",
+      "decision_date": "2026-07-08",
+      "outcome_short": "NPC: reimbursement approved (AIFA Board)",
+      "opinion": "Reimbursement approved by the AIFA Board on 8 Jul 2026 for nasopharyngeal carcinoma (with cisplatin + gemcitabine).",
+      "comparator": "",
+      "reimbursement": "Approved for reimbursement in NPC. Determina and price to be added.",
+      "documents": [
+        {
+          "label": "AIFA press release 28/2026",
+          "url": "https://www.aifa.gov.it/documents/20142/3346516/Comunicato_AIFA_28-2026.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Price from the AIFA determina not added yet."
+      }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2026-03-25",
+      "outcome_short": "Funding agreed by CIPM (oesophageal: PD-L1 ≥1% only)",
+      "opinion": "The pricing committee (CIPM) agreed on 25 Mar 2026 to propose funding for nasopharyngeal carcinoma, and for oesophageal squamous cell carcinoma only when PD-L1 (TPS) is 1% or higher.",
+      "comparator": "",
+      "reimbursement": "The committee proposed funding by the national health system (SNS). Hospital use only. The final resolution was not checked in BIFIMED.",
+      "documents": [
+        {
+          "label": "CIPM decisions, session 268 (25 Mar 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_268.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=769235"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€8,700 per 240 mg vial",
+        "value_short": "€8,700 / vial",
+        "type": "Maximum ex-factory price excl. VAT",
+        "date": "2026-03-25",
+        "source": "CIPM decisions, session 268",
+        "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_268.pdf",
+        "note": "Maximum ex-factory price set by the committee. Mandatory deductions and any confidential agreement not included."
+      }
+    }
+  },
+  "pending": {
+    "NL": "In the lock, so not covered by basic health insurance while it is assessed and the price is negotiated (Zorginstituut list, checked 30 Dec 2026)."
+  },
+  "pending_docs": {
+    "NL": [
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
+      }
+    ]
+  },
+  "no_decision": {}
+}

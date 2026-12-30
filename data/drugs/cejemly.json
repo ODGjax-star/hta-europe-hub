@@ -1,0 +1,60 @@
+{
+  "id": "cejemly",
+  "brand": "Cejemly",
+  "inn": "sugemalimab",
+  "company": "Cstone Pharmaceuticals Ireland Limited",
+  "therapy_area": "Oncology",
+  "disease_area": "Lung cancer",
+  "condition": "Carcinoma, Non-Small-Cell Lung",
+  "indication_tracked": "With platinum chemotherapy, first-line metastatic NSCLC without EGFR, ALK, ROS1 or RET alterations; and as monotherapy for unresectable stage III NSCLC (PD-L1 ≥1%) without progression after platinum chemoradiotherapy",
+  "indication_source": "Short summary of the EMA therapeutic indication – see the EMA page for the official wording",
+  "last_checked": "2026-12-30",
+  "countries_checked": true,
+  "eu": {
+    "ema_status": "Authorised",
+    "flags": [],
+    "initial_authorisation": "2024-07-24",
+    "indication_authorisation": "2024-07-24",
+    "chmp_opinion_indication": "2024-05-30",
+    "jca": null,
+    "jca_note": "No EU Joint Clinical Assessment: authorised before the EU HTA Regulation applied (12 January 2025).",
+    "epar_summary": "",
+    "epar_summary_note": "Official EMA overview text goes here, copied word for word. Run scripts/fetch_ema_overview.py to fill it automatically.",
+    "epar_summary_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cejemly",
+    "epar_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cejemly"
+  },
+  "countries": {},
+  "pending": {
+    "DE": "Two G-BA benefit assessments started 1 Oct 2026 (metastatic first line; stage III).",
+    "IT": "Price and reimbursement dossier on the AIFA CSE agenda in Sep 2026 (postponed).",
+    "NL": "In the lock, so not covered by basic health insurance while it is assessed and the price is negotiated (Zorginstituut list, checked 30 Dec 2026)."
+  },
+  "pending_docs": {
+    "DE": [
+      {
+        "label": "G-BA procedure (metastatic)",
+        "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1409/"
+      },
+      {
+        "label": "G-BA procedure (stage III)",
+        "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1410/"
+      }
+    ],
+    "IT": [
+      {
+        "label": "AIFA CSE outcomes, 7-11 Sep 2026",
+        "url": "https://www.aifa.gov.it/documents/20142/4039302/Esiti_UPR_CSE_7-11_sett_2026.pdf"
+      }
+    ],
+    "NL": [
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
+      }
+    ]
+  },
+  "no_decision": {
+    "FR": "No HAS opinion found (searched 14 Dec 2026).",
+    "ES": "No funding decision found in the CIPM documents searched (30 Dec 2026)."
+  }
+}

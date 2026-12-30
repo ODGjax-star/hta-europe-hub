@@ -1,0 +1,138 @@
+{
+  "id": "fruzaqla",
+  "brand": "Fruzaqla",
+  "inn": "fruquintinib",
+  "company": "Takeda Pharmaceuticals International AG Ireland Branch",
+  "therapy_area": "Oncology",
+  "disease_area": "Colorectal cancer",
+  "condition": "Colorectal Neoplasms",
+  "indication_tracked": "Monotherapy for adults with metastatic colorectal cancer previously treated with available standard therapies, who progressed on or are intolerant to trifluridine-tipiracil or regorafenib",
+  "indication_source": "Short summary of the EMA therapeutic indication – see the EMA page for the official wording",
+  "last_checked": "2026-12-30",
+  "countries_checked": true,
+  "eu": {
+    "ema_status": "Authorised",
+    "flags": [],
+    "initial_authorisation": "2024-06-20",
+    "indication_authorisation": "2024-06-20",
+    "chmp_opinion_indication": "2024-04-25",
+    "jca": null,
+    "jca_note": "No EU Joint Clinical Assessment: authorised before the EU HTA Regulation applied (12 January 2025).",
+    "epar_summary": "",
+    "epar_summary_note": "Official EMA overview text goes here, copied word for word. Run scripts/fetch_ema_overview.py to fill it automatically.",
+    "epar_summary_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fruzaqla",
+    "epar_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fruzaqla"
+  },
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA (assessment by IQWiG)",
+      "decision_date": "2025-01-16",
+      "outcome_short": "Hint of a minor added benefit vs BSC",
+      "opinion": "Hint (Anhaltspunkt) of a minor added benefit versus best supportive care.",
+      "comparator": "Best supportive care",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA procedure page",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1099/"
+        },
+        {
+          "label": "G-BA decision, 16 Jan 2025",
+          "url": "https://www.g-ba.de/downloads/39-261-7014/2025-01-16_AM-RL-XII_Fruquintinib_D-1076.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Official price not added yet."
+      }
+    },
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2024-11-20",
+      "outcome_short": "SMR moderate (ECOG 0-1 only) · ASMR V",
+      "opinion": "Favourable opinion only for patients with ECOG 0-1 (SMR moderate). ASMR V. HAS cited a small overall-survival gain (+2.6 months median) and more grade ≥3 adverse events. Early access refused on 17 Oct 2024.",
+      "comparator": "Placebo / best supportive care",
+      "reimbursement": "Reimbursed in the restricted population (ECOG 0-1).",
+      "documents": [
+        {
+          "label": "HAS opinion page",
+          "url": "https://www.has-sante.fr/jcms/p_3561105/fr/fruzaqla-fruquintinib-cancer-colorectal-metastatique-ccrm"
+        },
+        {
+          "label": "Full opinion CT-20884",
+          "url": "https://www.has-sante.fr/upload/docs/evamed/CT-20884_FRUZAQLA_PIC_INS_AvisDef_CT20884.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Official price not added yet."
+      }
+    },
+    "IT": {
+      "hta_body": "AIFA",
+      "decision_date": "2025-06-04",
+      "outcome_short": "Reimbursed (Determina 767/2025)",
+      "opinion": "Approved for reimbursement by the AIFA Board on 14 May 2025; reclassified by Determina 767/2025 (Gazzetta Ufficiale n. 138 of 17 Jun 2025).",
+      "comparator": "",
+      "reimbursement": "Reimbursed. Class and price to be added from the determina.",
+      "documents": [
+        {
+          "label": "AIFA press release 24/2025 (Board 14 May 2025)",
+          "url": "https://www.aifa.gov.it/documents/20142/0/Comunicato_AIFA_24-2025.pdf/8216cfa9-ca46-a31e-9533-66e8084c60af"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Price from the AIFA determina not added yet."
+      }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2024-10-23",
+      "outcome_short": "Funding agreed by CIPM",
+      "opinion": "The pricing committee (CIPM) agreed on 23 Oct 2024 to propose funding in the authorised indication.",
+      "comparator": "",
+      "reimbursement": "The committee proposed funding by the national health system (SNS). Hospital pharmacy dispensing. The final resolution was not checked in BIFIMED.",
+      "documents": [
+        {
+          "label": "CIPM decisions, session 251 (23 Oct 2024)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_251.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=765240"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€4,000 per 21 capsules of 5 mg; €1,000 per 21 capsules of 1 mg",
+        "value_short": "€4,000 / 21 × 5 mg",
+        "type": "Maximum ex-factory price excl. VAT",
+        "date": "2024-10-23",
+        "source": "CIPM decisions, session 251",
+        "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_251.pdf",
+        "note": "Maximum ex-factory price set by the committee. Mandatory deductions and any confidential agreement not included."
+      }
+    }
+  },
+  "pending": {},
+  "pending_docs": {},
+  "no_decision": {
+    "NL": "Not on the Zorginstituut list of medicines in the lock (checked 30 Dec 2026). Other Dutch reimbursement decisions not checked yet."
+  }
+}

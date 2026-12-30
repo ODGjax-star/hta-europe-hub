@@ -1,0 +1,145 @@
+{
+  "id": "omjjara",
+  "brand": "Omjjara",
+  "inn": "momelotinib",
+  "company": "GlaxoSmithKline Trading Services Limited",
+  "therapy_area": "Oncology",
+  "disease_area": "Haematological cancers",
+  "condition": "Myelofibrosis (splenomegaly, myeloproliferative disorders)",
+  "indication_tracked": "Disease-related splenomegaly or symptoms in adults with moderate to severe anaemia and primary or secondary myelofibrosis, JAK-inhibitor naïve or previously treated with ruxolitinib",
+  "indication_source": "Short summary of the EMA therapeutic indication – see the EMA page for the official wording",
+  "last_checked": "2026-12-30",
+  "countries_checked": true,
+  "eu": {
+    "ema_status": "Authorised",
+    "flags": [
+      "Orphan medicine"
+    ],
+    "initial_authorisation": "2024-01-25",
+    "indication_authorisation": "2024-01-25",
+    "chmp_opinion_indication": "2023-11-09",
+    "jca": null,
+    "jca_note": "No EU Joint Clinical Assessment: authorised before the EU HTA Regulation applied (12 January 2025).",
+    "epar_summary": "",
+    "epar_summary_note": "Official EMA overview text goes here, copied word for word. Run scripts/fetch_ema_overview.py to fill it automatically.",
+    "epar_summary_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/omjjara",
+    "epar_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/omjjara"
+  },
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA (assessment by IQWiG)",
+      "decision_date": "2026-04-16",
+      "outcome_short": "Added benefit not proven (both groups)",
+      "opinion": "Re-assessment after the orphan-drug revenue threshold was exceeded. a) JAK-inhibitor naïve: added benefit not proven vs ruxolitinib. b) After ruxolitinib: added benefit not proven vs fedratinib. (First decision of 15 Aug 2024, as orphan drug: hint of a non-quantifiable added benefit.)",
+      "comparator": "a) Ruxolitinib or fedratinib; b) fedratinib",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA decision, 16 Apr 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7777/2026-04-16_AM-RL-XII_Momelotinib_D-1259.pdf"
+        },
+        {
+          "label": "First G-BA decision, 15 Aug 2024",
+          "url": "https://www.g-ba.de/downloads/39-261-6770/2024-08-15_AM-RL-XII_Momelotinib_D-1040.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€53,358.13 per patient per year",
+        "value_short": "€53,358.13 / year",
+        "type": "Annual therapy cost in the G-BA decision (after statutory discounts)",
+        "date": "2026-02-15",
+        "source": "G-BA decision of 16 Apr 2026 (Lauer-Taxe 15 Feb 2026)",
+        "source_url": "https://www.g-ba.de/downloads/39-261-7777/2026-04-16_AM-RL-XII_Momelotinib_D-1259.pdf",
+        "note": ""
+      }
+    },
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2024-09-04",
+      "outcome_short": "SMR moderate (patients after ruxolitinib only) · ASMR V",
+      "opinion": "Favourable opinion only for patients previously treated with ruxolitinib (SMR moderate). SMR insufficient in the other situations of the label. ASMR V.",
+      "comparator": "Danazol (MOMENTUM trial); ruxolitinib",
+      "reimbursement": "Reimbursed only after ruxolitinib; not recommended in the other situations.",
+      "documents": [
+        {
+          "label": "HAS opinion page",
+          "url": "https://www.has-sante.fr/jcms/p_3538933/fr/omjjara-momelotinib-splenomegalie-et-symptomes-lies-a-la-myelofibrose"
+        },
+        {
+          "label": "Full opinion CT-20820",
+          "url": "https://www.has-sante.fr/upload/docs/evamed/CT-20820_OMJJARA_PIC_INS_AvisDef_CT20820.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Official price not added yet."
+      }
+    },
+    "IT": {
+      "hta_body": "AIFA",
+      "decision_date": "2025-01-10",
+      "outcome_short": "Class H · AIFA registry",
+      "opinion": "Reclassified for reimbursement in class H, supply regime RNRL, with AIFA monitoring registry (Determina 15/2025, Gazzetta Ufficiale n. 19 of 24 Jan 2025).",
+      "comparator": "",
+      "reimbursement": "Class H; reimbursable from 25 Jan 2025 through the AIFA registry.",
+      "documents": [
+        {
+          "label": "AIFA Determina 15/2025",
+          "url": "https://www.aifa.gov.it/documents/20142/961234/Determina_15-2025_Omjjara.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Price from the AIFA determina not added yet."
+      }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2025-01-29",
+      "outcome_short": "Funded · after a first refusal",
+      "opinion": "The pricing committee (CIPM) accepted the company's appeal on 29 Jan 2025, after a first refusal.",
+      "comparator": "",
+      "reimbursement": "Funded by the national health system (SNS) since 1 Mar 2025 (BIFIMED). Hospital pharmacy dispensing.",
+      "documents": [
+        {
+          "label": "CIPM decisions, session 254 (29 Jan 2025)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_254.pdf"
+        },
+        {
+          "label": "Public report on the funding decision",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/informesPublicos/docs/InformePublicoOmjjara.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=764136"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€4,796 per pack of 30 tablets (100, 150 or 200 mg)",
+        "value_short": "€4,796 / 30 tabs",
+        "type": "Maximum ex-factory price excl. VAT",
+        "date": "2025-01-29",
+        "source": "CIPM decisions, session 254",
+        "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_254.pdf",
+        "note": "Maximum ex-factory price set by the committee. Mandatory deductions and any confidential agreement not included."
+      }
+    }
+  },
+  "pending": {},
+  "pending_docs": {},
+  "no_decision": {
+    "NL": "Not on the Zorginstituut list of medicines in the lock (checked 30 Dec 2026). Other Dutch reimbursement decisions not checked yet."
+  }
+}

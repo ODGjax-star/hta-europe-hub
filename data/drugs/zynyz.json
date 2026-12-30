@@ -1,0 +1,121 @@
+{
+  "id": "zynyz",
+  "brand": "Zynyz",
+  "inn": "retifanlimab",
+  "company": "Incyte Biosciences Distribution B.V.",
+  "therapy_area": "Oncology",
+  "disease_area": "Other cancers",
+  "condition": "Merkel cell carcinoma; squamous cell carcinoma of the anal canal",
+  "indication_tracked": "First-line monotherapy for metastatic or recurrent locally advanced Merkel cell carcinoma; and, with carboplatin and paclitaxel, first-line treatment of metastatic or inoperable locally recurrent squamous cell carcinoma of the anal canal",
+  "indication_source": "Short summary of the EMA therapeutic indication – see the EMA page for the official wording",
+  "last_checked": "2026-12-30",
+  "countries_checked": true,
+  "eu": {
+    "ema_status": "Authorised",
+    "flags": [
+      "Orphan medicine"
+    ],
+    "initial_authorisation": "2024-04-19",
+    "indication_authorisation": "2024-04-19",
+    "chmp_opinion_indication": "2024-02-22",
+    "jca": null,
+    "jca_note": "No EU Joint Clinical Assessment: authorised before the EU HTA Regulation applied (12 January 2025).",
+    "epar_summary": "",
+    "epar_summary_note": "Official EMA overview text goes here, copied word for word. Run scripts/fetch_ema_overview.py to fill it automatically.",
+    "epar_summary_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynyz",
+    "epar_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynyz"
+  },
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA",
+      "decision_date": "2026-10-01",
+      "outcome_short": "MCC: hint of non-quantifiable benefit · anal canal: hint of minor benefit",
+      "opinion": "Merkel cell carcinoma (monotherapy, first line): hint of a non-quantifiable added benefit. Anal canal carcinoma (with carboplatin + paclitaxel): hint of a minor added benefit.",
+      "comparator": "None set: orphan drug (benefit assessed on the approval studies)",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA decision MCC, 1 Oct 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-8044/2026-10-01_AM-RL-XII_Retifanlimab_D-1286.pdf"
+        },
+        {
+          "label": "G-BA decision anal canal, 1 Oct 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-8046/2026-10-01_AM-RL-XII_Retifanlimab_D-1287.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Official price not added yet."
+      }
+    },
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2026-08-26",
+      "outcome_short": "Anal canal: SMR moderate · ASMR IV",
+      "opinion": "Anal canal carcinoma (with carboplatin + paclitaxel): favourable opinion, SMR moderate, ASMR IV (minor) versus carboplatin-paclitaxel. Early access in this indication was refused on 16 Jul 2026.",
+      "comparator": "Carboplatin + paclitaxel",
+      "reimbursement": "Favourable opinion for reimbursement in anal canal carcinoma. Merkel cell carcinoma: no HAS opinion found.",
+      "documents": [
+        {
+          "label": "HAS opinion page (anal canal)",
+          "url": "https://www.has-sante.fr/jcms/p_4382481/fr/zynyz-retifanlimab-cancer-du-canal-anal-ceca"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Official price not added yet."
+      }
+    },
+    "IT": {
+      "hta_body": "AIFA",
+      "decision_date": "2025-10-07",
+      "outcome_short": "Class H (Merkel cell carcinoma) · AIFA registry",
+      "opinion": "Merkel cell carcinoma: class H, hospital use only (OSP), with AIFA monitoring registry (Determina 1280/2025, Gazzetta Ufficiale n. 233 of 7 Oct 2025). Anal canal extension on the CSE agenda in Sep 2026 (postponed).",
+      "comparator": "",
+      "reimbursement": "Class H for Merkel cell carcinoma.",
+      "documents": [
+        {
+          "label": "AIFA Determina 1280/2025",
+          "url": "https://www.aifa.gov.it/documents/20142/961234/Determina_Pres-1280-2025_ZYNYZ.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Price from the AIFA determina not added yet."
+      }
+    }
+  },
+  "pending": {
+    "ES": "Anal canal: the pricing committee (CIPM) proposed funding on 16 Dec 2026, after a refusal on 23 Sep 2026; final resolution to follow. Merkel cell carcinoma: refused on 23 Sep 2026, because the company gave no price proposal that could be assessed."
+  },
+  "pending_docs": {
+    "ES": [
+      {
+        "label": "CIPM information note, December 2026",
+        "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Diciembreeee_2026.pdf"
+      },
+      {
+        "label": "CIPM decisions, session 274 (23 Sep 2026)",
+        "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_274_.pdf"
+      }
+    ]
+  },
+  "no_decision": {
+    "NL": "Not on the Zorginstituut list of medicines in the lock (checked 30 Dec 2026). Other Dutch reimbursement decisions not checked yet."
+  }
+}

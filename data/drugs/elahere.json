@@ -1,0 +1,148 @@
+{
+  "id": "elahere",
+  "brand": "Elahere",
+  "inn": "mirvetuximab soravtansine",
+  "company": "AbbVie Deutschland GmbH & Co. KG",
+  "therapy_area": "Oncology",
+  "disease_area": "Gynaecological cancers",
+  "condition": "Ovarian, fallopian tube or primary peritoneal cancer",
+  "indication_tracked": "Monotherapy for adults with FRα-positive, platinum-resistant high-grade serous epithelial ovarian, fallopian tube or primary peritoneal cancer after one to three prior systemic regimens",
+  "indication_source": "Short summary of the EMA therapeutic indication – see the EMA page for the official wording",
+  "last_checked": "2026-12-30",
+  "countries_checked": true,
+  "eu": {
+    "ema_status": "Authorised",
+    "flags": [
+      "Orphan medicine"
+    ],
+    "initial_authorisation": "2024-11-14",
+    "indication_authorisation": "2024-11-14",
+    "chmp_opinion_indication": "2024-09-19",
+    "jca": null,
+    "jca_note": "No EU Joint Clinical Assessment: authorised before the EU HTA Regulation applied (12 January 2025).",
+    "epar_summary": "",
+    "epar_summary_note": "Official EMA overview text goes here, copied word for word. Run scripts/fetch_ema_overview.py to fill it automatically.",
+    "epar_summary_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elahere",
+    "epar_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elahere"
+  },
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA (assessment by IQWiG)",
+      "decision_date": "2026-07-16",
+      "outcome_short": "Indication (Hinweis) of a considerable added benefit",
+      "opinion": "Re-assessment after the orphan-drug revenue threshold was exceeded: indication (Hinweis) of a considerable added benefit versus paclitaxel, pegylated liposomal doxorubicin or topotecan (MIRASOL trial).",
+      "comparator": "Paclitaxel, pegylated liposomal doxorubicin or topotecan (± bevacizumab)",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA decision, 16 Jul 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7920/2026-07-16_AM-RL-XII_Mirvetuximab-Soravtansin_D-1291.pdf"
+        },
+        {
+          "label": "First G-BA decision (orphan), 5 Jun 2025",
+          "url": "https://www.g-ba.de/downloads/39-261-7241/2025-06-05_AM-RL-XII_Mirvetuximab-Soravtansin_D-1131.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€245,200.10 per patient per year",
+        "value_short": "€245,200.10 / year",
+        "type": "Annual therapy cost in the G-BA decision (after statutory discounts)",
+        "date": "2026-07-16",
+        "source": "G-BA decision of 16 Jul 2026",
+        "source_url": "https://www.g-ba.de/downloads/39-261-7920/2026-07-16_AM-RL-XII_Mirvetuximab-Soravtansin_D-1291.pdf",
+        "note": ""
+      }
+    },
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2026-07-08",
+      "outcome_short": "SMR important · ASMR IV",
+      "opinion": "Favourable opinion for reimbursement; SMR important; ASMR IV (minor) versus single-agent chemotherapy. Earlier opinion of 9 Apr 2025 limited the place in therapy to tumours with high FRα expression.",
+      "comparator": "Single-agent chemotherapy",
+      "reimbursement": "Favourable opinion for reimbursement.",
+      "documents": [
+        {
+          "label": "HAS opinion page (2026)",
+          "url": "https://www.has-sante.fr/jcms/p_4174812/fr/elahere-mirvetuximab-soravtansine-cancer-de-l-ovaire"
+        },
+        {
+          "label": "Opinion CT-21204 (Apr 2025)",
+          "url": "https://www.has-sante.fr/upload/docs/evamed/CT-21204_ELAHERE_PIC_INS_AvisDef_CT21204.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Official price not added yet."
+      }
+    },
+    "IT": {
+      "hta_body": "AIFA",
+      "decision_date": "2026-06-25",
+      "outcome_short": "Class H · innovative · AIFA registry",
+      "opinion": "Class H with AIFA monitoring registry (Determina PRES/851/2026, notice in Gazzetta Ufficiale n. 145 of 25 Jun 2026); listed as innovative (AIFA list at 30 Jun 2026).",
+      "comparator": "",
+      "reimbursement": "Class H; reimbursable from 26 Jun 2026 through the AIFA registry.",
+      "documents": [
+        {
+          "label": "AIFA Determina PRES/851/2026",
+          "url": "https://www.aifa.gov.it/documents/20142/847786/Determina_PRES-851-2026_ELAHERE.pdf"
+        },
+        {
+          "label": "AIFA registry activation",
+          "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-elahere"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Price from the AIFA determina not added yet."
+      }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2026-09-23",
+      "outcome_short": "Not funded · appeal rejected",
+      "opinion": "The pricing committee (CIPM) rejected the company's appeal on 23 Sep 2026, citing budget impact.",
+      "comparator": "",
+      "reimbursement": "Not funded by the national health system (SNS).",
+      "documents": [
+        {
+          "label": "CIPM decisions, session 274 (23 Sep 2026)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_274_.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "status_label": "No price: not funded",
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": ""
+      }
+    }
+  },
+  "pending": {
+    "NL": "In the lock, so not covered by basic health insurance while it is assessed and the price is negotiated (Zorginstituut list, checked 30 Dec 2026)."
+  },
+  "pending_docs": {
+    "NL": [
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
+      }
+    ]
+  },
+  "no_decision": {}
+}

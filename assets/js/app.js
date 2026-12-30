@@ -27,15 +27,17 @@
   }
   async function load() {
     if (window.HTA_DATA) { Object.assign(state, window.HTA_DATA); return; } // preview build
-    const [countries, ids, news, jca] = await Promise.all([
+    const [countries, ids, news, jca, jcaCases] = await Promise.all([
       getJSON("data/countries.json"),
       getJSON("data/drugs/index.json"),
       getJSON("data/news.json").catch(() => ({ items: [] })),
       getJSON("data/jca.json").catch(() => null),
+      getJSON("data/jca_cases.json").catch(() => null),
     ]);
     state.countries = countries;
     state.news = news;
     state.jca = jca;
+    state.jcaCases = jcaCases;
     state.drugs = await Promise.all(ids.map((id) => getJSON("data/drugs/" + id + ".json")));
   }
 
@@ -367,7 +369,7 @@
     const company = (r) => "</td><td>" + (r.company ? ext(r.company_url, r.company) : '<span class="muted">Not found</span>');
     const yes = (v) => (v === "Y" ? ' <span class="pill grey">Orphan</span>' : "");
     const done = j.completed.slice().sort((a, b) => b.published.localeCompare(a.published)).map((r) =>
-      "<tr><td><b>" + esc(r.name) + "</b> (" + esc(r.inn) + ")" + yes(r.orphan) + ours(r.inn) + company(r) + "</td><td>" + esc(r.indication) + "</td><td>" + fmtDate(r.ma_date) + "</td><td>" + fmtDate(r.published) + "</td><td>" + team(r) + '</td><td><ul class="docs"><li>' + ext(r.report_url, "JCA report") + "</li></ul></td></tr>");
+      "<tr><td><b>" + esc(r.name) + "</b> (" + esc(r.inn) + ")" + yes(r.orphan) + ours(r.inn) + company(r) + "</td><td>" + esc(r.indication) + "</td><td>" + fmtDate(r.ma_date) + "</td><td>" + fmtDate(r.published) + "</td><td>" + team(r) + '</td><td><ul class="docs"><li>' + ext(r.report_url, "JCA report") + "</li>" + (caseFor(r.inn) ? '<li><a href="#/jca/' + caseFor(r.inn).id + '"><b>Case study →</b></a></li>' : "") + "</ul></td></tr>");
     const ongoing = j.ongoing.slice().sort((a, b) => b.ema_validation.localeCompare(a.ema_validation)).map((r) =>
       "<tr><td><b>" + esc(r.inn) + "</b>" + yes(r.orphan) + ours(r.inn) + '<br><span class="muted small">' + esc(r.type) + "</span>" + company(r) + "</td><td>" + esc(r.indication) + "</td><td>" + (/^\d{4}-/.test(r.ema_validation) ? fmtDate(r.ema_validation) : esc(r.ema_validation)) + "</td><td>" + team(r) + "</td></tr>");
     const stopped = j.discontinued.map((r) =>
@@ -377,11 +379,75 @@
       "<p>Since 12 January 2025, new cancer medicines and advanced therapies (ATMPs) get one joint clinical assessment for the whole EU, under the HTA Regulation (EU) 2021/2282. " +
       "An HTA body from one country leads it (assessor) with a second one (co-assessor). National bodies then use the report for their own pricing and reimbursement decision.</p>" +
       '<div class="facts"><span class="pill good">' + j.completed.length + ' reports published</span><span class="pill">' + j.ongoing.length + ' ongoing</span><span class="pill warn">' + j.discontinued.length + " stopped</span></div>" +
+      casesOverview() +
       step(1, "Published JCA reports", tbl(["Medicine", "Company", "Indication", "EU approval", "Report published", "Assessed by", "Document"], done)) +
       step(2, "Ongoing JCAs", tbl(["Medicine (INN)", "Company", "Indication (summary)", "EMA validation", "Assessed by"], ongoing)) +
       step(3, "Stopped JCAs", tbl(["Medicine (INN)", "Company", "Indication", "Stopped on", "Reason"], stopped)) +
       '<p class="small muted">Source: ' + ext(j.source_url, j.source) + " (" + ext(j.tracker_url, "Excel tracker") + ", " + ext(j.reports_url, "published reports") + "). Lists as extracted by the Commission on " +
       fmtDate(j.extracted.ongoing) + " (ongoing), " + fmtDate(j.extracted.completed) + " (completed) and " + fmtDate(j.extracted.discontinued) + " (stopped). The Commission's list does not name companies: each company links to our source (EMA where possible, otherwise a company announcement or press report). For ongoing assessments it can be the developer rather than the legal applicant.</p></div>";
+  }
+
+  // ---------- JCA case studies: PICO by PICO, then what each country did ----------
+  function caseFor(inn) {
+    const c = state.jcaCases, n = norm(inn);
+    return c && n ? c.cases.find((x) => norm(x.inn) === n) || null : null;
+  }
+  const PICO_STATUS = { evidence: ["Evidence", "good"], uncertain: ["Uncertain", "warn"], none: ["No evidence", "grey"] };
+  const NAT_STATUS = { decided: ["Decided", "good"], early_access: ["Early access", ""], pending: ["In progress", "warn"], not_found: ["Not started / not found", "grey"] };
+  function natChip(n) {
+    const s = NAT_STATUS[n && n.status] || ["—", "grey"];
+    return '<span class="pill ' + s[1] + '">' + s[0] + "</span>";
+  }
+  function picoCount(c) {
+    const k = { evidence: 0, uncertain: 0, none: 0 };
+    c.picos.forEach((p) => { k[p.status] = (k[p.status] || 0) + 1; });
+    return k;
+  }
+  function casesOverview() {
+    const C = state.jcaCases;
+    if (!C || !C.cases.length) return "";
+    const rows = C.cases.map((c) => {
+      const k = picoCount(c);
+      return '<tr><td><a href="#/jca/' + c.id + '"><b>' + esc(c.brand) + "</b></a> (" + esc(c.inn) + ')<br><span class="muted small">' + esc(c.evidence_base) + "</span></td>" +
+        "<td>" + c.picos.length + ' <span class="muted small">(' + k.evidence + " with evidence, " + k.uncertain + " uncertain, " + k.none + " none)</span></td>" +
+        COUNTRY_ORDER.map((cc) => { const n = c.national[cc]; return "<td>" + natChip(n) + (n && n.status !== "not_found" ? '<br><span class="small">' + esc(n.outcome) + "</span>" : "") + "</td>"; }).join("") +
+        '<td><a href="#/jca/' + c.id + '">Open →</a></td></tr>';
+    }).join("");
+    return step("★", "Case studies: from the JCA to national decisions",
+      '<p>For each published oncology JCA: the PICOs the EU assessors used, what the evidence showed for each one, and what each country decided afterwards, including whether they followed the JCA PICO and why they decided as they did.</p>' +
+      "<table><thead><tr><th>Medicine</th><th>PICOs</th>" + COUNTRY_ORDER.map((cc) => "<th>" + state.countries[cc].flag + " " + esc(state.countries[cc].name) + "</th>").join("") + "<th></th></tr></thead><tbody>" + rows + "</tbody></table>");
+  }
+  function viewJcaCase(app, id) {
+    const C = state.jcaCases, c = C && C.cases.find((x) => x.id === id);
+    if (!c) return viewNotFound(app);
+    const tag = (t) => '<span class="pill grey">' + esc(C.reason_tags[t] || t) + "</span>";
+    const k = picoCount(c);
+    const picoRows = c.picos.map((p) => {
+      const s = PICO_STATUS[p.status] || ["", "grey"];
+      return "<tr><td><b>PICO " + esc(p.n) + "</b></td><td>" + esc(p.population) + "</td><td>" + esc(p.comparator) + "</td><td>" + esc(p.evidence) + '<br><span class="pill ' + s[1] + '">' + s[0] + "</span></td><td>" + esc(p.result) + "</td></tr>";
+    }).join("");
+    const natRows = COUNTRY_ORDER.map((cc) => {
+      const n = c.national[cc] || {};
+      return "<tr><td>" + state.countries[cc].flag + " " + esc(state.countries[cc].name) + '<br><span class="muted small">' + esc(n.body || "") + "</span></td><td>" + natChip(n) + "<br>" + (n.date ? fmtDate(n.date) : "—") + "</td>" +
+        "<td><b>" + esc(n.outcome || "") + "</b>" + (n.detail ? '<br><span class="muted small">' + esc(n.detail) + "</span>" : "") + docsList(n.docs) + "</td>" +
+        "<td>" + (n.pico_use ? esc(n.pico_use) : '<span class="muted">Not known yet</span>') + "</td>" +
+        "<td>" + ((n.reasons || []).length ? '<div class="facts" style="margin:0">' + n.reasons.map(tag).join("") + "</div>" : '<span class="muted">—</span>') + "</td></tr>";
+    }).join("");
+    const drug = state.drugs.find((d) => d.id === c.drug_id);
+    app.innerHTML = '<div class="wrap page"><div class="crumbs"><a href="#/">Home</a> › <a href="#/jca">EU Joint Clinical Assessments</a> › ' + esc(c.brand) + "</div>" +
+      '<h1 class="title">' + esc(c.brand) + ' <span class="muted" style="font-weight:400">(' + esc(c.inn) + ")</span> – JCA case study</h1>" +
+      '<p class="muted">' + esc(c.indication) + "</p>" +
+      '<div class="facts">' + (c.orphan ? '<span class="pill grey">Orphan</span>' : "") + '<span class="pill">Assessor: ' + esc(c.assessor) + '</span><span class="pill">Co-assessor: ' + esc(c.co_assessor) + "</span>" +
+      '<span class="pill good">Endorsed ' + fmtDate(c.endorsed) + '</span><span class="pill good">Published ' + fmtDate(c.published) + "</span>" +
+      (drug ? '<a class="pill" href="#/drug/' + drug.id + '">Drug page →</a>' : "") + "</div>" +
+      step(1, "PICOs in the JCA report and what the evidence showed",
+        '<p class="small"><b>' + c.picos.length + " PICO" + (c.picos.length === 1 ? "" : "s") + "</b>: " + k.evidence + " with usable evidence, " + k.uncertain + " uncertain, " + k.none + " with no evidence. Evidence base: " + esc(c.evidence_base) + ".</p>" +
+        "<table><thead><tr><th>PICO</th><th>Population</th><th>Comparator</th><th>Evidence</th><th>Main results</th></tr></thead><tbody>" + picoRows + "</tbody></table>" +
+        '<p class="small" style="margin-top:12px"><b>Main uncertainties named by the assessors</b></p><ul class="docs">' + c.uncertainties.map((u) => "<li>" + esc(u) + "</li>").join("") + "</ul>" +
+        '<ul class="docs">' + c.docs.map((d) => "<li>" + ext(d.url, d.label) + "</li>").join("") + "</ul>") +
+      step(2, "What each country did after the JCA",
+        "<table><thead><tr><th>Country</th><th>Status</th><th>Outcome and documents</th><th>JCA PICO used?</th><th>Reasons</th></tr></thead><tbody>" + natRows + "</tbody></table>") +
+      '<p class="small muted">Results are summarised from the official JCA report and national documents; always check the linked original. The JCA gives no value judgement: each country decides on benefit, price and reimbursement itself. ' + esc(C.note) + "</p></div>";
   }
 
   function docsList(docs) {
@@ -449,7 +515,7 @@
       "<h1 class=\"title\">" + esc(d.brand) + ' <span class="muted" style="font-weight:400">(' + esc(d.inn) + ")</span></h1>" +
       '<p class="muted">' + esc(d.condition) + " · " + esc(d.company) + "</p>" +
       '<div class="facts"><span class="pill">' + esc(d.therapy_area) + '</span><span class="pill">' + esc(d.disease_area) + '</span><span class="pill good">EU authorised ' + fmtDate(eu.initial_authorisation) + "</span>" +
-      (jcaMatch(d.inn) ? '<a class="pill" href="#/jca">EU JCA: ' + jcaMatch(d.inn).status + "</a>" : eu.jca ? '<span class="pill">JCA: ' + esc(eu.jca) + "</span>" : '<span class="pill grey">Not on the EU JCA list</span>') +
+      (jcaMatch(d.inn) ? '<a class="pill" href="' + (caseFor(d.inn) ? "#/jca/" + caseFor(d.inn).id : "#/jca") + '">EU JCA: ' + jcaMatch(d.inn).status + (caseFor(d.inn) ? " · case study" : "") + "</a>" : eu.jca ? '<span class="pill">JCA: ' + esc(eu.jca) + "</span>" : '<span class="pill grey">Not on the EU JCA list</span>') +
       (eu.flags || []).map((f) => '<span class="pill grey">' + esc(f) + "</span>").join("") +
       (eu.ema_status && eu.ema_status !== "Authorised" ? '<span class="pill warn">EU status: ' + esc(eu.ema_status) + "</span>" : "") + "</div>" +
       '<p class="small"><strong>Indication tracked:</strong> ' + esc(d.indication_tracked) + " (EU authorised " + fmtDate(eu.indication_authorisation) + ")" +
@@ -494,6 +560,7 @@
     else if (parts[0] === "drugs") viewDrugs(app, parts[1]);
     else if (parts[0] === "countries") viewCountries(app);
     else if (parts[0] === "about") viewAbout(app);
+    else if (parts[0] === "jca" && parts[1]) viewJcaCase(app, parts[1]);
     else if (parts[0] === "jca") viewJca(app);
     else viewHome(app);
   }

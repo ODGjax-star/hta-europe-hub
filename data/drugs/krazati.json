@@ -1,0 +1,87 @@
+{
+  "id": "krazati",
+  "brand": "Krazati",
+  "inn": "adagrasib",
+  "company": "Bristol-Myers Squibb Pharma EEIG",
+  "therapy_area": "Oncology",
+  "disease_area": "Lung cancer",
+  "condition": "Carcinoma, Non-Small-Cell Lung",
+  "indication_tracked": "Monotherapy for adults with advanced NSCLC with a KRAS G12C mutation whose disease progressed after at least one prior systemic therapy",
+  "indication_source": "Short summary of the EMA therapeutic indication – see the EMA page for the official wording",
+  "last_checked": "2026-12-30",
+  "countries_checked": true,
+  "eu": {
+    "ema_status": "Authorised",
+    "flags": [
+      "Conditional approval"
+    ],
+    "initial_authorisation": "2024-01-05",
+    "indication_authorisation": "2024-01-05",
+    "chmp_opinion_indication": "2023-11-09",
+    "jca": null,
+    "jca_note": "No EU Joint Clinical Assessment: authorised before the EU HTA Regulation applied (12 January 2025).",
+    "epar_summary": "",
+    "epar_summary_note": "Official EMA overview text goes here, copied word for word. Run scripts/fetch_ema_overview.py to fill it automatically.",
+    "epar_summary_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/krazati",
+    "epar_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/krazati"
+  },
+  "countries": {
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2025-03-12",
+      "outcome_short": "SMR low · ASMR V",
+      "opinion": "Favourable opinion for reimbursement. SMR low (faible). ASMR V: no clinical added value versus docetaxel. HAS regretted the lack of robust quality-of-life data.",
+      "comparator": "Docetaxel",
+      "reimbursement": "Favourable opinion for reimbursement (first listing).",
+      "documents": [
+        {
+          "label": "HAS opinion page",
+          "url": "https://www.has-sante.fr/jcms/p_3597606/fr/krazati-adagrasib-cancer-bronchique-non-a-petites-cellules-avance-cbnpc"
+        },
+        {
+          "label": "Full opinion CT-21134",
+          "url": "https://www.has-sante.fr/upload/docs/evamed/CT-21134_KRAZATI_PIC_INS_AvisDef_CT21134.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Official price not added yet."
+      }
+    },
+    "IT": {
+      "hta_body": "AIFA",
+      "decision_date": "2025-10-21",
+      "outcome_short": "Reimbursed · AIFA registry",
+      "opinion": "Admitted to reimbursement with an AIFA monitoring registry (Determina PRES/1317/2025, notice in Gazzetta Ufficiale n. 245 of 21 Oct 2025).",
+      "comparator": "",
+      "reimbursement": "Reimbursed from 22 Oct 2025 through the AIFA monitoring registry. Class and price to be added from the determina.",
+      "documents": [
+        {
+          "label": "AIFA registry activation, 22 Oct 2025",
+          "url": "https://www.aifa.gov.it/-/attivazione-web-ed-aggiornamento-registri-di-monitoraggio-krazati"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Price from the AIFA determina not added yet."
+      }
+    }
+  },
+  "no_decision": {
+    "DE": "No G-BA benefit assessment found (searched 14 Dec 2026).",
+    "ES": "No funding decision found in the CIPM documents searched (30 Dec 2026).",
+    "NL": "Not on the Zorginstituut list of medicines in the lock (checked 30 Dec 2026). Other Dutch reimbursement decisions not checked yet."
+  },
+  "pending": {},
+  "pending_docs": {}
+}

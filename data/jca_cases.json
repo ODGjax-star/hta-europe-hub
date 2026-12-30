@@ -1,0 +1,632 @@
+{
+  "note": "JCA case studies: what the EU joint clinical assessment found per PICO, and what each country did next. Facts are taken from the official JCA reports (European Commission) and the national HTA documents linked on each line. Results are summarised, not copied. Checked 30 Dec 2026 for Germany and Zepzelca in France, 14–15 Dec 2026 for the rest.",
+  "reason_tags": {
+    "modest_pfs": "Modest PFS benefit",
+    "os_uncertain": "OS benefit attenuated or immature",
+    "qol_weak": "Quality-of-life evidence weak",
+    "toxicity": "Higher toxicity",
+    "alternatives": "Alternatives available",
+    "single_arm": "Single-arm evidence only",
+    "itc_unreliable": "Indirect comparison unreliable",
+    "pico_no_evidence": "No evidence for some PICOs",
+    "unmet_need": "Unmet medical need recognised",
+    "jca_too_late": "JCA report came after the national deadline",
+    "budget_impact": "Budget impact"
+  },
+  "cases": [
+    {
+      "id": "zepzelca",
+      "drug_id": "zepzelca",
+      "brand": "Zepzelca",
+      "inn": "lurbinectedin",
+      "indication": "Maintenance treatment, with atezolizumab, of adults with extensive-stage small cell lung cancer whose disease has not progressed after first-line atezolizumab, carboplatin and etoposide",
+      "orphan": true,
+      "assessor": "IQWiG, Germany",
+      "co_assessor": "INFARMED, Portugal",
+      "endorsed": "2026-06-22",
+      "published": "2026-07-08",
+      "docs": [
+        {
+          "label": "JCA report",
+          "url": "https://health.ec.europa.eu/document/download/3e0c8eac-10fd-4573-84e8-19cdf9efb384_en?filename=hta_jca_mp_202416_lurbinectedin_report_en.pdf"
+        },
+        {
+          "label": "JCA summary report",
+          "url": "https://health.ec.europa.eu/document/download/8ebad6ee-a657-46cf-9fb1-2897c9abba88_en?filename=hta_jca_mp_202416_lurbinectedin_summary_report_en.pdf"
+        },
+        {
+          "label": "Commission page",
+          "url": "https://health.ec.europa.eu/publications/joint-clinical-assessment-report-lurbinectedin-zepzelca_en"
+        }
+      ],
+      "evidence_base": "One open-label randomised trial (IMforte), direct comparison",
+      "picos": [
+        {
+          "n": "1",
+          "population": "Full indication",
+          "comparator": "Atezolizumab alone",
+          "evidence": "Direct (IMforte RCT)",
+          "status": "evidence",
+          "result": "OS: HR 0.81 (95% CI 0.65–1.01), not significant at the last data cut (it was significant at the earlier cut). PFS: HR 0.56 (0.46–0.69), median 5.55 vs 2.73 months. HRQoL: disadvantages for the combination on physical and role functioning and on nausea/vomiting; high risk of bias. Safety: more severe and serious adverse events (serious AEs HR 1.77)."
+        }
+      ],
+      "uncertainties": [
+        "p-values at the last data cut are nominal (no formal testing)",
+        "Patients with ECOG ≥2 or CNS metastases were excluded",
+        "HRQoL and safety follow-up stopped at end of treatment",
+        "Open-label design and low, unbalanced questionnaire return"
+      ],
+      "national": {
+        "FR": {
+          "body": "HAS – Transparency Committee",
+          "status": "decided",
+          "date": "2026-12-02",
+          "outcome": "SMR insufficient – not recommended for reimbursement",
+          "pico_use": "Accepted: HAS states that JCA PICO 1 matches the indication it assessed. Same comparator (atezolizumab alone); durvalumab and serplulimab not retained as comparators.",
+          "reasons": [
+            "modest_pfs",
+            "os_uncertain",
+            "qol_weak",
+            "toxicity",
+            "alternatives"
+          ],
+          "detail": "Before this, two early-access requests were refused (23 Apr and 17 Sep 2026). Opinion published 11 Dec 2026.",
+          "docs": [
+            {
+              "label": "HAS opinion page (2 Dec 2026)",
+              "url": "https://has-sante.fr/jcms/p_4632469/fr/zepzelca-lurbinectedine-cancer-du-poumon-a-petites-cellules-de-stade-etendu-cppc-se"
+            },
+            {
+              "label": "Full opinion CT-21907",
+              "url": "https://www.has-sante.fr/upload/docs/evamed/CT-21907_ZEPZELCA_PIC_INS_AvisDef_CT21907.pdf"
+            },
+            {
+              "label": "Early access refused, 17 Sep 2026",
+              "url": "https://www.has-sante.fr/jcms/p_4487242/fr/decision-n-2026-0166/dc/sem-du-17-septembre-2026-du-college-de-la-haute-autorite-de-sante-portant-refus-d-acces-precoce-de-la-specialite-zepzelca-lurbinectedine"
+            }
+          ]
+        },
+        "DE": {
+          "body": "G-BA",
+          "status": "decided",
+          "date": "2026-12-17",
+          "outcome": "Hint of a non-quantifiable added benefit (orphan drug)",
+          "pico_use": "No comparator was set, because Zepzelca is an orphan drug. The assessment rests on the same trial as the JCA (IMforte).",
+          "reasons": [
+            "os_uncertain",
+            "qol_weak",
+            "toxicity"
+          ],
+          "detail": "The JCA reported the EORTC symptom and quality-of-life results; G-BA judged them not assessable, because observation times and questionnaire return rates differed between the groups.",
+          "docs": [
+            {
+              "label": "G-BA decision, 17 Dec 2026",
+              "url": "https://www.g-ba.de/downloads/39-261-8200/2026-12-17_AM-RL-XII_Lurbinectedin_D-1346.pdf"
+            },
+            {
+              "label": "G-BA reasons (Tragende Gründe)",
+              "url": "https://www.g-ba.de/downloads/40-268-13239/2026-12-17_AM-RL-XII_Lurbinectedin_D-1346_TrG.pdf"
+            }
+          ]
+        },
+        "IT": {
+          "body": "AIFA",
+          "status": "pending",
+          "outcome": "Class C(nn) since Aug 2026: authorised but not yet assessed for reimbursement",
+          "pico_use": "",
+          "reasons": [],
+          "docs": [
+            {
+              "label": "AIFA Determina 1131/2026 (Gazzetta Ufficiale 24 Aug 2026)",
+              "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-08-24&atto.codiceRedazionale=26A04262"
+            }
+          ]
+        },
+        "ES": {
+          "body": "Ministry of Health / AEMPS",
+          "status": "decided",
+          "date": "2026-11-18",
+          "outcome": "Not funded – appeal rejected",
+          "detail": "First refusal on 21 Oct 2026. Final from 1 Jan 2027.",
+          "pico_use": "AEMPS compared with atezolizumab alone, the same comparator as JCA PICO 1.",
+          "reasons": [
+            "budget_impact"
+          ],
+          "docs": [
+            {
+              "label": "AEMPS national comparative assessment IEC-001 (10 Nov 2026)",
+              "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IEC-001-Zepzelca-lurbinectedina.pdf"
+            },
+            {
+              "label": "CIPM decisions, session 275 (21 Oct 2026)",
+              "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_275_.pdf"
+            },
+            {
+              "label": "CIPM decisions, session 276 (18 Nov 2026)",
+              "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_276.pdf"
+            },
+            {
+              "label": "BIFIMED: financing status by indication",
+              "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=770721"
+            }
+          ]
+        },
+        "NL": {
+          "body": "Ministry of Health / Zorginstituut",
+          "status": "pending",
+          "outcome": "Placed in the lock on 10 Jun 2026, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026).",
+          "pico_use": "",
+          "reasons": [],
+          "docs": [
+            {
+              "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+              "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+            },
+            {
+              "label": "Zorginstituut: medicines currently in the lock",
+              "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "imdylltra",
+      "drug_id": "imdylltra",
+      "brand": "Imdylltra",
+      "inn": "tarlatamab",
+      "indication": "Adults with extensive-stage small cell lung cancer whose disease progressed on or after platinum-based chemotherapy",
+      "orphan": true,
+      "assessor": "IQWiG, Germany",
+      "co_assessor": "National Centre for Public Health and Pharmacy, Hungary",
+      "endorsed": "2026-06-22",
+      "published": "2026-07-08",
+      "docs": [
+        {
+          "label": "JCA report",
+          "url": "https://health.ec.europa.eu/document/download/ddff70a2-7bf7-4727-ac83-35a0c37dc0a5_en?filename=hta_jca_mp_202417_tarlatamab_report_en_0.pdf"
+        },
+        {
+          "label": "JCA summary report",
+          "url": "https://health.ec.europa.eu/document/download/3d128877-e497-42e8-99e4-7a29f1f73061_en?filename=hta_jca_mp_202417_tarlatamab_summary-report_en.pdf"
+        },
+        {
+          "label": "Commission page",
+          "url": "https://health.ec.europa.eu/publications/joint-clinical-assessment-report-tarlatamab-imdylltra_en"
+        }
+      ],
+      "evidence_base": "One open-label RCT vs topotecan (DeLLphi-304) plus indirect comparisons for other comparators",
+      "picos": [
+        {
+          "n": "1",
+          "population": "A: platinum-resistant (TFI <3 months)",
+          "comparator": "Topotecan",
+          "evidence": "Direct (DeLLphi-304 subgroup)",
+          "status": "evidence",
+          "result": "OS: HR 0.49 (0.33–0.73), favours tarlatamab. PFS not significant. Fewer grade ≥3 adverse events."
+        },
+        {
+          "n": "2",
+          "population": "A: platinum-resistant",
+          "comparator": "CAV",
+          "evidence": "Unanchored MAIC",
+          "status": "uncertain",
+          "result": "OS: HR 0.48 (0.32–0.70) in the base case; PFS not significant; no safety data. Large residual confounding (4 of 10 covariates adjusted)."
+        },
+        {
+          "n": "3",
+          "population": "B: platinum-sensitive (TFI ≥3 months)",
+          "comparator": "Platinum retreatment + etoposide",
+          "evidence": "NMA / Bucher indirect comparison",
+          "status": "uncertain",
+          "result": "OS: HR 0.61 (0.39–0.95); PFS and response not significant; no safety data. Certainty rated very low."
+        },
+        {
+          "n": "4",
+          "population": "B: platinum-sensitive",
+          "comparator": "Topotecan",
+          "evidence": "Direct (DeLLphi-304)",
+          "status": "evidence",
+          "result": "OS: HR 0.63 (0.42–0.95), favours tarlatamab. PFS not significant. Fewer grade ≥3 adverse events."
+        },
+        {
+          "n": "5",
+          "population": "B: platinum-sensitive",
+          "comparator": "CAV",
+          "evidence": "Bayesian NMA",
+          "status": "uncertain",
+          "result": "No statistically significant differences (OS HR 0.65, 0.40–1.08). Certainty rated very low."
+        },
+        {
+          "n": "6",
+          "population": "C: not suitable for platinum retreatment (RFI ≤6 months)",
+          "comparator": "Topotecan or CAV",
+          "evidence": "Direct (DeLLphi-304)",
+          "status": "evidence",
+          "result": "OS: median 11.2 vs 6.4 months, HR 0.58 (0.43–0.79). PFS HR 0.77. Symptoms (dyspnoea, cough) favour tarlatamab. Grade ≥3 AEs 53% vs 81%."
+        },
+        {
+          "n": "7",
+          "population": "D: suitable for platinum retreatment (RFI >6 months)",
+          "comparator": "Platinum + etoposide",
+          "evidence": "Bucher indirect comparison (PFS only)",
+          "status": "uncertain",
+          "result": "Only PFS available; the assessors say these results should not be regarded as reliable for relative effectiveness."
+        }
+      ],
+      "uncertainties": [
+        "Open-label trial; PFS and response investigator-assessed",
+        "Subsequent therapies differ between arms and data are missing",
+        "No safety results for the indirect comparisons (PICOs 2, 3, 5)",
+        "Indirect comparisons have similarity problems and no closed loops"
+      ],
+      "national": {
+        "FR": {
+          "body": "HAS",
+          "status": "early_access",
+          "date": "2026-06-18",
+          "outcome": "Early access granted – only for patients not eligible for platinum retreatment",
+          "pico_use": "Early access was decided before the JCA report was published. It covers only part of the label, the population where HAS found no appropriate treatment. This is close to JCA population C (PICO 6), the one with direct RCT evidence.",
+          "reasons": [
+            "unmet_need"
+          ],
+          "detail": "No reimbursement (inscription) opinion found yet.",
+          "docs": [
+            {
+              "label": "HAS early access decision, 18 Jun 2026",
+              "url": "https://has-sante.fr/jcms/p_4099837/fr/decision-n-2026-0102/dc/sem-du-18-juin-2026-du-college-de-la-haute-autorite-de-sante-portant-autorisation-d-acces-precoce-de-la-specialite-imdylltra-tarlatamab"
+            },
+            {
+              "label": "Decision and CT opinion (PDF)",
+              "url": "https://www.has-sante.fr/upload/docs/application/pdf/2026-06/dir2/imdylltra_decision_et_avisct_ap579.pdf"
+            }
+          ]
+        },
+        "DE": {
+          "body": "G-BA",
+          "status": "pending",
+          "outcome": "Orphan-drug assessment stopped on 17 Dec 2026: sales passed the €30 million threshold. A full dossier against a comparator will be requested",
+          "pico_use": "",
+          "reasons": [],
+          "docs": [
+            {
+              "label": "G-BA decision to stop, 17 Dec 2026",
+              "url": "https://www.g-ba.de/downloads/39-261-8197/2026-12-17_AM-RL-XII_Tarlatamab_D-1340_Einstellung.pdf"
+            },
+            {
+              "label": "G-BA procedure page",
+              "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1367/"
+            },
+            {
+              "label": "G-BA benefit assessment, 1 Oct 2026",
+              "url": "https://www.g-ba.de/downloads/92-975-10059/2026-10-01_Nutzenbewertung-GBA_Tarlatamab_D-1340.pdf"
+            }
+          ]
+        },
+        "IT": {
+          "body": "AIFA",
+          "status": "pending",
+          "outcome": "Class C(nn) since Aug 2026: authorised but not yet assessed for reimbursement",
+          "pico_use": "",
+          "reasons": [],
+          "docs": [
+            {
+              "label": "AIFA Determina 1129/2026",
+              "url": "https://www.aifa.gov.it/documents/20142/4011501/Determina-Pres-1129-2026_IMDYLLTRA.pdf"
+            }
+          ]
+        },
+        "ES": {
+          "body": "Ministry of Health / AEMPS",
+          "status": "pending",
+          "outcome": "Funding request under study (BIFIMED, checked 15 Dec 2026). The AEMPS national comparative assessment of 18 Dec 2026 considers Imdylltra preferable to each comparator assessed, with high uncertainty where the evidence is indirect.",
+          "pico_use": "",
+          "reasons": [],
+          "docs": [
+            {
+              "label": "AEMPS national comparative assessment IECC-002 (18 Dec 2026)",
+              "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IECC-002-tarlatamab-imdylltra.pdf"
+            },
+            {
+              "label": "BIFIMED: financing status by indication",
+              "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=770969"
+            }
+          ]
+        },
+        "NL": {
+          "body": "Ministry of Health / Zorginstituut",
+          "status": "pending",
+          "outcome": "Placed in the lock on 10 Jun 2026, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026).",
+          "pico_use": "",
+          "reasons": [],
+          "docs": [
+            {
+              "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+              "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+            },
+            {
+              "label": "Zorginstituut: medicines currently in the lock",
+              "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ojemda",
+      "drug_id": "ojemda",
+      "brand": "Ojemda",
+      "inn": "tovorafenib",
+      "indication": "Patients aged 6 months and older with paediatric low-grade glioma with a BRAF fusion/rearrangement or BRAF V600 mutation, after at least one prior systemic therapy",
+      "orphan": true,
+      "assessor": "NCPE, Ireland",
+      "co_assessor": "IQWiG, Germany",
+      "endorsed": "2026-04-30",
+      "published": "2026-06-09",
+      "docs": [
+        {
+          "label": "JCA report",
+          "url": "https://health.ec.europa.eu/document/download/395c2ba0-849a-4f3b-9251-aa2495b3efd7_en?filename=hta_jca_mp_202406_tovorafenib_report_en.pdf"
+        },
+        {
+          "label": "JCA summary report",
+          "url": "https://health.ec.europa.eu/document/download/1aa5dab6-6c43-4692-91b9-c50e96a6679a_en?filename=hta_jca_mp_202406_tovorafenib_summary-report_en.pdf"
+        },
+        {
+          "label": "Commission page",
+          "url": "https://health.ec.europa.eu/publications/joint-clinical-assessment-report-tovorafenib-ojemda_en"
+        }
+      ],
+      "evidence_base": "One single-arm study (FIREFLY-1); no randomised or anchored comparison",
+      "picos": [
+        {
+          "n": "1–4",
+          "population": "Full indication",
+          "comparator": "Individualised treatment; carboplatin + vincristine; vinblastine",
+          "evidence": "None",
+          "status": "none",
+          "result": "No comparator data, so no comparison possible. An attempt at an external control failed."
+        },
+        {
+          "n": "5",
+          "population": "BRAF V600E, older than 1 year",
+          "comparator": "Dabrafenib + trametinib",
+          "evidence": "Unanchored MAIC (very small subgroups)",
+          "status": "uncertain",
+          "result": "Assessed, but the assessors found major uncertainties in the relative effectiveness results."
+        },
+        {
+          "n": "6",
+          "population": "BRAF V600E, older than 1 year",
+          "comparator": "Individualised treatment",
+          "evidence": "None",
+          "status": "none",
+          "result": "No comparison possible."
+        },
+        {
+          "n": "7",
+          "population": "BRAF fusion/rearrangement or non-V600E",
+          "comparator": "Trametinib",
+          "evidence": "Not assessed",
+          "status": "none",
+          "result": "Not assessed: comparator study (TRAM-01) only available as conference abstracts."
+        },
+        {
+          "n": "8",
+          "population": "BRAF fusion/rearrangement or non-V600E",
+          "comparator": "Individualised treatment",
+          "evidence": "None",
+          "status": "none",
+          "result": "No comparison possible."
+        }
+      ],
+      "uncertainties": [
+        "Unanchored comparison assumptions",
+        "Different tumour response criteria between studies",
+        "Very small subgroups (13 and 9 patients)",
+        "3-year FIREFLY-1 data not included"
+      ],
+      "national": {
+        "DE": {
+          "body": "G-BA",
+          "status": "decided",
+          "date": "2026-11-05",
+          "outcome": "Hint of a non-quantifiable added benefit (orphan drug)",
+          "pico_use": "Not used: the JCA report came out after the German deadline (15 May 2026), so it was not the basis of the assessment. As an orphan drug, G-BA set no comparator. The company's indirect comparisons from the EU dossier were shown for information only.",
+          "reasons": [
+            "single_arm",
+            "jca_too_late"
+          ],
+          "detail": "Conditional EU authorisation; further evidence expected.",
+          "docs": [
+            {
+              "label": "G-BA decision, justification (EN), 5 Nov 2026",
+              "url": "https://www.g-ba.de/downloads/40-1465-13079/2026-11-05_AM-RL-XII_Tovorafenib_D-1319_TrG_EN.pdf"
+            }
+          ]
+        },
+        "FR": {
+          "body": "HAS",
+          "status": "early_access",
+          "date": "2026-07-02",
+          "outcome": "Early access granted – only for patients previously treated with, or not eligible for, dabrafenib + trametinib",
+          "pico_use": "Narrower than the label. The restriction follows the same split as JCA PICO 5: where dabrafenib + trametinib is an option, it comes first.",
+          "reasons": [
+            "unmet_need"
+          ],
+          "detail": "No reimbursement (inscription) opinion found yet.",
+          "docs": [
+            {
+              "label": "HAS early access decision, 2 Jul 2026",
+              "url": "https://www.has-sante.fr/jcms/p_4214271/fr/decision-n2026-0117/dc/sem-du-2-juillet-2026-du-college-de-la-haute-autorite-de-sante-portant-autorisation-d-acces-precoce-de-la-specialite-ojemda-tovorafenib"
+            }
+          ]
+        },
+        "IT": {
+          "body": "AIFA",
+          "status": "pending",
+          "outcome": "Class C(nn) since 9 Aug 2026: authorised in Italy but not yet reimbursed (price and reimbursement negotiation with AIFA). Determina 1021/2026.",
+          "pico_use": "",
+          "reasons": [],
+          "docs": [
+            {
+              "label": "AIFA Determina Pres. 1021/2026",
+              "url": "https://www.aifa.gov.it/documents/20142/3899801/Determina-Pres-1021-2026_OJEMDA.pdf"
+            },
+            {
+              "label": "AIFA news on the first JCA report",
+              "url": "https://www.aifa.gov.it/-/pubblicato-il-primo-report-europeo-di-joint-clinical-assessment"
+            }
+          ]
+        },
+        "ES": {
+          "body": "Ministry of Health / AEMPS",
+          "status": "not_found",
+          "outcome": "No entry in the Spanish financing database (BIFIMED) and no AEMPS positioning report found (checked 15 Dec 2026).",
+          "pico_use": "",
+          "reasons": [],
+          "docs": []
+        },
+        "NL": {
+          "body": "Ministry of Health / Zorginstituut",
+          "status": "pending",
+          "outcome": "Placed in the lock on 28 Apr 2026, so not covered by basic health insurance while it is assessed and the price is negotiated. No Zorginstituut advice yet (Ministry dashboard, updated 1 Dec 2026).",
+          "pico_use": "",
+          "reasons": [],
+          "docs": [
+            {
+              "label": "Ministry dashboard of lock medicines (Farmatec, updated 1 Dec 2026)",
+              "url": "https://www.farmatec.nl/prijsvorming/dashboard-doorlooptijden-geneesmiddelen"
+            },
+            {
+              "label": "Zorginstituut: medicines currently in the lock",
+              "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "etcamah",
+      "drug_id": "etcamah",
+      "brand": "Etcamah",
+      "inn": "camizestrant",
+      "indication": "With a CDK4/6 inhibitor, adults with ER+/HER2- locally advanced or metastatic breast cancer with an ESR1 mutation found during first-line endocrine therapy + CDK4/6 inhibitor, without progression",
+      "orphan": false,
+      "assessor": "Federation of Social Insurances, Austria",
+      "co_assessor": "INAMI-RIZIV, Belgium",
+      "endorsed": "2026-08-19",
+      "published": "2026-11-06",
+      "docs": [
+        {
+          "label": "JCA report",
+          "url": "https://health.ec.europa.eu/document/download/4996ae64-1901-4fe7-b72b-f5d0dabdb2e2_en?filename=hta_jca_mp_202414_camizestrant_report_en.pdf"
+        },
+        {
+          "label": "JCA summary report",
+          "url": "https://health.ec.europa.eu/document/download/eb0c1717-e076-458e-a17c-1db044afe0fe_en?filename=hta_jca_mp_202414_camizestrant_summary-report_en.pdf"
+        },
+        {
+          "label": "Commission page",
+          "url": "https://health.ec.europa.eu/publications/joint-clinical-assessment-report-camizestrant-etcamah_en"
+        }
+      ],
+      "evidence_base": "One double-blind RCT (SERENA-6); no indirect comparison submitted",
+      "picos": [
+        {
+          "n": "1",
+          "population": "Full indication",
+          "comparator": "CDK4/6 inhibitor + non-steroidal aromatase inhibitor",
+          "evidence": "Direct (SERENA-6 RCT)",
+          "status": "evidence",
+          "result": "PFS: HR 0.45 (0.34–0.59), median 16.8 vs 9.2 months. PFS2: HR 0.63. OS immature: HR 0.87 (0.57–1.30). HRQoL not assessed (missing data, methods). More grade ≥3 AEs (64.5% vs 52.9%)."
+        },
+        {
+          "n": "2",
+          "population": "Full indication",
+          "comparator": "CDK4/6 inhibitor + fulvestrant",
+          "evidence": "None",
+          "status": "none",
+          "result": "No evidence; assessors agreed no studies exist."
+        },
+        {
+          "n": "3",
+          "population": "Full indication",
+          "comparator": "Aromatase inhibitor alone",
+          "evidence": "None",
+          "status": "none",
+          "result": "No evidence found in the assessors' search."
+        },
+        {
+          "n": "6",
+          "population": "Women",
+          "comparator": "CDK4/6 inhibitor + AI or fulvestrant",
+          "evidence": "From PICO 1",
+          "status": "evidence",
+          "result": "No separate analysis; PICO 1 data used (312 of 315 patients were women)."
+        },
+        {
+          "n": "7",
+          "population": "Men",
+          "comparator": "Palbociclib + non-steroidal AI",
+          "evidence": "None",
+          "status": "none",
+          "result": "No evidence: only 3 men in the trial, all in the control arm."
+        }
+      ],
+      "uncertainties": [
+        "OS immature (about 30% maturity)",
+        "Switching before progression makes the drug effect hard to separate from the timing strategy",
+        "Repeated ESR1 testing is not routine practice",
+        "PICOs 4 and 5 were dropped after the indication changed"
+      ],
+      "national": {
+        "DE": {
+          "body": "G-BA",
+          "status": "not_found",
+          "outcome": "No G-BA benefit assessment found (checked 22 Nov 2026)",
+          "pico_use": "",
+          "reasons": [],
+          "docs": []
+        },
+        "FR": {
+          "body": "HAS",
+          "status": "not_found",
+          "outcome": "No HAS opinion found (BDPM checked 22 Nov 2026)",
+          "pico_use": "",
+          "reasons": [],
+          "docs": []
+        },
+        "IT": {
+          "body": "AIFA",
+          "status": "pending",
+          "outcome": "Class C(nn): authorised but not yet assessed for reimbursement",
+          "pico_use": "",
+          "reasons": [],
+          "docs": [
+            {
+              "label": "AIFA Determina 1362/2026 (Gazzetta Ufficiale 16 Oct 2026)",
+              "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-10-16&atto.codiceRedazionale=26A05365"
+            }
+          ]
+        },
+        "ES": {
+          "body": "Ministry of Health / AEMPS",
+          "status": "not_found",
+          "outcome": "No entry in the Spanish financing database (BIFIMED) and no AEMPS positioning report found (checked 15 Dec 2026).",
+          "pico_use": "",
+          "reasons": [],
+          "docs": []
+        },
+        "NL": {
+          "body": "Ministry of Health / Zorginstituut",
+          "status": "not_found",
+          "outcome": "Not placed in the lock (Ministry dashboard, updated 1 Dec 2026) and no Zorginstituut advice found (checked 15 Dec 2026). There is no Dutch decision to show.",
+          "pico_use": "",
+          "reasons": [],
+          "docs": []
+        }
+      }
+    }
+  ]
+}

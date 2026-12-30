@@ -1,0 +1,95 @@
+{
+  "id": "ordspono",
+  "brand": "Ordspono",
+  "inn": "odronextamab",
+  "company": "Regeneron Ireland DAC",
+  "therapy_area": "Oncology",
+  "disease_area": "Haematological cancers",
+  "condition": "Lymphoma, Follicular; Diffuse large B-cell lymphoma",
+  "indication_tracked": "Monotherapy for adults with relapsed or refractory follicular lymphoma, or relapsed or refractory diffuse large B-cell lymphoma, after two or more lines of systemic therapy",
+  "indication_source": "Short summary of the EMA therapeutic indication – see the EMA page for the official wording",
+  "last_checked": "2026-12-30",
+  "countries_checked": true,
+  "eu": {
+    "ema_status": "Authorised",
+    "flags": [
+      "Orphan medicine",
+      "Conditional approval"
+    ],
+    "initial_authorisation": "2024-08-22",
+    "indication_authorisation": "2024-08-22",
+    "chmp_opinion_indication": "2024-06-27",
+    "jca": null,
+    "jca_note": "No EU Joint Clinical Assessment: authorised before the EU HTA Regulation applied (12 January 2025).",
+    "epar_summary": "",
+    "epar_summary_note": "Official EMA overview text goes here, copied word for word. Run scripts/fetch_ema_overview.py to fill it automatically.",
+    "epar_summary_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ordspono",
+    "epar_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ordspono"
+  },
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA (assessment by IQWiG)",
+      "decision_date": "2026-01-22",
+      "outcome_short": "Added benefit not proven (FL and DLBCL)",
+      "opinion": "Follicular lymphoma: added benefit not proven. DLBCL: added benefit not proven in both groups (eligible / not eligible for CAR-T or transplant); IQWiG found no assessable data.",
+      "comparator": "FL: individualised therapy (e.g. mosunetuzumab, tisagenlecleucel, zanubrutinib + obinutuzumab). DLBCL: CAR-T or chemo + transplant; or polatuzumab-BR / tafasitamab-lenalidomide",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA decision DLBCL, 22 Jan 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7658/2026-01-22_AM-RL-XII_Odronextamab_D-1230.pdf"
+        },
+        {
+          "label": "G-BA decision FL, 22 Jan 2026",
+          "url": "https://www.g-ba.de/downloads/39-261-7659/2026-01-22_AM-RL-XII_Odronextamab_D-1231.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€358,942–363,438 per patient, first year (DLBCL)",
+        "value_short": "€358,942–363,438 / year",
+        "type": "Annual therapy cost in the G-BA decision (after statutory discounts)",
+        "date": "2026-01-22",
+        "source": "G-BA decision of 22 Jan 2026",
+        "source_url": "https://www.g-ba.de/downloads/39-261-7658/2026-01-22_AM-RL-XII_Odronextamab_D-1230.pdf",
+        "note": ""
+      }
+    }
+  },
+  "pending": {
+    "IT": "Price and reimbursement dossier on the AIFA CSE agenda in Sep 2026 (postponed).",
+    "ES": "The pricing committee (CIPM) proposed on 23 Sep 2026 not to fund Ordspono in either indication, citing budget impact. No later decision found (checked 30 Dec 2026).",
+    "NL": "In the lock, so not covered by basic health insurance while it is assessed and the price is negotiated (Zorginstituut list, checked 30 Dec 2026)."
+  },
+  "pending_docs": {
+    "IT": [
+      {
+        "label": "AIFA CSE outcomes, 7-11 Sep 2026",
+        "url": "https://www.aifa.gov.it/documents/20142/4039302/Esiti_UPR_CSE_7-11_sett_2026.pdf"
+      }
+    ],
+    "ES": [
+      {
+        "label": "CIPM decisions, session 274 (23 Sep 2026)",
+        "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_274_.pdf"
+      },
+      {
+        "label": "AEMPS therapeutic positioning report IPT-470, follicular (27 Jul 2026)",
+        "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-470-ordspono-odronextamab.pdf"
+      },
+      {
+        "label": "AEMPS therapeutic positioning report IPT-475, DLBCL (31 Jul 2026)",
+        "url": "https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2026/IPT-475-ordspono-odronextamab.pdf"
+      }
+    ],
+    "NL": [
+      {
+        "label": "Zorginstituut: medicines currently in the lock",
+        "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/programmas-en-samenwerkingsverbanden/horizonscan-geneesmiddelen/sluis-voor-dure-geneesmiddelen/overzicht-geneesmiddelen-in-de-sluis"
+      }
+    ]
+  },
+  "no_decision": {
+    "FR": "No HAS opinion found (searched 14 Dec 2026)."
+  }
+}

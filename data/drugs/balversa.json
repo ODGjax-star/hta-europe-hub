@@ -1,0 +1,117 @@
+{
+  "id": "balversa",
+  "brand": "Balversa",
+  "inn": "erdafitinib",
+  "company": "Janssen-Cilag International NV",
+  "therapy_area": "Oncology",
+  "disease_area": "Kidney and bladder cancers",
+  "condition": "Urologic Neoplasms",
+  "indication_tracked": "Monotherapy for adults with unresectable or metastatic urothelial carcinoma with susceptible FGFR3 alterations, after at least one line of therapy with a PD-1 or PD-L1 inhibitor",
+  "indication_source": "Short summary of the EMA therapeutic indication – see the EMA page for the official wording",
+  "last_checked": "2026-12-30",
+  "countries_checked": true,
+  "eu": {
+    "ema_status": "Authorised",
+    "flags": [],
+    "initial_authorisation": "2024-08-22",
+    "indication_authorisation": "2024-08-22",
+    "chmp_opinion_indication": "2024-06-27",
+    "jca": null,
+    "jca_note": "No EU Joint Clinical Assessment: authorised before the EU HTA Regulation applied (12 January 2025).",
+    "epar_summary": "",
+    "epar_summary_note": "Official EMA overview text goes here, copied word for word. Run scripts/fetch_ema_overview.py to fill it automatically.",
+    "epar_summary_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/balversa",
+    "epar_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/balversa"
+  },
+  "countries": {
+    "DE": {
+      "hta_body": "G-BA (assessment by IQWiG)",
+      "decision_date": "2025-06-18",
+      "outcome_short": "Added benefit not proven (all groups)",
+      "opinion": "Added benefit not proven in all three groups: second line cisplatin-eligible, second line cisplatin-ineligible, and third line after platinum and PD-(L)1 inhibitor.",
+      "comparator": "a1) Cisplatin + gemcitabine; a2) vinflunine, docetaxel or paclitaxel; b) enfortumab vedotin",
+      "reimbursement": "Reimbursed by statutory health insurance (GKV); price negotiated with GKV-Spitzenverband after the G-BA decision.",
+      "documents": [
+        {
+          "label": "G-BA procedure page",
+          "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1158/"
+        },
+        {
+          "label": "G-BA decision, 18 Jun 2025",
+          "url": "https://www.g-ba.de/downloads/39-261-7265/2025-06-18_AM-RL-XII_Erdafitinib_D-1150.pdf"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€162,277.83 per patient per year",
+        "value_short": "€162,277.83 / year",
+        "type": "Annual therapy cost in the G-BA decision (after statutory discounts)",
+        "date": "2025-06-01",
+        "source": "G-BA decision of 18 Jun 2025 (Lauer-Taxe 1 Jun 2025)",
+        "source_url": "https://www.g-ba.de/downloads/39-261-7265/2025-06-18_AM-RL-XII_Erdafitinib_D-1150.pdf",
+        "note": ""
+      }
+    },
+    "FR": {
+      "hta_body": "HAS – Commission de la Transparence",
+      "decision_date": "2025-01-15",
+      "outcome_short": "SMR important (restricted) · ASMR IV",
+      "opinion": "Favourable opinion only for patients previously treated with platinum chemotherapy and a PD-(L)1 inhibitor (SMR important, ASMR IV vs chemotherapy). Unfavourable in the other situations of the label. HAS noted no robust comparison with enfortumab vedotin. Early access refused on 4 Apr 2024.",
+      "comparator": "Chemotherapy (docetaxel or vinflunine)",
+      "reimbursement": "Reimbursed at 100% in the restricted population.",
+      "documents": [
+        {
+          "label": "HAS opinion page",
+          "url": "https://www.has-sante.fr/jcms/p_3585759/fr/balversa-erdafitinib-carcinome-urothelial"
+        },
+        {
+          "label": "Full opinion CT-20976",
+          "url": "https://www.has-sante.fr/upload/docs/evamed/CT-20976_BALVERSA_PIC_INS_AvisDef_CT20976.pdf"
+        }
+      ],
+      "price": {
+        "public": null,
+        "value": "",
+        "type": "",
+        "date": "",
+        "source": "",
+        "source_url": "",
+        "note": "Official price not added yet."
+      }
+    },
+    "ES": {
+      "hta_body": "Ministry of Health – CIPM (assessment by AEMPS)",
+      "decision_date": "2025-04-24",
+      "outcome_short": "Funding agreed by CIPM",
+      "opinion": "The pricing committee (CIPM) agreed on 24 Apr 2025 to propose funding after at least one line with a PD-1 or PD-L1 inhibitor.",
+      "comparator": "",
+      "reimbursement": "The committee proposed funding by the national health system (SNS). Hospital pharmacy dispensing. The final resolution was not checked in BIFIMED.",
+      "documents": [
+        {
+          "label": "CIPM decisions, session 258 (24 Apr 2025)",
+          "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_258.pdf"
+        },
+        {
+          "label": "BIFIMED: financing status by indication",
+          "url": "https://www.sanidad.gob.es/farmacia/medicamentos.do?metodo=verDetalle&cn=765643"
+        }
+      ],
+      "price": {
+        "public": true,
+        "value": "€9,625 per pack (84 × 3 mg, 56 × 4 mg or 28 × 5 mg)",
+        "value_short": "€9,625 / pack",
+        "type": "Maximum ex-factory price excl. VAT",
+        "date": "2025-04-24",
+        "source": "CIPM decisions, session 258",
+        "source_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_258.pdf",
+        "note": "Maximum ex-factory price set by the committee. Mandatory deductions and any confidential agreement not included."
+      }
+    }
+  },
+  "no_decision": {
+    "IT": "No AIFA reimbursement decision found (searched 14 Dec 2026).",
+    "NL": "Not on the Zorginstituut list of medicines in the lock (checked 30 Dec 2026). Other Dutch reimbursement decisions not checked yet."
+  },
+  "pending": {},
+  "pending_docs": {}
+}
