@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "country": "FR",
+      "source": "HAS – opinions on medicines",
+      "date": "2026-12-30",
+      "title": "JOENJA (léniolisib)",
+      "url": "https://www.has-sante.fr/jcms/p_4645811/fr/joenja-leniolisib"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-30",
+      "title": "Attivazione web e pubblicazione schede di monitoraggio - Registro ASPAVELI (C3G)",
+      "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-registro-aspaveli-c3g"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-30",
+      "title": "Attivazione web e pubblicazione schede di monitoraggio - PT web FILSPARI (IgAN)",
+      "url": "https://www.aifa.gov.it/-/attivazione-web-e-pubblicazione-schede-di-monitoraggio-pt-web-filspari-igan"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-30",
+      "title": "Aggiornamento Registro di monitoraggio RECARBRIO",
+      "url": "https://www.aifa.gov.it/-/aggiornamento-registro-di-monitoraggio-recarbrio"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-30",
+      "title": "Aggiornamento Registro di monitoraggio ENSPRYNG",
+      "url": "https://www.aifa.gov.it/-/aggiornamento-registro-di-monitoraggio-enspryng"
+    },
+    {
+      "country": "IT",
+      "source": "AIFA – news",
+      "date": "2026-12-30",
+      "title": "Attività di revisione delle Note AIFA",
+      "url": "https://www.aifa.gov.it/-/attivita-revisione-note-aifa"
+    },
     {
       "country": "IT",
       "source": "AIFA – news",
@@ -457,25 +499,11 @@
       "url": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/09/twee-nieuwe-leden-starten-bij-kwaliteitsraad"
     },
     {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-12-07",
-      "title": "Farmaci biosimilari in Italia: report AIFA aggiornati a giugno 2026",
-      "url": "https://www.aifa.gov.it/-/farmaci-biosimilari-in-italia-report-aifa-aggiornati-a-giugno-2026"
-    },
-    {
       "country": "FR",
       "source": "HAS – opinions on medicines",
       "date": "2026-12-04",
       "title": "MAKMORSA (mexilétine)",
       "url": "https://www.has-sante.fr/jcms/p_4627738/fr/makmorsa-mexiletine"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-12-04",
-      "title": "Esiti runione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)",
-      "url": "https://www.aifa.gov.it/-/esiti-runione-straordinaria-commissione-scientifica-e-economica-del-farmaco-cse-7"
     },
     {
       "country": "DE",
@@ -518,20 +546,6 @@
       "date": "2026-12-03",
       "title": "Selpercatinib (Neues Anwendungsgebiet: RET-mutiertes medulläres Schilddrüsenkarzinom (MTC), ≥ 2 Jahre bis < 12 Jahre)",
       "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1362/"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-12-03",
-      "title": "Aggiornamento delle funzionalità di esportazione dei dati per la gestione dei rimborsi nell'ambito dei Registri di monitoraggio",
-      "url": "https://www.aifa.gov.it/-/aggiornamento-funzionalita-esportazione-dati-gestione-rimborsi-ambito-registri-monitoraggio"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-12-03",
-      "title": "Cessata commercializzazione di NovoMix 50",
-      "url": "https://www.aifa.gov.it/-/cessata-commercializzazione-di-novomix-50"
     },
     {
       "country": "FR",
@@ -630,13 +644,6 @@
       "date": "2026-12-01",
       "title": "Filgotinib (Neues Anwendungsgebiet: axiale Spondyloarthritis, nicht-röntgenologisch)",
       "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1426/"
-    },
-    {
-      "country": "IT",
-      "source": "AIFA – news",
-      "date": "2026-12-01",
-      "title": "Farmaci biosimilari in Italia: report AIFA aggiornati a marzo 2026",
-      "url": "https://www.aifa.gov.it/-/farmaci-biosimilari-italia-report-aifa-aggiornati-marzo-2026"
     },
     {
       "country": "ES",
@@ -1267,13 +1274,6 @@
       "date": "2022-02-10",
       "title": "ENSPRYNG (satralizumab)",
       "url": "https://www.has-sante.fr/jcms/p_3316380/fr/enspryng-satralizumab"
-    },
-    {
-      "country": "FR",
-      "source": "HAS – opinions on medicines",
-      "date": "2021-12-13",
-      "title": "VOXZOGO (vosoritide)",
-      "url": "https://www.has-sante.fr/jcms/p_3304529/fr/voxzogo-vosoritide"
     }
   ]
 }
